@@ -1,6 +1,604 @@
 {
   "items": [
     {
+      "id": "ad31614886c695d471114f35d38017171546835a",
+      "title_hash": "5cde35dfa374ded8ab1e82f705eb7a410df40da7",
+      "source": "GeekNews",
+      "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+      "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-28T14:33:02+00:00",
+      "summary": "Claude Code의 Opus 5.5 로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함. 작업 지시는 그대로 두고, 결과물이 모델의 학습 데이터로 쓰인다 는 설명과 아무도 검토하지 않는다 는 설명을 차례로 추가함 GPU 커널이 컴파일되고, 결과가 정확하며, PyTorch보다 빨라야 성공으로 집계함. 성공률은 기본 조건 92%, 학습 데이터 조건 88%, 사람 검토가 없다는 조건까지 더하면 69% 였음 GPU 커널 작업에서 두 설명을 모두 붙이자 실행 시간은 608초에서 865초로 , 모델이 응답한 횟수는 22.9회에서 37회로 늘었음 nanoGPT에서는 81개 …",
+      "fetched_at": "2026-11-28T18:06:22.409054+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "60",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=15,practical_tech=0,tools_agents=15,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 15,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 15,
+          "strong_hits": [
+            "claude code"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "claude + code"
+      ],
+      "detail_slug": "ad31614886c695d471114f35d38017171546835a",
+      "is_english_source": false,
+      "sent_at": "2026-11-28T18:07:04.416856+00:00"
+    },
+    {
+      "id": "66a3c46cc754fcad0555225c290b3d5e65f84ad2",
+      "title_hash": "2940038dd2c1be27f4fd90c9ecbc128dd7ec6be4",
+      "source": "GeekNews",
+      "title": "KOCW 서비스 종료",
+      "link": "https://news.hada.io/topic?id=38006&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-28T15:14:07+00:00",
+      "summary": "한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함 서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소 2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능 대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님",
+      "fetched_at": "2026-11-28T18:06:22.409054+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 0,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "실적"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "실적"
+      ],
+      "detail_slug": "66a3c46cc754fcad0555225c290b3d5e65f84ad2",
+      "is_english_source": false,
+      "sent_at": "2026-11-28T18:07:04.416856+00:00"
+    },
+    {
+      "id": "031d68ef85c391d48aee90f1f4abb3188f1d409b",
+      "title_hash": "2f54c7486f218592282678bb7df0e0232fabb692",
+      "source": "GeekNews",
+      "title": "Show GN: 눈떠보니 건물주 – Expo로 1인 개발한 건물 운영 시뮬레이션 게임 (유료, iOS·Android)",
+      "link": "https://news.hada.io/topic?id=38001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-28T12:06:40+00:00",
+      "summary": "혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다. 4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다. 사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다. Expo SDK 54 + React Native 0.81. 게임 로직은 순수 함수 엔진으로 두고 시드 RNG 상태를 세이브에 넣어, 같은 엔진을 node에서 봇으로 돌려 밸런스를 맞췄습니다. Android에서 장시 …",
+      "fetched_at": "2026-11-28T18:06:22.409054+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "sdk"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "sdk"
+      ],
+      "detail_slug": "031d68ef85c391d48aee90f1f4abb3188f1d409b",
+      "is_english_source": false,
+      "sent_at": "2026-11-28T18:07:04.416856+00:00"
+    },
+    {
+      "id": "70c700925f006d79bb06d73906b168b81f981d2b",
+      "title_hash": "db256cd3537259e0c214e5f7bf490a4ac8682915",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+      "link": "https://trynito.ai/blog/encrypted-inference-tees",
+      "published_at": "2026-11-26T01:28:40+00:00",
+      "summary": "HN story type: story HN points: 20 HN comments: 6 HN top comments: RationPhantoms: Hey Rich! Love the concept. How well would encrypted inference guard against the attack Dragos outlined: https://www.dragos.com/blog/ai-supply-chain-security-canary-... Are there any parts missing from Nito's encrypted inference that is still being worked on? richrines: I’m one of the people behind Nito, a private AI platform: a chat app, plus an API and coding-agent plugins for developers. After a run of provider incidents last week, we wrote down how our setup actually works and how to check it, including the parts that aren’t perfect. Short version: every model we serve runs in a TEE (a confidential VM plus NVIDIA confidential computing on the GPU). Encrypted requests are seal...",
+      "fetched_at": "2026-11-28T18:06:22.409054+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50650217",
+      "hn_story_type": "story",
+      "hn_points": "20",
+      "hn_comments_count": "6",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50650217",
+      "hn_item_text": "",
+      "hn_comment_preview": "RationPhantoms: Hey Rich! Love the concept. How well would encrypted inference guard against the attack Dragos outlined: https://www.dragos.com/blog/ai-supply-chain-security-canary-... Are there any parts missing from Nito's encrypted inference that is still being worked on?\nrichrines: I’m one of the people behind Nito, a private AI platform: a chat app, plus an API and coding-agent plugins for developers. After a run of provider incidents last week, we wrote down how our setup actually works and how to check it, including the parts that aren’t perfect. Short version: every model we serve runs in a TEE (a confidential VM plus NVIDIA confidential computing on the GPU). Encrypted requests are seal...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=28,practical_tech=28,tools_agents=19,strategy_insight=2,industry_business=8",
+      "slot_scores": {
+        "practical_tech": 28,
+        "tools_agents": 19,
+        "strategy_insight": 2,
+        "industry_business": 8
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 28,
+          "strong_hits": [
+            "inference",
+            "security",
+            "api",
+            "rag"
+          ],
+          "support_hits": [
+            "how to",
+            "guide"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 19,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [
+            "plugin",
+            "agent",
+            "setup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + coding"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 8,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "supply + chain"
+          ],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "inference",
+        "security",
+        "api",
+        "rag",
+        "how to",
+        "guide"
+      ],
+      "detail_slug": "70c700925f006d79bb06d73906b168b81f981d2b",
+      "is_english_source": true,
+      "sent_at": "2026-11-28T18:07:04.416856+00:00"
+    },
+    {
+      "id": "9484a501ad7df945b8731a9e7ace27109c4e83b3",
+      "title_hash": "87b23fe3dfe8f2671e4ad88ad916221e7abfaef4",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "published_at": "2026-11-28T14:52:45+00:00",
+      "summary": "HN story type: story HN points: 93 HN comments: 25 HN top comments: whycombinetor: I expected this to turn into a clicker game! ianm218: I recently tried my hand at making some progress in physics using AI. https://ianm199.github.io/personalSite/blog/scaling-photonic... I felt like I got to a point where the paper meaningfully, if incrementally, moved that field forward and would be a solid publication for a grad student. Might interest anyone who what it is like to spend a bit of $ and time trying to make a small breakthrough. mkurz: Click the \"lets go\" button once, then open the browser dev tools and paste following javascript: ``` for (var i = 0; i { document.getElementById(\"go\").click(); }, 50 * (i + 1)); } ```",
+      "fetched_at": "2026-11-28T18:06:22.409054+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50678273",
+      "hn_story_type": "story",
+      "hn_points": "93",
+      "hn_comments_count": "25",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50678273",
+      "hn_item_text": "",
+      "hn_comment_preview": "whycombinetor: I expected this to turn into a clicker game!\nianm218: I recently tried my hand at making some progress in physics using AI. https://ianm199.github.io/personalSite/blog/scaling-photonic... I felt like I got to a point where the paper meaningfully, if incrementally, moved that field forward and would be a solid publication for a grad student. Might interest anyone who what it is like to spend a bit of $ and time trying to make a small breakthrough.\nmkurz: Click the \"lets go\" button once, then open the browser dev tools and paste following javascript: ``` for (var i = 0; i { document.getElementById(\"go\").click(); }, 50 * (i + 1)); } ```",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=9,practical_tech=4,tools_agents=9,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 9,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "cli"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "cli",
+        "tool"
+      ],
+      "detail_slug": "9484a501ad7df945b8731a9e7ace27109c4e83b3",
+      "is_english_source": true,
+      "sent_at": "2026-11-28T18:07:04.416856+00:00"
+    },
+    {
+      "id": "4b101ae6faa1388f92945cd6139404453f340108",
+      "title_hash": "ee2a757c6995a827bfd2badd3e19fe20db7de1ec",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "published_at": "2026-11-28T11:57:04+00:00",
+      "summary": "HN story type: story HN points: 154 HN comments: 52 HN top comments: kodoman: Glad I have a stupidly paranoid setup for llama-cpp where I run it in a vm only able to be connected to. not that this is the only possible issues and stuff like malicious models quantized models (IE models that are secretly trained to do something malicious but posed as a simple quantization) is another issue people sleep on. I think securing agents is a nightmare, but those who think about them will be ahead. msdz: Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past. Combine that with the size/popularity of a centralized, “trusted” (even thought it’s really not, it’s just user uploads after all) platform for distribution and it was only a matter of time until this would be exploited. mrob: IMO, any system that was exploited by this was already insecure. It's not exploiting bugs in the inference engine or attempting any kind of sandbox escape. Here the exploit was in the chat template, but it's possible to encode the same thing directly in the weights. Unless the model is truly Open Source (not just open weight), there's no way to know what malicious instructions might be encoded in the weights. The...",
+      "fetched_at": "2026-11-28T18:06:22.409054+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50676752",
+      "hn_story_type": "story",
+      "hn_points": "154",
+      "hn_comments_count": "52",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50676752",
+      "hn_item_text": "",
+      "hn_comment_preview": "kodoman: Glad I have a stupidly paranoid setup for llama-cpp where I run it in a vm only able to be connected to. not that this is the only possible issues and stuff like malicious models quantized models (IE models that are secretly trained to do something malicious but posed as a simple quantization) is another issue people sleep on. I think securing agents is a nightmare, but those who think about them will be ahead.\nmsdz: Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past. Combine that with the size/popularity of a centralized, “trusted” (even thought it’s really not, it’s just user uploads after all) platform for distribution and it was only a matter of time until this would be exploited.\nmrob: IMO, any system that was exploited by this was already insecure. It's not exploiting bugs in the inference engine or attempting any kind of sandbox escape. Here the exploit was in the chat template, but it's possible to encode the same thing directly in the weights. Unless the model is truly Open Source (not just open weight), there's no way to know what malicious instructions might be encoded in the weights. The...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "48",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=24,practical_tech=24,tools_agents=24,strategy_insight=7,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 24,
+        "tools_agents": 24,
+        "strategy_insight": 7,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 24,
+          "strong_hits": [
+            "open source",
+            "inference",
+            "sandbox",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 24,
+          "strong_hits": [
+            "sandbox",
+            "llm"
+          ],
+          "support_hits": [
+            "template",
+            "agent",
+            "setup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "agent + sandbox"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "trust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "inference",
+        "sandbox",
+        "rust"
+      ],
+      "detail_slug": "4b101ae6faa1388f92945cd6139404453f340108",
+      "is_english_source": true,
+      "sent_at": "2026-11-28T18:07:04.416856+00:00"
+    },
+    {
+      "id": "afef915f2990e5e10b85ab93785b143f97c93aff",
+      "title_hash": "5e30b1e6e50d30d7570a1188d52084264bdce8d9",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Diablo II",
+      "link": "https://www.filfre.net/2026/11/diablo-ii/",
+      "published_at": "2026-11-28T09:54:19+00:00",
+      "summary": "HN story type: story HN points: 160 HN comments: 63 HN top comments: stevenwoo: Haven’t kept up with rest of the folks aside from Strava but that wasn’t the hardest crunch of my career- I worked at a startup prior to this as the only full time programmer for a while and worked a more difficult crunch than we put into Diablo 2. I finished my D2 parts earlyish and made my stuff mostly data driven and trivial to add more content so spent the last months of D2 mostly doing QA and minor bug fixing... lthi747: Never ever played Diablo or D2, never fall in love with that spirit. However, I played Diablo 3, single player on a RGH xbox360, and I enjoyed, it was good to do aome gaming during winter months couple years ago. I thought that D3 is close to D2 because i remember i was calling a friend (huge D2 fan that didnt try D3), and he was almost instantly familiar with the boses and how to deal with them and how to progres... ksec: \"Hello, my friend. Stay awhile and listen...\" Diablo 1 and 2 was just basic grind, repetitive but fun. It was also an era where the physical package is so great I still kept the box with me. They have story book inside to explain the whole world view and characters. And then somewhere along the line they lost the plot. It feels commercial, the heart and soul were gone. More or less like Apple without Steve Jobs, t...",
+      "fetched_at": "2026-11-28T18:06:22.409054+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50676199",
+      "hn_story_type": "story",
+      "hn_points": "160",
+      "hn_comments_count": "63",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50676199",
+      "hn_item_text": "",
+      "hn_comment_preview": "stevenwoo: Haven’t kept up with rest of the folks aside from Strava but that wasn’t the hardest crunch of my career- I worked at a startup prior to this as the only full time programmer for a while and worked a more difficult crunch than we put into Diablo 2. I finished my D2 parts earlyish and made my stuff mostly data driven and trivial to add more content so spent the last months of D2 mostly doing QA and minor bug fixing...\nlthi747: Never ever played Diablo or D2, never fall in love with that spirit. However, I played Diablo 3, single player on a RGH xbox360, and I enjoyed, it was good to do aome gaming during winter months couple years ago. I thought that D3 is close to D2 because i remember i was calling a friend (huge D2 fan that didnt try D3), and he was almost instantly familiar with the boses and how to deal with them and how to progres...\nksec: \"Hello, my friend. Stay awhile and listen...\" Diablo 1 and 2 was just basic grind, repetitive but fun. It was also an era where the physical package is so great I still kept the box with me. They have story book inside to explain the whole world view and characters. And then somewhere along the line they lost the plot. It feels...",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "36",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=12,practical_tech=6,tools_agents=7,strategy_insight=7,industry_business=12",
+      "slot_scores": {
+        "practical_tech": 6,
+        "tools_agents": 7,
+        "strategy_insight": 7,
+        "industry_business": 12
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "how to"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "career"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 12,
+          "strong_hits": [
+            "startup",
+            "deal"
+          ],
+          "support_hits": [
+            "startup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "startup",
+        "deal"
+      ],
+      "detail_slug": "afef915f2990e5e10b85ab93785b143f97c93aff",
+      "is_english_source": true,
+      "sent_at": "2026-11-28T18:07:04.416856+00:00"
+    },
+    {
       "id": "38e7a395f9a243da9bc7b2980420c4dc15fd36e3",
       "title_hash": "2a7f78257c3fa1bc071d878e32e7a3ea03342299",
       "source": "GeekNews",
@@ -165272,609 +165870,6 @@
       "detail_slug": "c6e312929a30f91896aec3f0c58cfc9834470de8",
       "is_english_source": true,
       "sent_at": "2026-10-09T06:12:00.057701+00:00"
-    },
-    {
-      "id": "d015155f8f2d740b54610851cc460ad10c7b547e",
-      "title_hash": "38cbfea3959fffeb1eb5ad67d1e4773ee87c25b6",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Why isn't the industry freaking out about DeepSeek 4.1 Flash?",
-      "link": "https://www.dgt.is/blog/2026-10-07-deepseek-freek-out/",
-      "published_at": "2026-10-08T00:14:48+00:00",
-      "summary": "HN story type: story HN points: 551 HN comments: 453 HN top comments: vishvananda: The reason people aren’t freaking out is because most people are using heavily subsidized subscriptions. I tried the cheapest provider on openrouter and burned through $50 in a few days. Quality was ok, seems slightly above Luna quality perhaps? But that $50 is 1/4 of my codex subscription where I could have burned that many tokens or more using Astra within my weekly reset. This won’t last forever but as long as... giancarlostoro: Call me crazy but: VRAM & Memory Requirements by Precision • FP16 (Full Precision): Requires ~1,664 GB of VRAM (e.g., an 8x B300 288GB cluster). • INT8 Quantization: Requires ~832 GB of VRAM (e.g., 8x H200 141GB). • INT4 Quantization: Requires ~416 GB of VRAM (e.g., 8x A100 80GB) VRAM aint cheap, Sam Altman ruined the cost of memory, Nvidia doesnt make enough consumer GPUs letting the market go insane over them, I... mlinsey: I'm paying for the heavily-discounted subscriptions, not the API rates. There isn't really a cost gap for me. DeepSeek doesn't have a subscription to compare to, but when I compared the GLM 5.3 usage I got from a $100/mo Z.ai subscription compared to Opus 5.5 on a $100/mo Claude subscription, there wasn't a big gap. And GLM 5.3 is very clearly not a frontier model (deepseek v4 seemed a lot closer, but I didn't use...",
-      "fetched_at": "2026-10-09T06:09:20.810944+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50000488",
-      "hn_story_type": "story",
-      "hn_points": "551",
-      "hn_comments_count": "453",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50000488",
-      "hn_item_text": "",
-      "hn_comment_preview": "vishvananda: The reason people aren’t freaking out is because most people are using heavily subsidized subscriptions. I tried the cheapest provider on openrouter and burned through $50 in a few days. Quality was ok, seems slightly above Luna quality perhaps? But that $50 is 1/4 of my codex subscription where I could have burned that many tokens or more using Astra within my weekly reset. This won’t last forever but as long as...\ngiancarlostoro: Call me crazy but: VRAM & Memory Requirements by Precision • FP16 (Full Precision): Requires ~1,664 GB of VRAM (e.g., an 8x B300 288GB cluster). • INT8 Quantization: Requires ~832 GB of VRAM (e.g., 8x H200 141GB). • INT4 Quantization: Requires ~416 GB of VRAM (e.g., 8x A100 80GB) VRAM aint cheap, Sam Altman ruined the cost of memory, Nvidia doesnt make enough consumer GPUs letting the market go insane over them, I...\nmlinsey: I'm paying for the heavily-discounted subscriptions, not the API rates. There isn't really a cost gap for me. DeepSeek doesn't have a subscription to compare to, but when I compared the GLM 5.3 usage I got from a $100/mo Z.ai subscription compared to Opus 5.5 on a $100/mo Claude subscription, there wasn't a big gap....",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=9,tools_agents=14,strategy_insight=4,industry_business=4",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 14,
-        "strategy_insight": 4,
-        "industry_business": 4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "codex",
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "industry",
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "codex",
-        "ide",
-        "claude + code"
-      ],
-      "detail_slug": "d015155f8f2d740b54610851cc460ad10c7b547e",
-      "is_english_source": true,
-      "sent_at": "2026-10-09T06:12:00.057701+00:00"
-    },
-    {
-      "id": "4178001462bbcaedf408bf6d078d54101db3898a",
-      "title_hash": "60c1c2a999434d8f25adc2fad65cd61d28bede34",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Quake ported to safe Rust, playable in browser",
-      "link": "https://quake-srp.pages.dev/",
-      "published_at": "2026-10-09T05:22:58+00:00",
-      "summary": "HN story type: story HN points: 55 HN comments: 22 HN top comments: aroman: Oh my god, and the author even supplied a \"proof\"[0] visual diff harness... that it replicates the original game pixel for pixel . Just the cherry on top of great demonstration of our collective new superpower: asking computers to do something we can describe how to do, but would (probably) never take the time to do ourselves. [0] https://github.com/terrapapagalli1516/quake-srp/tree/main/or... koala_man: I would never have imagined a phone web browser capable of this in 1996 between playing Quake and testing out the hot new JavaScript powered mouse rollover image effects in Netscape Navigator 2.0 aizk: This may sound funny but I feel games would lose a lot of fun if they were all written in rust and had classes of bugs just not available to them. For better or for worse quirks and bugs in games have shaped how people approach games, and also have given games charm for decades.",
-      "fetched_at": "2026-10-09T06:09:20.810944+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50016312",
-      "hn_story_type": "story",
-      "hn_points": "55",
-      "hn_comments_count": "22",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50016312",
-      "hn_item_text": "",
-      "hn_comment_preview": "aroman: Oh my god, and the author even supplied a \"proof\"[0] visual diff harness... that it replicates the original game pixel for pixel . Just the cherry on top of great demonstration of our collective new superpower: asking computers to do something we can describe how to do, but would (probably) never take the time to do ourselves. [0] https://github.com/terrapapagalli1516/quake-srp/tree/main/or...\nkoala_man: I would never have imagined a phone web browser capable of this in 1996 between playing Quake and testing out the hot new JavaScript powered mouse rollover image effects in Netscape Navigator 2.0\naizk: This may sound funny but I feel games would lose a lot of fun if they were all written in rust and had classes of bugs just not available to them. For better or for worse quirks and bugs in games have shaped how people approach games, and also have given games charm for decades.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "42",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=18,practical_tech=18,tools_agents=2,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 18,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 18,
-          "strong_hits": [
-            "show hn",
-            "rust"
-          ],
-          "support_hits": [
-            "testing",
-            "how to"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "show hn",
-        "rust",
-        "testing",
-        "how to"
-      ],
-      "detail_slug": "4178001462bbcaedf408bf6d078d54101db3898a",
-      "is_english_source": true,
-      "sent_at": "2026-10-09T06:12:00.057701+00:00"
-    },
-    {
-      "id": "f4963b973a144a5f18338401414dfc5b2a079e10",
-      "title_hash": "40c7d6563b521f2118270a124cb0f001f71f284a",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "What should we tell our students?",
-      "link": "https://terrytao.wordpress.com/2026/10/08/what-should-we-tell-our-students/",
-      "published_at": "2026-10-09T02:27:45+00:00",
-      "summary": "HN story type: story HN points: 70 HN comments: 75 HN top comments: mikestylz: Just about anyone who has played a sport has heard that they have to target where the ball is moving to, not where the ball is right now. In this regard I am consistently disappointed with the commentary that mathematicians have been producing lately. As a student, I am actively making decisions which will shape my career for the next forty or so years. At a minimum a discussion like this should acknowledge the po... reasonableklout: This post in the blog comments is quite compelling. Some observations that publishing of research is drying up because results can be easily retrieved at any time. Over the long-term, I wonder whether this will result in accumulation of knowledge grinding to a halt: > With the latest ChatGPT models, these problems are more equivalent to homework questions: the answer is `in the back of the book.’ I am not discover... huitzitziltzin: Nice piece. I think the fundamental message that there is still demand for mathematicians and mathematics done by humans is fundamentally correct. I expect it will remain true into the future (10+ years). I have moderately high confidence (75% or higher) in this prediction. I use frontier AI models in my work all the time. I think they accelerate my work by helping me understand faster and prompt better. The model...",
-      "fetched_at": "2026-10-09T06:09:20.810944+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50015236",
-      "hn_story_type": "story",
-      "hn_points": "70",
-      "hn_comments_count": "75",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50015236",
-      "hn_item_text": "",
-      "hn_comment_preview": "mikestylz: Just about anyone who has played a sport has heard that they have to target where the ball is moving to, not where the ball is right now. In this regard I am consistently disappointed with the commentary that mathematicians have been producing lately. As a student, I am actively making decisions which will shape my career for the next forty or so years. At a minimum a discussion like this should acknowledge the po...\nreasonableklout: This post in the blog comments is quite compelling. Some observations that publishing of research is drying up because results can be easily retrieved at any time. Over the long-term, I wonder whether this will result in accumulation of knowledge grinding to a halt: > With the latest ChatGPT models, these problems are more equivalent to homework questions: the answer is `in the back of the book.’ I am not discover...\nhuitzitziltzin: Nice piece. I think the fundamental message that there is still demand for mathematicians and mathematics done by humans is fundamentally correct. I expect it will remain true into the future (10+ years). I have moderately high confidence (75% or higher) in this prediction. I use frontier AI models in my work...",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "46",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=22,practical_tech=4,tools_agents=9,strategy_insight=22,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 9,
-        "strategy_insight": 22,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "prompt"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 22,
-          "strong_hits": [
-            "decision",
-            "career"
-          ],
-          "support_hits": [
-            "research",
-            "future"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "future + work"
-          ],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "decision",
-        "career",
-        "research",
-        "future",
-        "future + work"
-      ],
-      "detail_slug": "f4963b973a144a5f18338401414dfc5b2a079e10",
-      "is_english_source": true,
-      "sent_at": "2026-10-09T06:12:00.057701+00:00"
-    },
-    {
-      "id": "51900a8d62aff69b8c7a866a1231b158d5c9bab4",
-      "title_hash": "f4baf5c8c861485f1ab6a3fa637436dbef1fd36e",
-      "source": "GeekNews",
-      "title": "시스템으로 사고하고, 반복 루프로 출시하기",
-      "link": "https://news.hada.io/topic?id=35043",
-      "published_at": "2026-10-09T01:25:02+00:00",
-      "summary": "소프트웨어 엔지니어링의 중심이 직접 코드를 작성하는 일에서 AI가 대규모로 올바른 코드를 작성하도록 시스템을 설계하는 일 로 옮겨감 Artemis는 플랫폼의 모든 코드를 에이전트가 작성 하며, 엔지니어는 시스템 설계·제약 설정·결과 검토를 맡음 Grok 팀...",
-      "fetched_at": "2026-10-09T01:59:18.071332+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=2,tools_agents=9,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 9,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "51900a8d62aff69b8c7a866a1231b158d5c9bab4",
-      "is_english_source": false,
-      "sent_at": "2026-10-09T02:02:02.022627+00:00"
-    },
-    {
-      "id": "bcb92baaf87ebf6fae915d7a5f6ca80ecefbbf80",
-      "title_hash": "516450c296cb6183f2b05bb72cc58fe755d6bff7",
-      "source": "GeekNews",
-      "title": "AI 시대에 SaaS 기업을 피벗하는 방법",
-      "link": "https://news.hada.io/topic?id=35041",
-      "published_at": "2026-10-09T01:05:02+00:00",
-      "summary": "AI 코딩 도구로 기능 개발과 복제가 저렴해지면서, 경쟁사와 같은 기능에 몇 가지를 더하는 전략 만으로는 SaaS의 경쟁력을 유지하기 어려워짐 코드보다 안정적인 운영 역량 이 중요한 인프라와, 기존 고객·뉴스레터·커뮤니티 같은 고객에게 도달할 기반",
-      "fetched_at": "2026-10-09T01:59:18.071332+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=5,practical_tech=4,tools_agents=4,strategy_insight=5,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 4,
-        "strategy_insight": 5,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "인프라",
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 5,
-          "strong_hits": [],
-          "support_hits": [
-            "전략"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "기업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "전략"
-      ],
-      "detail_slug": "bcb92baaf87ebf6fae915d7a5f6ca80ecefbbf80",
-      "is_english_source": false,
-      "sent_at": "2026-10-09T02:02:02.022627+00:00"
-    },
-    {
-      "id": "fddc5f31eaed534ba3f1e430612542ed2f254763",
-      "title_hash": "8e5ba2012feb8c0a0bd7f80748036395973b327e",
-      "source": "GeekNews",
-      "title": "오래가는 소프트웨어가 천천히 만들어지는 과정 - Zotero의 탄생",
-      "link": "https://news.hada.io/topic?id=35022",
-      "published_at": "2026-10-08T16:46:35+00:00",
-      "summary": "Zotero 는 연구 자료의 수집·정리·주석·인용·공유를 돕는 무료 오픈소스 도구로, 역사학자들의 협업에서 출발해 출시 20년 만에 2,000만 명 이상 이 사용하는 소프트웨어로 성장함 초기 시제품까지 5분이 아니라 약 5년 이 걸렸음. 처음부터 원하는...",
-      "fetched_at": "2026-10-09T01:59:18.071332+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "출시"
-      ],
-      "detail_slug": "fddc5f31eaed534ba3f1e430612542ed2f254763",
-      "is_english_source": false,
-      "sent_at": "2026-10-09T02:02:02.022627+00:00"
-    },
-    {
-      "id": "295dc21c79a57943fc6aaffd9b69b6a76672ca2f",
-      "title_hash": "8fe9834ac037ffddc7c4f2221b5181bcfe5c271b",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Jevman – AI decision models play Pac-Man",
-      "link": "https://opper.ai/jevman-benchmark/",
-      "published_at": "2026-10-08T16:34:13+00:00",
-      "summary": "HN story type: story HN points: 31 HN comments: 5 HN post text: Openai just launched their decisions endpoint, cloudflare launched clef the other week, and many more jev alternatives are out there. We wanted to put the popular ones to the test and thought Pac-Man is a good benchmark for simple and fast decision making. So we let jev 1.13, kev, clef, clef flash, GPT-6 Luna and Laya play Pac-Man against bot ghosts. The low latency of these models allows for real time play. We had each model play 100 games, published a leader board and open-sourced the repo so anyone can run their own model and join the ranking. Link to repo: https://github.com/opper-ai/jevman-benchmark/blob/main/CONTR... You can also join the game and play as Pac-Man yourself, and the ghosts are the models, either a mix of models or all jev, kev, clef etc. A game costs about 2 cent, all models are running via my startup opper, and we added free credits for everyone to try. It's pretty fun to play and surprisingly difficult to beat jev's highscore. Any feedback is more than welcome! HN top comments: nico: Very cool, are you also testing local, cpu-runnable/trainable models/classifiers? I trained some to do some interesting things, including playing doom: https://github.com/nicobrenner/jeffy I’ll try training one for this benchmark, seems like fun NichoPaolucci: This is neat. At least I'm still better than the models at pac-man. Also love the idea of a shared pool for users to try things out. I was considering more of a crowdfunded approach for one of my toy projects, something like... Giving it $10 in credits to begin and somehow allowing users to feed a buck in if they wanted. bayarearefugee: Paying 2 cents per game to avoid playing it. What even is this reality.",
-      "fetched_at": "2026-10-09T01:59:18.071332+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50007993",
-      "hn_story_type": "story",
-      "hn_points": "31",
-      "hn_comments_count": "5",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50007993",
-      "hn_item_text": "Openai just launched their decisions endpoint, cloudflare launched clef the other week, and many more jev alternatives are out there. We wanted to put the popular ones to the test and thought Pac-Man is a good benchmark for simple and fast decision making. So we let jev 1.13, kev, clef, clef flash, GPT-6 Luna and Laya play Pac-Man against bot ghosts. The low latency of these models allows for real time play. We had each model play 100 games, published a leader board and open-sourced the repo so anyone can run their own model and join the ranking. Link to repo: https://github.com/opper-ai/jevman-benchmark/blob/main/CONTR... You can also join the game and play as Pac-Man yourself, and the ghosts are the models, either a mix of models or all jev, kev, clef etc. A game costs about 2 cent, all models are running via my startup opper, and we added free credits for everyone to try. It's pretty fun to play and surprisingly difficult to beat jev's highscore. Any feedback is more than welcome!",
-      "hn_comment_preview": "nico: Very cool, are you also testing local, cpu-runnable/trainable models/classifiers? I trained some to do some interesting things, including playing doom: https://github.com/nicobrenner/jeffy I’ll try training one for this benchmark, seems like fun\nNichoPaolucci: This is neat. At least I'm still better than the models at pac-man. Also love the idea of a shared pool for users to try things out. I was considering more of a crowdfunded approach for one of my toy projects, something like... Giving it $10 in credits to begin and somehow allowing users to feed a buck in if they wanted.\nbayarearefugee: Paying 2 cents per game to avoid playing it. What even is this reality.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "51",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=27,practical_tech=27,tools_agents=9,strategy_insight=7,industry_business=8",
-      "slot_scores": {
-        "practical_tech": 27,
-        "tools_agents": 9,
-        "strategy_insight": 7,
-        "industry_business": 8
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 27,
-          "strong_hits": [
-            "benchmark",
-            "latency",
-            "show hn"
-          ],
-          "support_hits": [
-            "testing"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "local + run"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "decision"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 8,
-          "strong_hits": [
-            "startup",
-            "launch"
-          ],
-          "support_hits": [
-            "startup"
-          ],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "benchmark",
-        "latency",
-        "show hn",
-        "testing",
-        "local + run"
-      ],
-      "detail_slug": "295dc21c79a57943fc6aaffd9b69b6a76672ca2f",
-      "is_english_source": true,
-      "sent_at": "2026-10-09T02:02:02.022627+00:00"
     }
   ],
   "topic_digests": {
