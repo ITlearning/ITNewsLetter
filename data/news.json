@@ -1,6 +1,587 @@
 {
   "items": [
     {
+      "id": "d3f1cac5f5dde7cc1e9a0bc7070a1bfedb140e16",
+      "title_hash": "73748b4196ce93de96e09f3a0e0b418447e01ccf",
+      "source": "GeekNews",
+      "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
+      "link": "https://news.hada.io/topic?id=38075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-29T17:35:01+00:00",
+      "summary": "AI 코딩 에이전트용 코드·문서 검색/읽기/수정 CLI Lancet v0.2.3 을 Rust 단일 바이너리로 만들었습니다. (MIT / Apache-2.0) 설계 원리는 단순합니다. \"인덱스는 안 열 파일만 거르고, 실제 평가는 풀 스캔과 같은 코드가 한다\"는 원칙으로 기존 툴 체인의 문제를 한 번에 풀었습니다. 같은 조건 비교(Compare like with like) 기본 auto 모드 는 (mtime, size, ctime, inode) 로 수정된 파일을 실시간 재스캔해 데몬 없이 항상 최신 결과를 내면서도(풀 스캔과 동급), ripgrep 대비 Linux v6.12 5.4~10.3배 , LLVM 7.2~8.9배 빠릅니다. --t …",
+      "fetched_at": "2026-11-29T18:35:27.539657+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "61",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=16,practical_tech=7,tools_agents=16,strategy_insight=5,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 16,
+        "strategy_insight": 5,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 16,
+          "strong_hits": [
+            "에이전트",
+            "cli"
+          ],
+          "support_hits": [
+            "툴"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [
+            "원칙"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트",
+        "cli",
+        "툴"
+      ],
+      "detail_slug": "d3f1cac5f5dde7cc1e9a0bc7070a1bfedb140e16",
+      "is_english_source": false,
+      "sent_at": "2026-11-29T18:36:10.420757+00:00"
+    },
+    {
+      "id": "15f111cefa5d9fbd49842fc7adcbcadbf4c15cd2",
+      "title_hash": "6fd2364fd45b451b5cff2ad8f2313396e14dc09f",
+      "source": "GeekNews",
+      "title": "Show GN: Markdown Preview Editor &amp; Diff - 미리보기에서 표를 고치고 바뀐 셀을 확인하는 VS Code 확장",
+      "link": "https://news.hada.io/topic?id=38066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-29T15:10:46+00:00",
+      "summary": "회사에서 AI로 테스트 케이스 초안을 만들고 Markdown 표로 검토하다 보니, 작성보다 수정할 때 더 손이 갔습니다. 미리보기에서 잘못된 셀을 발견해도 원문으로 돌아가 같은 셀을 다시 찾아야 했고, 한 단어만 고쳐도 Git diff에서는 표 한 줄을 통째로 읽어야 했습니다. 그래서 읽던 자리에서 바로 고치고, 무엇이 바뀌었는지도 표로 볼 수 있는 VS Code 확장을 만들었습니다. 미리보기에서 표 셀이나 문단을 수정하면 원본 .md 파일에 바로 반영됩니다. 이때 수정한 줄만 원본에 반영할 수 있는 경우에는 나머지 줄을 그대로 둡니다. 셀 하나를 고쳤는데 다른 줄의 공백이나 목록 기호까지 Git 변경 내역에 잡히는 일을 줄이기 위해서입니다. 비교할 때는 Git 커밋이나 브랜치, 다른 Markdown 파일을 선택할 수 있습니다. 예를 들어 테스트 케이스의 ‘기대 결과’만 고쳤다면, 렌더링된 표에서 해당 셀과 바뀐 단어를 확인할 수 있습니다. …",
+      "fetched_at": "2026-11-29T18:35:27.539657+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "54",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=9,practical_tech=0,tools_agents=4,strategy_insight=9,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 9,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 9,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "code + review"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "code + review"
+      ],
+      "detail_slug": "15f111cefa5d9fbd49842fc7adcbcadbf4c15cd2",
+      "is_english_source": false,
+      "sent_at": "2026-11-29T18:36:10.420757+00:00"
+    },
+    {
+      "id": "ef9bf9689accb526a639e3275fb39719f5c360af",
+      "title_hash": "d774b2fe96bb382c77c3a81f3db6b708f20d3311",
+      "source": "GeekNews",
+      "title": "쿼리 언어로서의 Lua",
+      "link": "https://news.hada.io/topic?id=38072&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-29T16:46:21+00:00",
+      "summary": "Rust 타입과 메서드로 구현한 Prela 에 Lua 기반 동적 쿼리 를 추가함. Rust 도구는 그대로 활용하면서도 쿼리마다 rustc로 컴파일해야 하는 일회성 쿼리의 부담을 줄이려는 시도임 Lua의 관계 연산자가 실제 데이터를 처리하는 대신 AST 노드 를 반환하고, 이를 Rust 백엔드로 전달함. Lua에 이미 있는 산술식과 변수를 활용해 별도 쿼리 문법과 파서 작성을 피함 연산자와 필드 접근을 재정의해 관계 연산을 구성하고, local 변수 로 데이터를 구체화하지 않는 뷰를 정의해 CTE처럼 사용함 집계에서는 Lua 클로저를 행마다 호출하지 않고 열 …",
+      "fetched_at": "2026-11-29T18:35:27.539657+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust"
+      ],
+      "detail_slug": "ef9bf9689accb526a639e3275fb39719f5c360af",
+      "is_english_source": false,
+      "sent_at": "2026-11-29T18:36:10.420757+00:00"
+    },
+    {
+      "id": "d1b0513c1ea7038dc1612d9715c619f2209dd570",
+      "title_hash": "4d0ce4af27b32d9b5ef7413e1efa15fd01751728",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "An exhaustive review of design tool hover areas",
+      "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "published_at": "2026-11-28T14:49:00+00:00",
+      "summary": "HN story type: story HN points: 106 HN comments: 11 HN top comments: analog31: I'm not a designer, but these kinds of tool features are everywhere, for instance re-sizing the columns of a spreadsheet. I used to consider Libre Office to be unusable because of this, but it has improved. Maybe I have poor hand-eye coordination, but precise mouse work is difficult for me. It's even hard just to place the cursor at the right place in a text editor. Often I miss by a character or two, then move th... snide: This is a perfect example of what strong UX designers do and why it's imperative to move beyond the pixels and the flat \"design\" of whatever the designer is giving you. So much of this work is invisible. I just ran into a similar problem yesterday trying to arrange a dockable set of playing cards. As you raise them from your hand, the hit zones for the mouse movements change. It's less about what you see and more... sarreph: Had not heard of Hammerspoon![0] Looks like very interesting automation software for Mac with JavaScript. Great article also. [0] - https://www.hammerspoon.org/",
+      "fetched_at": "2026-11-29T18:35:27.539657+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50678242",
+      "hn_story_type": "story",
+      "hn_points": "106",
+      "hn_comments_count": "11",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50678242",
+      "hn_item_text": "",
+      "hn_comment_preview": "analog31: I'm not a designer, but these kinds of tool features are everywhere, for instance re-sizing the columns of a spreadsheet. I used to consider Libre Office to be unusable because of this, but it has improved. Maybe I have poor hand-eye coordination, but precise mouse work is difficult for me. It's even hard just to place the cursor at the right place in a text editor. Often I miss by a character or two, then move th...\nsnide: This is a perfect example of what strong UX designers do and why it's imperative to move beyond the pixels and the flat \"design\" of whatever the designer is giving you. So much of this work is invisible. I just ran into a similar problem yesterday trying to arrange a dockable set of playing cards. As you raise them from your hand, the hit zones for the mouse movements change. It's less about what you see and more...\nsarreph: Had not heard of Hammerspoon![0] Looks like very interesting automation software for Mac with JavaScript. Great article also. [0] - https://www.hammerspoon.org/",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "43",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=19,practical_tech=4,tools_agents=19,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 19,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 19,
+          "strong_hits": [
+            "automation",
+            "cursor",
+            "ide"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "automation",
+        "cursor",
+        "ide",
+        "tool"
+      ],
+      "detail_slug": "d1b0513c1ea7038dc1612d9715c619f2209dd570",
+      "is_english_source": true,
+      "sent_at": "2026-11-29T18:36:10.420757+00:00"
+    },
+    {
+      "id": "5482e42e853cb82222add655d240ea4b0d78e728",
+      "title_hash": "1edf7ceee0b43886285a7f56c0191882fd1645e5",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "A portable SCTP userland stack",
+      "link": "https://github.com/sctplab/usrsctp",
+      "published_at": "2026-11-29T15:51:41+00:00",
+      "summary": "HN story type: story HN points: 18 HN comments: 8 HN top comments: Sean-Der: I have a huge soft spot for SCTP, I think it's a wonderful protocol. It's such a fun/clever hack that you can run it over UDP as well. It felt the best case for both worlds. I wrote a little bit about it here[0] I am still hoping to interview one of the protocol authors. It would be cool to hear the motivations, hopes and compromises it took to make it happen. [0] https://webrtcforthecurious.com/docs/07-data-commu... valorzard: This library is a bit outdated when it comes to keeping up with the newer specs. I’d recommend Pion’s SCTP library instead if you okay with Go, since they try to incorporate the latest research as best they can: https://github.com/pion/sctp If rust is more your speed, there is also SCTP-proto that’s used by a couple of other WebRTC implementations , but that lacks some of more recent RFCs for SCTP: https://github.... joshuanapoli: I was wondering what SCTP is for: > SCTP was originally designed to transport Public Switched Telephone Network (PSTN) signaling messages over IP networks. It is also suited to be used for other applications, for example, WebRTC. https://www.rfc-editor.org/info/rfc9260/ It looks meant for applications that don’t need TCP’s strict in-order delivery and want to avoid its head-of-line blocking.",
+      "fetched_at": "2026-11-29T18:35:27.539657+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50689083",
+      "hn_story_type": "story",
+      "hn_points": "18",
+      "hn_comments_count": "8",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50689083",
+      "hn_item_text": "",
+      "hn_comment_preview": "Sean-Der: I have a huge soft spot for SCTP, I think it's a wonderful protocol. It's such a fun/clever hack that you can run it over UDP as well. It felt the best case for both worlds. I wrote a little bit about it here[0] I am still hoping to interview one of the protocol authors. It would be cool to hear the motivations, hopes and compromises it took to make it happen. [0] https://webrtcforthecurious.com/docs/07-data-commu...\nvalorzard: This library is a bit outdated when it comes to keeping up with the newer specs. I’d recommend Pion’s SCTP library instead if you okay with Go, since they try to incorporate the latest research as best they can: https://github.com/pion/sctp If rust is more your speed, there is also SCTP-proto that’s used by a couple of other WebRTC implementations , but that lacks some of more recent RFCs for SCTP: https://github....\njoshuanapoli: I was wondering what SCTP is for: > SCTP was originally designed to transport Public Switched Telephone Network (PSTN) signaling messages over IP networks. It is also suited to be used for other applications, for example, WebRTC. https://www.rfc-editor.org/info/rfc9260/ It looks meant for applications that don’t need T...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "40",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=16,practical_tech=16,tools_agents=5,strategy_insight=9,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 16,
+        "tools_agents": 5,
+        "strategy_insight": 9,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 16,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "implementation",
+            "library"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 9,
+          "strong_hits": [
+            "signal"
+          ],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust",
+        "implementation",
+        "library",
+        "github.com"
+      ],
+      "detail_slug": "5482e42e853cb82222add655d240ea4b0d78e728",
+      "is_english_source": true,
+      "sent_at": "2026-11-29T18:36:10.420757+00:00"
+    },
+    {
+      "id": "787c6f45f68ced663913490b118d5d5c4b8f2d7e",
+      "title_hash": "2f7661b3de09388db2cd75530d3cc3513b5b4bd2",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Disk Utility needs loving care and attention",
+      "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "published_at": "2026-11-28T14:37:45+00:00",
+      "summary": "HN story type: story HN points: 132 HN comments: 84 HN top comments: a1o: The Windows equivalent (I think Windows Disk Management) is also similarly in need of care and attention, it performs better but can crash and hang in some rough ways while not always showing some proper error message, which lets you wondering if the error was a coincidence or not, forcing you to try again. I know there is a command line version on windows itself and also open source alternatives, but it would be... swiftcoder: I have only used DiskUtility from the command line for a number of macOS versions now - everything seems to work from there, and most of my more complex workflows haven't worked in the UI for several versions jwilliams: I’m having fond flashbacks of Snow Leopard. Can you imagine a release like that nowadays?",
+      "fetched_at": "2026-11-29T18:35:27.539657+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50678153",
+      "hn_story_type": "story",
+      "hn_points": "132",
+      "hn_comments_count": "84",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50678153",
+      "hn_item_text": "",
+      "hn_comment_preview": "a1o: The Windows equivalent (I think Windows Disk Management) is also similarly in need of care and attention, it performs better but can crash and hang in some rough ways while not always showing some proper error message, which lets you wondering if the error was a coincidence or not, forcing you to try again. I know there is a command line version on windows itself and also open source alternatives, but it would be...\nswiftcoder: I have only used DiskUtility from the command line for a number of macOS versions now - everything seems to work from there, and most of my more complex workflows haven't worked in the UI for several versions\njwilliams: I’m having fond flashbacks of Snow Leopard. Can you imagine a release like that nowadays?",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "43",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=19,practical_tech=9,tools_agents=19,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 19,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "open source"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 19,
+          "strong_hits": [
+            "workflow",
+            "ide",
+            "cli"
+          ],
+          "support_hits": [
+            "workflow"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "workflow",
+        "ide",
+        "cli"
+      ],
+      "detail_slug": "787c6f45f68ced663913490b118d5d5c4b8f2d7e",
+      "is_english_source": true,
+      "sent_at": "2026-11-29T18:36:10.420757+00:00"
+    },
+    {
+      "id": "69d292025139257a7ca7f8afb0ec7076029456ab",
+      "title_hash": "45938f183fd4923647c836a50ac029583cf80e94",
+      "source": "TechCrunch",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published_at": "2026-11-29T15:36:00+00:00",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "fetched_at": "2026-11-29T18:35:27.539657+00:00",
+      "source_priority_boost": "6",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "19",
+      "priority_signal": "slot=industry_business,boost=6,slot_score=13,practical_tech=-4,tools_agents=-4,strategy_insight=-4,industry_business=13",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": -4,
+        "strategy_insight": -4,
+        "industry_business": 13
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "funding"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "funding"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "funding"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 13,
+          "strong_hits": [
+            "funding"
+          ],
+          "support_hits": [
+            "venture"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "techcrunch.com"
+          ]
+        }
+      },
+      "matched_terms": [
+        "funding",
+        "venture",
+        "techcrunch.com"
+      ],
+      "detail_slug": "69d292025139257a7ca7f8afb0ec7076029456ab",
+      "is_english_source": true,
+      "sent_at": "2026-11-29T18:36:10.420757+00:00"
+    },
+    {
       "id": "269b23a9498c6163fd97bb439205a02797b1cd69",
       "title_hash": "8f846657ae07c2137f39fab9f3525d7d6d52b057",
       "source": "GeekNews",
@@ -165214,604 +165795,6 @@
       "detail_slug": "0bf2735e25a8f9d85486ccd55bb8422e8a3b4725",
       "is_english_source": false,
       "sent_at": "2026-10-10T07:10:43.512706+00:00"
-    },
-    {
-      "id": "6121ad2db0925a080211358305658d84d4156da9",
-      "title_hash": "4d8ee742e7a691a6c0091ebd099d344772b535d9",
-      "source": "GeekNews",
-      "title": "TypeSafe AI, 기업가치 약 11.3조원으로 약 1.3조원 투자 유치",
-      "link": "https://news.hada.io/topic?id=35089",
-      "published_at": "2026-10-10T00:39:18+00:00",
-      "summary": "TypeSafe AI 가 Andreessen Horowitz 주도로 기업가치 75억 달러($7.5b)에 8억 7,000만 달러($870m) 규모 시리즈 A 투자를 유치함 Sequoia Capital, 기존 투자자 DCVC, 엔젤 투자자들이 참여했으며 Martin Casado 가 이사회에 합류함 개발...",
-      "fetched_at": "2026-10-10T07:08:14.079507+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "52",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=7,practical_tech=1,tools_agents=0,strategy_insight=-1,industry_business=7",
-      "slot_scores": {
-        "practical_tech": 1,
-        "tools_agents": 0,
-        "strategy_insight": -1,
-        "industry_business": 7
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 1,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 7,
-          "strong_hits": [
-            "투자"
-          ],
-          "support_hits": [
-            "기업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "투자",
-        "기업"
-      ],
-      "detail_slug": "6121ad2db0925a080211358305658d84d4156da9",
-      "is_english_source": false,
-      "sent_at": "2026-10-10T07:10:43.512706+00:00"
-    },
-    {
-      "id": "b4543657105137c749a59a23224585af56f6b877",
-      "title_hash": "06d11fd9524b1ba2208f097504a59a1010263eab",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Next.js 16.4",
-      "link": "https://nextjs.org/blog/next-16-4",
-      "published_at": "2026-10-10T02:13:44+00:00",
-      "summary": "HN story type: story HN points: 19 HN comments: 18 HN top comments: prtmnth: I've found Vite + React SPA ( Tanstack Router/Query) with a Nodejs/Fast API to work so simply and so easy to reason about. The entire SSR and caching etc. thing adds a lot of mental overhead. Not to mention this stack can be deployed literally anywhere with great ease. zoul: One of the things I liked about Next is that it presented a “unified platform” instead of the fragmented sea of hacks that is web development. Eg. I was initially taken aback by having to use a special component for images but then it made sense when I realized the platform handles image optimization and stuff like that for me. But over time I lost the ability to reason about my Next code almost completely. Someti... swe_dima: I still much, much prefer the page router. The caching model is much simpler. Shame that they hired all the open source react maintainers and now nothing other than Tan stack gets developed.",
-      "fetched_at": "2026-10-10T07:08:14.079507+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50028855",
-      "hn_story_type": "story",
-      "hn_points": "19",
-      "hn_comments_count": "18",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50028855",
-      "hn_item_text": "",
-      "hn_comment_preview": "prtmnth: I've found Vite + React SPA ( Tanstack Router/Query) with a Nodejs/Fast API to work so simply and so easy to reason about. The entire SSR and caching etc. thing adds a lot of mental overhead. Not to mention this stack can be deployed literally anywhere with great ease.\nzoul: One of the things I liked about Next is that it presented a “unified platform” instead of the fragmented sea of hacks that is web development. Eg. I was initially taken aback by having to use a special component for images but then it made sense when I realized the platform handles image optimization and stuff like that for me. But over time I lost the ability to reason about my Next code almost completely. Someti...\nswe_dima: I still much, much prefer the page router. The caching model is much simpler. Shame that they hired all the open source react maintainers and now nothing other than Tan stack gets developed.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "47",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=23,practical_tech=23,tools_agents=2,strategy_insight=2,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 23,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 23,
-          "strong_hits": [
-            "open source",
-            "api",
-            "rag"
-          ],
-          "support_hits": [
-            "deploy",
-            "query"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "platform"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "api",
-        "rag",
-        "deploy",
-        "query"
-      ],
-      "detail_slug": "b4543657105137c749a59a23224585af56f6b877",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T07:10:43.512706+00:00"
-    },
-    {
-      "id": "4a10807f09760fe6368f4a21470cbd801ebf974c",
-      "title_hash": "3e03efe262d7a7282e6b05591c6efcced6eeca85",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Telegram Desktop vulnerability allowed any user's file to be stolen",
-      "link": "https://beaksec.github.io/posts/telegram-desktop-one-click-account-takeover/",
-      "published_at": "2026-10-10T03:02:47+00:00",
-      "summary": "HN story type: story HN points: 86 HN comments: 31 HN top comments: seeknotfind: Wow, that's pretty bad, but imagine if 50% of software allowed this to happen at any time, and it was discovered on December 1st, 2026. What would happen? usr1106: I don't use Telegram Desktop or Windows. But that's exactly the reason why I run Firefox in a firejail sandbox on Linux. The browser has only access to my Downloads folder. I know that it's considered untrusted and don't keep any files there for a long time. erelong: I thought telegram was flagged as insecure like a decade ago, it's never really been \"very secure\" Like any number of articles like this: https://hackernoon.com/7-reason-why-telegram-is-insecure-by-...",
-      "fetched_at": "2026-10-10T07:08:14.079507+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50029123",
-      "hn_story_type": "story",
-      "hn_points": "86",
-      "hn_comments_count": "31",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50029123",
-      "hn_item_text": "",
-      "hn_comment_preview": "seeknotfind: Wow, that's pretty bad, but imagine if 50% of software allowed this to happen at any time, and it was discovered on December 1st, 2026. What would happen?\nusr1106: I don't use Telegram Desktop or Windows. But that's exactly the reason why I run Firefox in a firejail sandbox on Linux. The browser has only access to my Downloads folder. I know that it's considered untrusted and don't keep any files there for a long time.\nerelong: I thought telegram was flagged as insecure like a decade ago, it's never really been \"very secure\" Like any number of articles like this: https://hackernoon.com/7-reason-why-telegram-is-insecure-by-...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "41",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=17,practical_tech=14,tools_agents=17,strategy_insight=9,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 17,
-        "strategy_insight": 9,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "sandbox",
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 17,
-          "strong_hits": [
-            "sandbox",
-            "ide",
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 9,
-          "strong_hits": [
-            "trust"
-          ],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "sandbox",
-        "ide",
-        "cli"
-      ],
-      "detail_slug": "4a10807f09760fe6368f4a21470cbd801ebf974c",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T07:10:43.512706+00:00"
-    },
-    {
-      "id": "944f59f22fa5a96674e4d3352d5f2ea11e2853f6",
-      "title_hash": "1dbe7dd88608837b4949619f0562994c125fb710",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Clinical trial of a prion disease drug candidate begins enrolling participants",
-      "link": "https://www.broadinstitute.org/news/clinical-trial-prion-disease-drug-candidate-begins-enrolling-participants",
-      "published_at": "2026-10-09T23:53:08+00:00",
-      "summary": "HN story type: story HN points: 42 HN comments: 5 HN top comments: chasil: Prion diseases include: -in sheep, scrapie -in humans, Kuru and Creutzfeldt-Jacob -in cows, BSE (\"mad cow\") -in deer, Chronic Wasting Disease (CWD) -in cats, feline spongiform encephalopathy Scrapie is particularly known, deadly, and long-lived. The toxin proteins can survive for a decade in soil, and infect a new host years after it emerged. https://en.wikipedia.org/wiki/Transmissible_spongiform_encep... rf15: It sadly sounds like it targets RNA for the production of all prion proteins (a somewhat important protein for normal brain function, but not essential) and doesn't do anything to clean up existing misfolded proteins. Even if successful, it will probably have side effects. Looking at the list of observed changes in mice this can be anything from destroying the sleep cycle to general memory problems. lbourdages: Prion diseases are one of the scarier things I've ever heard about. It is transmissible via fluids, but it can also just happen spontaneously in your body, and once that happens, it's basically a death sentence. There is so far still no cure. If this works, this will be a game changer.",
-      "fetched_at": "2026-10-10T07:08:14.079507+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50028027",
-      "hn_story_type": "story",
-      "hn_points": "42",
-      "hn_comments_count": "5",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50028027",
-      "hn_item_text": "",
-      "hn_comment_preview": "chasil: Prion diseases include: -in sheep, scrapie -in humans, Kuru and Creutzfeldt-Jacob -in cows, BSE (\"mad cow\") -in deer, Chronic Wasting Disease (CWD) -in cats, feline spongiform encephalopathy Scrapie is particularly known, deadly, and long-lived. The toxin proteins can survive for a decade in soil, and infect a new host years after it emerged. https://en.wikipedia.org/wiki/Transmissible_spongiform_encep...\nrf15: It sadly sounds like it targets RNA for the production of all prion proteins (a somewhat important protein for normal brain function, but not essential) and doesn't do anything to clean up existing misfolded proteins. Even if successful, it will probably have side effects. Looking at the list of observed changes in mice this can be anything from destroying the sleep cycle to general memory problems.\nlbourdages: Prion diseases are one of the scarier things I've ever heard about. It is transmissible via fluids, but it can also just happen spontaneously in your body, and once that happens, it's basically a death sentence. There is so far still no cure. If this works, this will be a game changer.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=12,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 12,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "production",
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 12,
-          "strong_hits": [
-            "ide",
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "production",
-        "api"
-      ],
-      "detail_slug": "944f59f22fa5a96674e4d3352d5f2ea11e2853f6",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T07:10:43.512706+00:00"
-    },
-    {
-      "id": "19d598c4210408ec6c9ab85643352ffc934335e7",
-      "title_hash": "4e2ece4b689b0a054d27f41e982c754fa16e2ac7",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Can you use autoregressive diffusion to generate market data?",
-      "link": "https://blog.janestreet.com/can-you-use-autoregressive-diffusion-to-generate-market-data/",
-      "published_at": "2026-10-09T14:56:13+00:00",
-      "summary": "HN story type: story HN points: 61 HN comments: 23 HN top comments: armcat: The real story here is this wonderful exposition in applying diffusion models to a time series data that is neither discrete nor continuous. It’s always fascinating to see diffusion models applied in different scenarios, same with diffusion language models. stult: There is no model of the market that can remain stably accurate because the market will inevitably incorporate the insights of any model that is accurate until those insights are no longer accurate arjie: Remarkable internship. Fairly dense write-up too. Everything is informative. Amusing degree of detail, though it makes sense it’s targeted at future interns. Why would you expect order inter-arrival to be normal? Surely an order arriving sort of boosts the probability of others, Hawkes-like. A nice little trick to get students talking I suppose. Jane Street interns impressive as always.",
-      "fetched_at": "2026-10-10T07:08:14.079507+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50021410",
-      "hn_story_type": "story",
-      "hn_points": "61",
-      "hn_comments_count": "23",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50021410",
-      "hn_item_text": "",
-      "hn_comment_preview": "armcat: The real story here is this wonderful exposition in applying diffusion models to a time series data that is neither discrete nor continuous. It’s always fascinating to see diffusion models applied in different scenarios, same with diffusion language models.\nstult: There is no model of the market that can remain stably accurate because the market will inevitably incorporate the insights of any model that is accurate until those insights are no longer accurate\narjie: Remarkable internship. Fairly dense write-up too. Everything is informative. Amusing degree of detail, though it makes sense it’s targeted at future interns. Why would you expect order inter-arrival to be normal? Surely an order arriving sort of boosts the probability of others, Hawkes-like. A nice little trick to get students talking I suppose. Jane Street interns impressive as always.",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "30",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=6,practical_tech=4,tools_agents=-2,strategy_insight=6,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": -2,
-        "strategy_insight": 6,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "future",
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "future",
-        "why"
-      ],
-      "detail_slug": "19d598c4210408ec6c9ab85643352ffc934335e7",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T07:10:43.512706+00:00"
-    },
-    {
-      "id": "bc398a5a78715d3c1e1209fd4197e32a83ed6508",
-      "title_hash": "22adab72ef35bc612d33a64ac1736cf2b3450dde",
-      "source": "GeekNews",
-      "title": "MXC - 샌드박스 코드 실행 시스템",
-      "link": "https://news.hada.io/topic?id=35092",
-      "published_at": "2026-10-10T00:48:19+00:00",
-      "summary": "MXC(Microsoft eXecution Container) 는 모델 출력, 플러그인, 도구 등 신뢰할 수 없는 코드를 Windows, Linux, macOS에서 격리 실행하는 시스템임 애플리케이션에 내장하는 SDK 형태로 동작하며, OS 네이티브 프로세스 샌드박스부터 전체 VM까지 여러 백엔드를 통...",
-      "fetched_at": "2026-10-10T02:58:18.133094+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "57",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=12,practical_tech=12,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 12,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 12,
-          "strong_hits": [
-            "container",
-            "sdk"
-          ],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "신뢰"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "container",
-        "sdk",
-        "코드"
-      ],
-      "detail_slug": "bc398a5a78715d3c1e1209fd4197e32a83ed6508",
-      "is_english_source": false,
-      "sent_at": "2026-10-10T03:01:01.081936+00:00"
-    },
-    {
-      "id": "eb1309fb6f68bcdb02447c2881e41844df742c8c",
-      "title_hash": "223cb0a7578ae36e65834f5ab13a3b726aeb78f3",
-      "source": "GeekNews",
-      "title": "a16z의 2026년 기술 시장 분석 - 소프트웨어에서 AI 인프라로 이동하는 투자",
-      "link": "https://news.hada.io/topic?id=35094",
-      "published_at": "2026-10-10T00:55:01+00:00",
-      "summary": "기술 산업이 시장 전체의 성장과 투자 흐름을 주도하며, 2026년 S&P 500 이익 증가분의 약 76% 를 차지함. 대형 클라우드 기업의 연간 설비투자는 약 8,000억 달러 , 2027년부터는 1조 달러 이상 으로 예상됨 AI 투자금은 GPU뿐 아니라",
-      "fetched_at": "2026-10-10T02:58:18.133094+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "56",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=11,practical_tech=-2,tools_agents=0,strategy_insight=-1,industry_business=11",
-      "slot_scores": {
-        "practical_tech": -2,
-        "tools_agents": 0,
-        "strategy_insight": -1,
-        "industry_business": 11
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [
-            "인프라"
-          ],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 11,
-          "strong_hits": [
-            "투자"
-          ],
-          "support_hits": [
-            "기업",
-            "시장",
-            "산업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "투자",
-        "기업",
-        "시장",
-        "산업"
-      ],
-      "detail_slug": "eb1309fb6f68bcdb02447c2881e41844df742c8c",
-      "is_english_source": false,
-      "sent_at": "2026-10-10T03:01:01.081936+00:00"
     }
   ],
   "topic_digests": {
