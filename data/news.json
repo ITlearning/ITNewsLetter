@@ -1,6 +1,593 @@
 {
   "items": [
     {
+      "id": "70be88505f954f2bef88ea01324fcf5b745ae12d",
+      "title_hash": "0cdfac0fe44fe8f84a7cbb2e0f968bc3a1cf1c90",
+      "source": "GeekNews",
+      "title": "셀프 호스팅 소프트웨어 개발 공장",
+      "link": "https://news.hada.io/topic?id=38118&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-30T08:39:50+00:00",
+      "summary": "집의 상시 가동 서버에서 프로젝트별 VM과 Claude Code 에이전트 를 실행하고, Forgejo 이슈로 작업을 지시하는 원격 개발 환경을 구축함 VLAN 분리와 비밀정보 프록시 로 개발 VM, 지원 서비스, CI 실행기를 격리하고, 배포용 SSH 키는 에이전트가 접근할 수 없는 별도 서비스로 옮김 자체 제어 도구 kamino 가 VM 생성부터 저장소 권한, 비밀정보, 개발 도구까지 구성해, 손상된 환경을 수작업 없이 재생성할 수 있도록 함 자체 하네스 tipoca 가 이슈 기반 작업과 정기 작업을 조율하며, 외부 입력을 받는 정기 작업은 낮은 권한으로 실 …",
+      "fetched_at": "2026-11-30T14:59:44.771926+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "65",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=20,practical_tech=-4,tools_agents=20,strategy_insight=3,industry_business=5",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 20,
+        "strategy_insight": 3,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "ipo"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 20,
+          "strong_hits": [
+            "claude code",
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "ipo"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "에이전트",
+        "claude + code"
+      ],
+      "detail_slug": "70be88505f954f2bef88ea01324fcf5b745ae12d",
+      "is_english_source": false,
+      "sent_at": "2026-11-30T15:00:37.094302+00:00"
+    },
+    {
+      "id": "debf28f9b4a9572242c85c30b2e7e112e65b186f",
+      "title_hash": "1ec690995e89c0efed098c8927bfb50c224551a1",
+      "source": "GeekNews",
+      "title": "Show GN: 리펜 - 노션을 오픈소스로 다시 만들어 보고 있습니다",
+      "link": "https://news.hada.io/topic?id=38116&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-30T08:24:51+00:00",
+      "summary": "안녕하세요. 노션을 오픈소스(AGPL-3.0)로 다시 만들어 보고 있는 리펜을 조심스럽게 소개드립니다. 아직 부족한 점이 많지만, 여러분의 의견을 듣고 싶어 올려 봅니다. 노션처럼 페이지와 데이터베이스(표·보드·캘린더·갤러리 등), 관계·롤업·수식, 템플릿, 댓글을 쓸 수 있도록 만들고 있습니다. 맥·윈도 앱이나 NAS·도커에 직접 설치해 쓰는 방식입니다. 데이터는 폴더 하나(SQLite)에 남고, 블록·파일 개수 제한은 두지 않았습니다. 노션 작업공간을 페이지·DB·관계·파일까지 옮겨 올 수 있게 해 두었습니다. 다만 아직 매끄럽지 않 …",
+      "fetched_at": "2026-11-30T14:59:44.771926+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "sql"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "sql"
+      ],
+      "detail_slug": "debf28f9b4a9572242c85c30b2e7e112e65b186f",
+      "is_english_source": false,
+      "sent_at": "2026-11-30T15:00:37.094302+00:00"
+    },
+    {
+      "id": "6c1112f5befdf2c0534698f65475d95e6030caec",
+      "title_hash": "80abe38057b6a86efdd07477613a4755395f4a57",
+      "source": "GeekNews",
+      "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
+      "link": "https://news.hada.io/topic?id=38109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-30T05:31:51+00:00",
+      "summary": "개요 우리는 수년 동안 AI 에이전트가 작성한 모든 라인을 검토하는 방식을 고수해왔다. 다만 에이전트가 사람이 읽는 속도보다 훨씬 빠르게 많은 양을 생성하는 현재에 와서는 다른 접근 방식이 필요하다. 사실 우리는 코드 읽기를 두번이나 멈췄었다. 첫 읽기 멈춤 JVM이 처음 나왔을 때, c/c++ 개발자는 메모리 해제 타이밍을 모른 채 시스템 운영이 잘 되지 않을거라 생각했다. 하지만 지금은 대규모 시스템의 대부분이 JVM 위에서 작동하는 성공을 거뒀다. 이 때, 우리는 제어권을 잃은게 아니라 불투명한 부분을 관찰하는 도구들( …",
+      "fetched_at": "2026-11-30T14:59:44.771926+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=2,tools_agents=9,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트"
+      ],
+      "detail_slug": "6c1112f5befdf2c0534698f65475d95e6030caec",
+      "is_english_source": false,
+      "sent_at": "2026-11-30T15:00:37.094302+00:00"
+    },
+    {
+      "id": "f749b5aa2b910ee4114fc94e230cca09bf9c6203",
+      "title_hash": "c9e3fff1a276e6d0fadc4aef60b6e2414b681c42",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "published_at": "2026-11-30T12:09:28+00:00",
+      "summary": "HN story type: story HN points: 429 HN comments: 144 HN top comments: chantepierre: Anecdata as I don't produce ML projects, but anytime I've used Claude Code to work on tickets related to the ChatGPT or Mistral (my customers use them in addition to Claude) sandbox capabilities preventing correct use of some MCP tools, it started to get very lazy, almost refusing to work on it, with a condescending tone. This never happens elsewhere in this project. For a concrete example, instead of searching th... Schlagbohrer: I once tested normal Qwen3.6 against abliterated Qwen3.6 to find out what exactly the refusals were. I asked normal Qwen, \"Give me a list of things you would refuse to help me with\". And surprisingly the top 3 items were related to LLM development: \"I will not help you train an LLM\" nor design one nor edit one. I thought about it and it made sense that AI labs do not want their competitors (anyone in the world out... oceansky: There's been a couple posts about this here. Including Anthropic saying Claude \"has not been trained to sabotage work\", which could be a weasel word to say it's on their system prompt. source: https://x.com/edwinarbus/status/2126507795642187855 A repo for sabotage tracking: https://github.com/ibehnam/saboshi A small experiment trying to measure it: https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "fetched_at": "2026-11-30T14:59:44.771926+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50698797",
+      "hn_story_type": "story",
+      "hn_points": "429",
+      "hn_comments_count": "144",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50698797",
+      "hn_item_text": "",
+      "hn_comment_preview": "chantepierre: Anecdata as I don't produce ML projects, but anytime I've used Claude Code to work on tickets related to the ChatGPT or Mistral (my customers use them in addition to Claude) sandbox capabilities preventing correct use of some MCP tools, it started to get very lazy, almost refusing to work on it, with a condescending tone. This never happens elsewhere in this project. For a concrete example, instead of searching th...\nSchlagbohrer: I once tested normal Qwen3.6 against abliterated Qwen3.6 to find out what exactly the refusals were. I asked normal Qwen, \"Give me a list of things you would refuse to help me with\". And surprisingly the top 3 items were related to LLM development: \"I will not help you train an LLM\" nor design one nor edit one. I thought about it and it made sense that AI labs do not want their competitors (anyone in the world out...\noceansky: There's been a couple posts about this here. Including Anthropic saying Claude \"has not been trained to sabotage work\", which could be a weasel word to say it's on their system prompt. source: https://x.com/edwinarbus/status/2126507795642187855 A repo for sabotage tracking: https://github.com/ibehnam/saboshi A small...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "56",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=32,practical_tech=9,tools_agents=32,strategy_insight=2,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 32,
+        "strategy_insight": 2,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "sandbox"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 32,
+          "strong_hits": [
+            "claude code",
+            "sandbox",
+            "mcp",
+            "llm"
+          ],
+          "support_hits": [
+            "prompt",
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "customers"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "sandbox",
+        "mcp",
+        "llm",
+        "prompt",
+        "tool",
+        "claude + code"
+      ],
+      "detail_slug": "f749b5aa2b910ee4114fc94e230cca09bf9c6203",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T15:00:37.094302+00:00"
+    },
+    {
+      "id": "44305f93c8d2a59ea25a4362104309f94262a67c",
+      "title_hash": "6972b421fb67e91d7cf3665d9fcd53927240cc82",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "link": "https://github.com/QuixiAI/nvdriver",
+      "published_at": "2026-11-30T12:24:47+00:00",
+      "summary": "HN story type: story HN points: 197 HN comments: 164 HN top comments: diydsp: Having worked briefly on GPU drivers (amd ex-ati) I'm curious how this can be done. There were myriad details inside that code that related directly to particular controls deep in the basics (micro cache enables, chicken bits, N-1 toggles, memory access radices, etc). Many of them were set once, not dynamically. And clearly not documented anywhere outside HQ. And almost none had a visible effect...until a long cha... mattr03: Genuine question: how can you claim your code is a clean-room re-implementation when you're using LLMs? mootothemax: All of my Christmases have come at once! A while back I built up a 4u supermicro system with 8x GV100 32GB cards in it, plus a bunch of power, RAM and disk. It is the single noisiest server I've ever encountered. Even by server standards, it sounds monsterous , and I feel sorry for my neighbours sitting inside other buildings when it's first starting up. Noise aside, it's been an absolute blast to test and experim...",
+      "fetched_at": "2026-11-30T14:59:44.771926+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50698903",
+      "hn_story_type": "story",
+      "hn_points": "197",
+      "hn_comments_count": "164",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50698903",
+      "hn_item_text": "",
+      "hn_comment_preview": "diydsp: Having worked briefly on GPU drivers (amd ex-ati) I'm curious how this can be done. There were myriad details inside that code that related directly to particular controls deep in the basics (micro cache enables, chicken bits, N-1 toggles, memory access radices, etc). Many of them were set once, not dynamically. And clearly not documented anywhere outside HQ. And almost none had a visible effect...until a long cha...\nmattr03: Genuine question: how can you claim your code is a clean-room re-implementation when you're using LLMs?\nmootothemax: All of my Christmases have come at once! A while back I built up a 4u supermicro system with 8x GV100 32GB cards in it, plus a bunch of power, RAM and disk. It is the single noisiest server I've ever encountered. Even by server standards, it sounds monsterous , and I feel sorry for my neighbours sitting inside other buildings when it's first starting up. Noise aside, it's been an absolute blast to test and experim...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "43",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=15,strategy_insight=7,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 19,
+        "tools_agents": 15,
+        "strategy_insight": 7,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 19,
+          "strong_hits": [
+            "cache",
+            "rust"
+          ],
+          "support_hits": [
+            "implementation"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 15,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "noise"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "cache",
+        "rust",
+        "implementation",
+        "github.com"
+      ],
+      "detail_slug": "44305f93c8d2a59ea25a4362104309f94262a67c",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T15:00:37.094302+00:00"
+    },
+    {
+      "id": "c863e515bfde8923e93d4e9eba2065b8b4bab249",
+      "title_hash": "0868f9cc0bd9c368c15c8bf76e61ab031883ea05",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "link": "https://rtfeldman.com/roc-0.1.0",
+      "published_at": "2026-11-30T12:15:41+00:00",
+      "summary": "HN story type: story HN points: 148 HN comments: 22 HN top comments: oDot: I'm the developer behind the screenwriting software mentioned in the post. Roc has been so pleasant to use considered it's still so early. I've read elsewhere a comment by Richard where he said that naive programming in Roc should result in fast code. That is very true. I basically enforce software design and architecture that allow for speed, and I don't have to worry about finagling the language into running fas... dzonga: rich is a nice guy. language makers called rich are nice people. elm is where I learnt functional programming - concepts were easier to grasp for someone like me compared to oop. sadly now with llms the art of programming languages might be forgotten since llms now write all the code n review it :( tarr11: The timing of this is interesting to me. I have always been a fan of Elm. I have been building an app platform on top of Rust for a few months, and have run into a series of problems and I sometimes wish I could use something more purely functional such as this. It offers a lot of guarantees that I want such as memory safety and side-effect-free code, and have had to try and build myself (probably poorly) in my ow...",
+      "fetched_at": "2026-11-30T14:59:44.771926+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50698834",
+      "hn_story_type": "story",
+      "hn_points": "148",
+      "hn_comments_count": "22",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50698834",
+      "hn_item_text": "",
+      "hn_comment_preview": "oDot: I'm the developer behind the screenwriting software mentioned in the post. Roc has been so pleasant to use considered it's still so early. I've read elsewhere a comment by Richard where he said that naive programming in Roc should result in fast code. That is very true. I basically enforce software design and architecture that allow for speed, and I don't have to worry about finagling the language into running fas...\ndzonga: rich is a nice guy. language makers called rich are nice people. elm is where I learnt functional programming - concepts were easier to grasp for someone like me compared to oop. sadly now with llms the art of programming languages might be forgotten since llms now write all the code n review it :(\ntarr11: The timing of this is interesting to me. I have always been a fan of Elm. I have been building an app platform on top of Rust for a few months, and have run into a series of problems and I sometimes wish I could use something more purely functional such as this. It offers a lot of guarantees that I want such as memory safety and side-effect-free code, and have had to try and build myself (probably poorly) in my ow...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=12,strategy_insight=8,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 12,
+        "strategy_insight": 8,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "architecture",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "code + review"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "architecture",
+        "rust"
+      ],
+      "detail_slug": "c863e515bfde8923e93d4e9eba2065b8b4bab249",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T15:00:37.094302+00:00"
+    },
+    {
+      "id": "6eb6611fc1be1214d2429250325f38c6a5911bb7",
+      "title_hash": "ccc5b1357dd8a046876ab600646e141dd4374296",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Letter to a Junior Technical Writer",
+      "link": "https://passo.uno/letter-to-a-junior-tech-writer/",
+      "published_at": "2026-11-30T12:48:22+00:00",
+      "summary": "HN story type: story HN points: 14 HN comments: 3 HN top comments: oblo_mov: I enjoyed your letter. It all comes down to agency, broad knowledge, taste and relentless optimism. Well written. FLeXMurphy: Perfect. Monday morning cope, as always right on schedule.",
+      "fetched_at": "2026-11-30T14:59:44.771926+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50699102",
+      "hn_story_type": "story",
+      "hn_points": "14",
+      "hn_comments_count": "3",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50699102",
+      "hn_item_text": "",
+      "hn_comment_preview": "oblo_mov: I enjoyed your letter. It all comes down to agency, broad knowledge, taste and relentless optimism. Well written.\nFLeXMurphy: Perfect. Monday morning cope, as always right on schedule.",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "31",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 2,
+        "strategy_insight": 7,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "taste"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "taste"
+      ],
+      "detail_slug": "6eb6611fc1be1214d2429250325f38c6a5911bb7",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T15:00:37.094302+00:00"
+    },
+    {
       "id": "cbd0ca436f3e3eef09136c21ff79d4363e69e42b",
       "title_hash": "e797fe09ecd13de069438130ca6c60350d3db752",
       "source": "GeekNews",
@@ -165245,587 +165832,6 @@
       "detail_slug": "1b890af5bf28271ebf08d8d61c8286556903817d",
       "is_english_source": false,
       "sent_at": "2026-10-11T03:59:44.579239+00:00"
-    },
-    {
-      "id": "ba3d4599d2c626de4836477a7c74349db4669782",
-      "title_hash": "9babb3ecb8fa2d0751e8558a6f6d721e700dcffb",
-      "source": "GeekNews",
-      "title": "도시는 당신이 짓지 않길 바라는 도시 건설 게임",
-      "link": "https://news.hada.io/topic?id=35141",
-      "published_at": "2026-10-11T00:32:20+00:00",
-      "summary": "Discretionary Review 는 기술 산업 호황 속 주택이 부족한 샌프란시스코에서 개발업자가 되어 주택 건설을 추진하는 시뮬레이션 게임임 부지를 골라 계획을 세운 뒤 환경 검토, 위원회 심의, 이의 제기, 소송, 허가 절차를 거쳐야 하며, 이후에도 사업성 이 남아 있...",
-      "fetched_at": "2026-10-11T03:57:27.456299+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "52",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=7,practical_tech=-4,tools_agents=0,strategy_insight=3,industry_business=7",
-      "slot_scores": {
-        "practical_tech": -4,
-        "tools_agents": 0,
-        "strategy_insight": 3,
-        "industry_business": 7
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "소송"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "소송"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 7,
-          "strong_hits": [
-            "소송"
-          ],
-          "support_hits": [
-            "산업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "소송",
-        "산업"
-      ],
-      "detail_slug": "ba3d4599d2c626de4836477a7c74349db4669782",
-      "is_english_source": false,
-      "sent_at": "2026-10-11T03:59:44.579239+00:00"
-    },
-    {
-      "id": "47fb0c826be3336cd91111058cb3c61f58663f48",
-      "title_hash": "11d4c08d25ce99df50a9c48a93c9f95f5b9502a6",
-      "source": "GeekNews",
-      "title": "Eve - 디렉터리 하나로 AI 에이전트를 정의하고 배포하는 Vercel 프레임워크",
-      "link": "https://news.hada.io/topic?id=35140",
-      "published_at": "2026-10-11T00:30:02+00:00",
-      "summary": "에이전트 개발자가 Markdown과 TypeScript 파일만으로 에이전트를 실행하거나 배포할 수 있는 프레임워크 지침, 도구, 채널을 정의하고 상태를 유지하며, 웹 개발의 Next.js처럼 파일 구조와 실행 인프라를 함께 제공 instructions.md 에 역할과 기본 지침을 작성하면 최소 에이...",
-      "fetched_at": "2026-10-11T03:57:27.456299+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=7,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "typescript"
-          ],
-          "support_hits": [
-            "인프라"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "47fb0c826be3336cd91111058cb3c61f58663f48",
-      "is_english_source": false,
-      "sent_at": "2026-10-11T03:59:44.579239+00:00"
-    },
-    {
-      "id": "cb37622a0b7859265f4502a13d71ce88197965de",
-      "title_hash": "8ac263790c693d8c8a5601fa39fe604560d2a093",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Build your own decision model",
-      "link": "https://nishtahir.com/build-your-own-decision-model/",
-      "published_at": "2026-10-10T22:50:10+00:00",
-      "summary": "HN story type: story HN points: 165 HN comments: 31 HN top comments: sn0n: I saw Jev and without understanding it said to myself, “I can build that!” And brainstormed some weird Alex trebek jeopardy generator I called trebek, a bun ran typescript app that you give it an input, it decides if it’s a category, question or answer then generates what’s missing. Trained a SQLite-vec database on the English language for a few days with a small qwen embedding model to add vec embeds to the db th... nico: This is very cool. If you are looking for something similar but more lightweight, that you can run (and train) on CPU, try out Jeffy: https://jeffyclassify.com/ On GitHub: https://github.com/nicobrenner/jeffy ford: These are neat - and the source of the many Jev clones we've seen. I think their recent funding round is in part because of their algorithms/data. It remains to be seen if that's a big enough edge to be worth 1 billion+ dollars",
-      "fetched_at": "2026-10-11T03:57:27.456299+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50037949",
-      "hn_story_type": "story",
-      "hn_points": "165",
-      "hn_comments_count": "31",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50037949",
-      "hn_item_text": "",
-      "hn_comment_preview": "sn0n: I saw Jev and without understanding it said to myself, “I can build that!” And brainstormed some weird Alex trebek jeopardy generator I called trebek, a bun ran typescript app that you give it an input, it decides if it’s a category, question or answer then generates what’s missing. Trained a SQLite-vec database on the English language for a few days with a small qwen embedding model to add vec embeds to the db th...\nnico: This is very cool. If you are looking for something similar but more lightweight, that you can run (and train) on CPU, try out Jeffy: https://jeffyclassify.com/ On GitHub: https://github.com/nicobrenner/jeffy\nford: These are neat - and the source of the many Jev clones we've seen. I think their recent funding round is in part because of their algorithms/data. It remains to be seen if that's a big enough edge to be worth 1 billion+ dollars",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "44",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=20,practical_tech=20,tools_agents=3,strategy_insight=3,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 20,
-        "tools_agents": 3,
-        "strategy_insight": 3,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 20,
-          "strong_hits": [
-            "typescript",
-            "embedding",
-            "database",
-            "sql"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 3,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [
-            "decision"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "funding"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "typescript",
-        "embedding",
-        "database",
-        "sql"
-      ],
-      "detail_slug": "cb37622a0b7859265f4502a13d71ce88197965de",
-      "is_english_source": true,
-      "sent_at": "2026-10-11T03:59:44.579239+00:00"
-    },
-    {
-      "id": "ddee0939de86f7e600133ca59f77958dd589340a",
-      "title_hash": "2c033f27c44a1706302940e3a27f469302055100",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter",
-      "link": "https://momo5502.com/posts/2026-10-09-game-decompilation/",
-      "published_at": "2026-10-11T02:02:38+00:00",
-      "summary": "HN story type: story HN points: 59 HN comments: 41 HN top comments: brandonpelfrey: Unless you explicitly need byte-matching decompilation, there are significantly faster ways to produce a decompilation/C which is functionally equivalent. I need to post about this. What's been working for me is that for every function, Agent A is tasked with writing some code which is semantically equivalent to the original assembly, but not necessarily exactly the same. Agent A also writes tests. Agent A submits... aetherspawn: The reason this cost so much is because the AI has the ridiculous goal of getting identical assembly output. The agents would have had to mess around with compiler versions, optimisation options, and the phase of the moon as well. If you just went for functional equivalence, it would probably cost 10x or 100x less tokens. Another false economy was using Sonnet instead of a more intelligent model like Sol 6.1 (1),... nvme0n1p1: > The avid reader of my blog might have noticed that I had previously written two posts that have since been removed. Everyone else might now be wondering which game I am talking about. To both of you I can only say that corporate America was here to ruin our fun. Call of Duty: Modern Warfare 2 (2009) https://web.archive.org/web/20260925153118/https://momo5502.... https://web.archive.org/web/20260925153131/https:/...",
-      "fetched_at": "2026-10-11T03:57:27.456299+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50039092",
-      "hn_story_type": "story",
-      "hn_points": "59",
-      "hn_comments_count": "41",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50039092",
-      "hn_item_text": "",
-      "hn_comment_preview": "brandonpelfrey: Unless you explicitly need byte-matching decompilation, there are significantly faster ways to produce a decompilation/C which is functionally equivalent. I need to post about this. What's been working for me is that for every function, Agent A is tasked with writing some code which is semantically equivalent to the original assembly, but not necessarily exactly the same. Agent A also writes tests. Agent A submits...\naetherspawn: The reason this cost so much is because the AI has the ridiculous goal of getting identical assembly output. The agents would have had to mess around with compiler versions, optimisation options, and the phase of the moon as well. If you just went for functional equivalence, it would probably cost 10x or 100x less tokens. Another false economy was using Sonnet instead of a more intelligent model like Sol 6.1 (1),...\nnvme0n1p1: > The avid reader of my blog might have noticed that I had previously written two posts that have since been removed. Everyone else might now be wondering which game I am talking about. To both of you I can only say that corporate America was here to ruin our fun. Call of Duty: Modern Warfare 2 (2009) https://web.a...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=9,tools_agents=14,strategy_insight=2,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 14,
-        "strategy_insight": 2,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "compiler"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ai agent",
-            "ide"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "compiler"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ai agent",
-        "ide",
-        "agent"
-      ],
-      "detail_slug": "ddee0939de86f7e600133ca59f77958dd589340a",
-      "is_english_source": true,
-      "sent_at": "2026-10-11T03:59:44.579239+00:00"
-    },
-    {
-      "id": "fb69760e91b82bdf746bd155a989aff3d9d7e5fd",
-      "title_hash": "0c3bf13768b598f425b6d4abb5c8f3c422b4f429",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Diffle, a keyboard-centric diff viewer with LSP support",
-      "link": "https://github.com/moritzwilksch/diffle",
-      "published_at": "2026-10-08T15:23:19+00:00",
-      "summary": "HN story type: story HN points: 19 HN comments: 1 HN top comments: jens-ox: Very nice. I still don’t understand how the Pierre Computer Company manages to mog GitHub so hard in terms code diffing performance.",
-      "fetched_at": "2026-10-11T03:57:27.456299+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50006930",
-      "hn_story_type": "story",
-      "hn_points": "19",
-      "hn_comments_count": "1",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50006930",
-      "hn_item_text": "",
-      "hn_comment_preview": "jens-ox: Very nice. I still don’t understand how the Pierre Computer Company manages to mog GitHub so hard in terms code diffing performance.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "41",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=17,practical_tech=17,tools_agents=5,strategy_insight=2,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 17,
-        "tools_agents": 5,
-        "strategy_insight": 2,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 17,
-          "strong_hits": [
-            "performance",
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 5,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "company"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "performance",
-        "show hn",
-        "github.com"
-      ],
-      "detail_slug": "fb69760e91b82bdf746bd155a989aff3d9d7e5fd",
-      "is_english_source": true,
-      "sent_at": "2026-10-11T03:59:44.579239+00:00"
-    },
-    {
-      "id": "675219dc805b80cb3634917396086ba6215ca6b6",
-      "title_hash": "c57ab2bc60e71e02ac5fddb598ddf165d58c92e4",
-      "source": "TechCrunch",
-      "title": "Petra Power looks to modernize energy for data centers and defense vehicles",
-      "link": "https://techcrunch.com/2026/10/10/petra-power-looks-to-modernize-energy-for-data-centers-and-defense-vehicles/",
-      "published_at": "2026-10-10T17:00:00+00:00",
-      "summary": "The startup says its fuel cells are super efficient and cut fuel costs during a time when the tech industry can’t get enough electricity.",
-      "fetched_at": "2026-10-11T03:57:27.456299+00:00",
-      "source_priority_boost": "6",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "21",
-      "priority_signal": "slot=industry_business,boost=6,slot_score=15,practical_tech=0,tools_agents=0,strategy_insight=0,industry_business=15",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 0,
-        "strategy_insight": 0,
-        "industry_business": 15
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 15,
-          "strong_hits": [
-            "startup"
-          ],
-          "support_hits": [
-            "industry",
-            "startup"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "techcrunch.com"
-          ]
-        }
-      },
-      "matched_terms": [
-        "startup",
-        "industry",
-        "techcrunch.com"
-      ],
-      "detail_slug": "675219dc805b80cb3634917396086ba6215ca6b6",
-      "is_english_source": true,
-      "sent_at": "2026-10-11T03:59:44.579239+00:00"
-    },
-    {
-      "id": "233f36ef9bfcdd1e1f39c86f85d187e56b3daf63",
-      "title_hash": "ad950caa8b8d219c42672558580af9ce23d82b7b",
-      "source": "GeekNews",
-      "title": "Apple/macOS, 공식 Unix 등록부에서 조용히 삭제됨",
-      "link": "https://news.hada.io/topic?id=35129",
-      "published_at": "2026-10-10T17:36:18+00:00",
-      "summary": "The Open Group의 UNIX 인증 제품 등록부 에 IBM, Hewlett Packard Enterprise, The SCO Group 제품이 나열돼 있으며, 제공된 목록에는 Apple/macOS가 없음 Single UNIX Specification 을 완전히 준수하고 인증받은 시스템만 UNIX 상표를 사용할 수...",
-      "fetched_at": "2026-10-10T23:48:10.557098+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "spec"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "enterprise"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "spec"
-      ],
-      "detail_slug": "233f36ef9bfcdd1e1f39c86f85d187e56b3daf63",
-      "is_english_source": false,
-      "sent_at": "2026-10-10T23:50:29.902780+00:00"
     }
   ],
   "topic_digests": {
