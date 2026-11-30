@@ -1,6 +1,585 @@
 {
   "items": [
     {
+      "id": "cbd0ca436f3e3eef09136c21ff79d4363e69e42b",
+      "title_hash": "e797fe09ecd13de069438130ca6c60350d3db752",
+      "source": "GeekNews",
+      "title": "Show GN: Meshive - 에이전트로 GPU를 통한 ComfyUI, Task를 돌리는 GPU 클라우드",
+      "link": "https://news.hada.io/topic?id=38107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-30T04:46:30+00:00",
+      "summary": "안녕하세요. GPU 클라우드 Meshive 를 만들고 있습니다. 요즘은 다들 개인 에이전트를 쓰고 있어서, GPU 도 바로 편하게 쓸 수 있도록 만들었습니다. ChatGPT 나 Codex, Claude Code 에서 \"5090으로 ComfyUI 하나 띄워줘\" 하면 띄워주고, 파이썬 스크립트를 주면서 Task 로 돌려달라고 해도 됩니다. 다 쓰면 꺼달라고 하면 되고, 얼마 나갔는지도 물어볼 수 있습니다. 돈이 나가거나 뭔가 지워지는 요청은 먼저 내용을 보여주게 해뒀습니다. ChatGPT 는 Plugins 에서 Meshive 를 찾으시면 되고, Claude Code 는 아래 한 줄이면 붙습니다. …",
+      "fetched_at": "2026-11-30T10:54:49.370848+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "72",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=27,practical_tech=0,tools_agents=27,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 27,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 27,
+          "strong_hits": [
+            "claude code",
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [
+            "plugin"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "codex",
+        "에이전트",
+        "plugin",
+        "claude + code"
+      ],
+      "detail_slug": "cbd0ca436f3e3eef09136c21ff79d4363e69e42b",
+      "is_english_source": false,
+      "sent_at": "2026-11-30T10:55:39.023177+00:00"
+    },
+    {
+      "id": "41263298a13e8da3b8815655db14fb4c198b5e22",
+      "title_hash": "ee1ee856b8d20f5cbf05622610f2091a47ebd0e1",
+      "source": "GeekNews",
+      "title": "Show GN: EasyDown - 공개 게시물 URL을 영상·이미지·오디오 데이터로 정리하는 API",
+      "link": "https://news.hada.io/topic?id=38122&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-30T10:02:31+00:00",
+      "summary": "안녕하세요. EasyDown을 만든 Zhang Bo입니다. 제가 직접 만든 웹사이트로 생계를 꾸리면서, 필요한 분들에게도 도움이 되고 싶습니다. 서로에게 도움이 되는 서비스를 만드는 것이 제 목표입니다. EasyDown의 개발자 API는 지원하는 공개 게시물 URL을 받아 영상, 이미지, 오디오 정보를 공통 형식으로 정리합니다. 여러 플랫폼을 연동할 때 플랫폼마다 다른 응답을 처리해야 하는 부담을 줄이기 위해 만들었습니다. 계정을 만든 뒤 API 키를 발급받으면, 처리할 권한이 있는 공개 게시물 URL로 POST /api/v1/parse를 호출해 볼 수 있습니다. 개발자 API는 크레딧 방식으로 운영하며, 반환되는 미디어 종류는 플랫폼과 게시물에 따라 달라집니다. …",
+      "fetched_at": "2026-11-30T10:54:49.370848+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "api"
+      ],
+      "detail_slug": "41263298a13e8da3b8815655db14fb4c198b5e22",
+      "is_english_source": false,
+      "sent_at": "2026-11-30T10:55:39.023177+00:00"
+    },
+    {
+      "id": "d832f854ee175f65016c2a85b773339ef86e2ab9",
+      "title_hash": "45914885a002db00a29613b414ac26df1b1f6bbe",
+      "source": "GeekNews",
+      "title": "Claude와 내가 왜소행성 후보를 발견했다",
+      "link": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-11-30T02:31:58+00:00",
+      "summary": "Claude와 함께 발견한 왜소행성 후보 는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼 칠레 Rubin Observatory의 2025년 관측 자료 에서 처음 흔적을 찾았으며, 분석 도중 출시된 Claude 모델 Fable 5.2 가 궤도 코드의 버그를 찾아 과거 관측 자료와 연결할 수 있었음 과거 공개 망원경 영상에 약 500억 개 궤도 를 대조해 관측과 맞는 하나를 찾았고, 2013~2019년 영상 13장과 2025년 관측을 잇는 12년 궤적 을 확보함 지름의 최선 추정치는 약 590km 이며 유력한 범위는 …",
+      "fetched_at": "2026-11-30T10:54:49.370848+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=2,tools_agents=4,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 4,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "출시"
+      ],
+      "detail_slug": "d832f854ee175f65016c2a85b773339ef86e2ab9",
+      "is_english_source": false,
+      "sent_at": "2026-11-30T10:55:39.023177+00:00"
+    },
+    {
+      "id": "5755ed40b1ee95fbf423392330b6789baf15c921",
+      "title_hash": "7c8d1b32801ef1487822261bbab13552f1adcf0a",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "link": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "published_at": "2026-11-28T09:42:09+00:00",
+      "summary": "HN story type: story HN points: 112 HN comments: 30 HN top comments: ozgrakkurt: Good luck to all people who are going to try implementing allocators! Last time I tried, even the standard containers were giving different layouts to allocate and deallocate. Also as a bonus, you get to put another template parameter to all of your containers! slopinthebag: at this point I don't see much argument for languages that make allocators explicit. the escape hatch is there in rust for the rare case when you need it, and you get safety and all of rust's other benefits now too. well done to the rust core team to get this stabilised. speedgoose: > It's going to take a bit of time for the ecosystem to catch up to custom allocators. I havn't published any popular rust crate. I think my crates are downloaded by me and robots only, so I don't have a lot of authority. I have no wishes to think about custom memory allocators. I don't want them. I consider those as unnecessary complexity for a niche use case, and I'm a bit annoyed that they will pollute the Rust...",
+      "fetched_at": "2026-11-30T10:54:49.370848+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50676130",
+      "hn_story_type": "story",
+      "hn_points": "112",
+      "hn_comments_count": "30",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50676130",
+      "hn_item_text": "",
+      "hn_comment_preview": "ozgrakkurt: Good luck to all people who are going to try implementing allocators! Last time I tried, even the standard containers were giving different layouts to allocate and deallocate. Also as a bonus, you get to put another template parameter to all of your containers!\nslopinthebag: at this point I don't see much argument for languages that make allocators explicit. the escape hatch is there in rust for the rare case when you need it, and you get safety and all of rust's other benefits now too. well done to the rust core team to get this stabilised.\nspeedgoose: > It's going to take a bit of time for the ecosystem to catch up to custom allocators. I havn't published any popular rust crate. I think my crates are downloaded by me and robots only, so I don't have a lot of authority. I have no wishes to think about custom memory allocators. I don't want them. I consider those as unnecessary complexity for a niche use case, and I'm a bit annoyed that they will pollute the Rust...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=9,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 9,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "container",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [
+            "template"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "container",
+        "rust"
+      ],
+      "detail_slug": "5755ed40b1ee95fbf423392330b6789baf15c921",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T10:55:39.023177+00:00"
+    },
+    {
+      "id": "843733caef219eb312def5f822132e8f96e1dddb",
+      "title_hash": "c8eecfe432549de64b4a589ee2da41ba9f20d2a8",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "link": "https://health.clevelandclinic.org/ozempic-babies",
+      "published_at": "2026-11-29T23:42:42+00:00",
+      "summary": "HN story type: story HN points: 254 HN comments: 227 HN top comments: otp-ot: Making a throway account, but I have anecdotal evidence about this. My partner and me have been trying to get pregnant for almost 3 years, after fertility investigations my partner was diagnosed with PCOS (cyst in ovary). Only help we got from the fertility doctor was \"lose weight\". My wife managed to lose 4 kilos on her own, but to qualify for government-sponsored IVF she had to lose another 5 kilos. We were gett... ghastmaster: Filtering through the SEO content was annoying. Apparently it does not boost fertility, but slows absorption of \"the pill\". Weight and diabetes affecting fertility are not novel concepts. To wit, it may be a surprise to users of the drug, but should not be to the medical community. > “Birth control pills are absorbed by your body similar to how your body absorbs food. They need to be metabolized to work,” Dr. McIn... mianos: The kind of personal anecdote you don't share on hacker news. My partner was previously married for 15 years, and another long term relationship. She never got pregnant and assumed she could not. She went on wagovy (sp?), met me, fell pregnant in the first few months. There is one dot on the graph. Not statistics, but I was looking for this research back then, thinking maybe.",
+      "fetched_at": "2026-11-30T10:54:49.370848+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50693701",
+      "hn_story_type": "story",
+      "hn_points": "254",
+      "hn_comments_count": "227",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50693701",
+      "hn_item_text": "",
+      "hn_comment_preview": "otp-ot: Making a throway account, but I have anecdotal evidence about this. My partner and me have been trying to get pregnant for almost 3 years, after fertility investigations my partner was diagnosed with PCOS (cyst in ovary). Only help we got from the fertility doctor was \"lose weight\". My wife managed to lose 4 kilos on her own, but to qualify for government-sponsored IVF she had to lose another 5 kilos. We were gett...\nghastmaster: Filtering through the SEO content was annoying. Apparently it does not boost fertility, but slows absorption of \"the pill\". Weight and diabetes affecting fertility are not novel concepts. To wit, it may be a surprise to users of the drug, but should not be to the medical community. > “Birth control pills are absorbed by your body similar to how your body absorbs food. They need to be metabolized to work,” Dr. McIn...\nmianos: The kind of personal anecdote you don't share on hacker news. My partner was previously married for 15 years, and another long term relationship. She never got pregnant and assumed she could not. She went on wagovy (sp?), met me, fell pregnant in the first few months. There is one dot on the graph. Not statistics, but I was...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 12,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "cli"
+      ],
+      "detail_slug": "843733caef219eb312def5f822132e8f96e1dddb",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T10:55:39.023177+00:00"
+    },
+    {
+      "id": "a06846f8e399b67af3426110b0d2d0e91457faec",
+      "title_hash": "231aaccca807dacf7f1600bc619b6ce6dc9e49fe",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Post-quantum encryption adoption",
+      "link": "https://radar.cloudflare.com/post-quantum",
+      "published_at": "2026-11-29T23:31:48+00:00",
+      "summary": "HN story type: story HN points: 293 HN comments: 144 HN top comments: bjoli: I disabled non-hybrid schemes on on a site I run that has about 200hits/h. (About 400 recurring daily users). I had no client negotiation issues, except for bots. TobiasJacob: My gut feeling purley based speculation: AI models it Anthropic / OpenAI broke RSA. They didn't disclose it to public yet, but told the large providers so they can slowly update their encryption standards. r1ch: Only 28.7% of the origins supporting it is surprisingly low. I'd expected it to be a lot higher given that it's pretty much automatic if you're running any modern web server and OS. Is it a handful of big providers with millions of domains or a long tail of independent websites with outdated operating systems / lack of TLS entirely?",
+      "fetched_at": "2026-11-30T10:54:49.370848+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50693569",
+      "hn_story_type": "story",
+      "hn_points": "293",
+      "hn_comments_count": "144",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50693569",
+      "hn_item_text": "",
+      "hn_comment_preview": "bjoli: I disabled non-hybrid schemes on on a site I run that has about 200hits/h. (About 400 recurring daily users). I had no client negotiation issues, except for bots.\nTobiasJacob: My gut feeling purley based speculation: AI models it Anthropic / OpenAI broke RSA. They didn't disclose it to public yet, but told the large providers so they can slowly update their encryption standards.\nr1ch: Only 28.7% of the origins supporting it is surprisingly low. I'd expected it to be a lot higher given that it's pretty much automatic if you're running any modern web server and OS. Is it a handful of big providers with millions of domains or a long tail of independent websites with outdated operating systems / lack of TLS entirely?",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "cli"
+      ],
+      "detail_slug": "a06846f8e399b67af3426110b0d2d0e91457faec",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T10:55:39.023177+00:00"
+    },
+    {
+      "id": "58b17236965b92df904193fcb52d1c35f7ad9a3f",
+      "title_hash": "d400c5304cd5e439242af699283d9ac2c6e8524a",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "link": "https://news.ycombinator.com/item?id=50697631",
+      "published_at": "2026-11-30T09:28:41+00:00",
+      "summary": "HN story type: story HN points: 135 HN comments: 45 HN post text: I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\". Both points are wrong: - My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets. - I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged. The same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate. Since then: - 0 decisions, 0 explanations, 0 named contacts - a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline - several support cases: only auto-replies - phone support is now \"unavailable\" for my account, even during business hours - a GDPR / data access request: only an auto-reply so far I... HN top comments: olalonde: I've been trying to pay for a Developer Account enrollment for over 2 months. I'm at about 30+ emails with Apple Developer support and still no closer to being able to pay. At least, I managed to get my case escalated to a \"Senior Advisor\" that seems just as clueless as preceding support agents. Latest advice: \"have you tried logging out and logging in again?\" After 30 emails, they should start getting the hint th... igleria: Their problem is that you are a Russian citizen, no more and no less. Maybe if you pay taxes to AFIP/ARCA, that would show you are not even fiscally located in Russia. holgerschurig: > a GDPR [...] request That makes no sense. The GDPR is an european union thing. It's called \"Regulation (EU) 2016/679\" for a reason. How would one from Argentine that isn't an EU citizen be able to depend on it? If you're argentinian citizen living in Argentina then you'd need to use your own law system.",
+      "fetched_at": "2026-11-30T10:54:49.370848+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50697631",
+      "hn_story_type": "story",
+      "hn_points": "135",
+      "hn_comments_count": "45",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50697631",
+      "hn_item_text": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\". Both points are wrong: - My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets. - I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged. The same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate. Since then: - 0 decisions, 0 explanations, 0 named contacts - a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline - several support cases: only auto-replies - phone support is now \"unavailable\" for my account, even during business hours - a GDPR / data access request: only an auto-reply so far I...",
+      "hn_comment_preview": "olalonde: I've been trying to pay for a Developer Account enrollment for over 2 months. I'm at about 30+ emails with Apple Developer support and still no closer to being able to pay. At least, I managed to get my case escalated to a \"Senior Advisor\" that seems just as clueless as preceding support agents. Latest advice: \"have you tried logging out and logging in again?\" After 30 emails, they should start getting the hint th...\nigleria: Their problem is that you are a Russian citizen, no more and no less. Maybe if you pay taxes to AFIP/ARCA, that would show you are not even fiscally located in Russia.\nholgerschurig: > a GDPR [...] request That makes no sense. The GDPR is an european union thing. It's called \"Regulation (EU) 2016/679\" for a reason. How would one from Argentine that isn't an EU citizen be able to depend on it? If you're argentinian citizen living in Argentina then you'd need to use your own law system.",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "42",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=18,practical_tech=0,tools_agents=10,strategy_insight=7,industry_business=18",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 10,
+        "strategy_insight": 7,
+        "industry_business": 18
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "regulation"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 10,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [
+            "regulation"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 18,
+          "strong_hits": [
+            "regulation",
+            "deal"
+          ],
+          "support_hits": [
+            "business"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + regulation"
+          ],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "regulation",
+        "deal",
+        "business",
+        "ai + regulation"
+      ],
+      "detail_slug": "58b17236965b92df904193fcb52d1c35f7ad9a3f",
+      "is_english_source": true,
+      "sent_at": "2026-11-30T10:55:39.023177+00:00"
+    },
+    {
       "id": "24f85d651faea8759a0cbb301b0cc5fd3278fbb2",
       "title_hash": "10eb174a818fe50bc62fcd27aa975dc3fb7222fb",
       "source": "GeekNews",
@@ -165247,574 +165826,6 @@
       "detail_slug": "233f36ef9bfcdd1e1f39c86f85d187e56b3daf63",
       "is_english_source": false,
       "sent_at": "2026-10-10T23:50:29.902780+00:00"
-    },
-    {
-      "id": "943ada843075c5682f3803866d2bd7e248acd06e",
-      "title_hash": "d33dba35ff531d49c5f148f7d9fbda0800158845",
-      "source": "GeekNews",
-      "title": "Eurydice로 Rust를 읽기 쉬운 C로 컴파일하기",
-      "link": "https://news.hada.io/topic?id=35135",
-      "published_at": "2026-10-10T20:37:10+00:00",
-      "summary": "Eurydice 는 Rust 코드의 전체 구조를 유지하면서 C로 변환하는 도구로, 기존 C용 검증 및 규정 준수 도구를 사용하는 고신뢰성 소프트웨어와 Rust 컴파일러가 없는 환경을 겨냥함 기계어 생성을 위한 최적화보다 원본 구조와 평가 순서 보존 에 집중하며, 필요한 곳...",
-      "fetched_at": "2026-10-10T23:48:10.557098+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=7,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "rust"
-          ],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "신뢰"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "신뢰"
-      ],
-      "detail_slug": "943ada843075c5682f3803866d2bd7e248acd06e",
-      "is_english_source": false,
-      "sent_at": "2026-10-10T23:50:29.902780+00:00"
-    },
-    {
-      "id": "b63eec49c3df882e85fc49c51d4e6a9be0cbac38",
-      "title_hash": "024c62677bef5a310ba8d85536c6a8f42820f7de",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Unikernels were hard. key word: were",
-      "link": "https://ghuntley.com/unikernels/",
-      "published_at": "2026-10-10T14:27:09+00:00",
-      "summary": "HN story type: story HN points: 75 HN comments: 34 HN top comments: RantyDave: I've had limited adventures in embedded software and as part of that became a fan of Zephyr ( http://www.zephyrproject.org ) and wonder about its potential application as a unikernel. On the plus side: it's a unikernel. You compile it and your application together and get a binary. It has support for running on virtual hardware ( https://docs.zephyrproject.org/latest/hardware/virtualizatio... ) and virtio is the n... ianseyler: It’s good to see this! I’m offering a cloud service to host unikernels based on my BareMetal kernel. ~$0.005 CAD/h for a small network-enabled VM with 4MiB of RAM and no disk. https://baremetal.returninfinity.com angry_octet: If you have serious attack surface minimisation goals you need to embrace FOGAs. LLM coded unikernels have way too much bloat. The Zynq UltraScale+ parts pair a hard ARM CPU with FPGA fabric. You can progressively isolate fast path and high security components in logic. LLMs are getting quite good at using synthesis tools. https://www.amd.com/en/products/system-on-modules/kria/k26/k...",
-      "fetched_at": "2026-10-10T23:48:10.557098+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50033357",
-      "hn_story_type": "story",
-      "hn_points": "75",
-      "hn_comments_count": "34",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50033357",
-      "hn_item_text": "",
-      "hn_comment_preview": "RantyDave: I've had limited adventures in embedded software and as part of that became a fan of Zephyr ( http://www.zephyrproject.org ) and wonder about its potential application as a unikernel. On the plus side: it's a unikernel. You compile it and your application together and get a binary. It has support for running on virtual hardware ( https://docs.zephyrproject.org/latest/hardware/virtualizatio... ) and virtio is the n...\nianseyler: It’s good to see this! I’m offering a cloud service to host unikernels based on my BareMetal kernel. ~$0.005 CAD/h for a small network-enabled VM with 4MiB of RAM and no disk. https://baremetal.returninfinity.com\nangry_octet: If you have serious attack surface minimisation goals you need to embrace FOGAs. LLM coded unikernels have way too much bloat. The Zynq UltraScale+ parts pair a hard ARM CPU with FPGA fabric. You can progressively isolate fast path and high security components in logic. LLMs are getting quite good at using synthesis tools. https://www.amd.com/en/products/system-on-modules/kria/k26/k...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "39",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=15,practical_tech=15,tools_agents=14,strategy_insight=2,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 15,
-        "tools_agents": 14,
-        "strategy_insight": 2,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 15,
-          "strong_hits": [
-            "security"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + security"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "venture"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "security",
-        "code + security"
-      ],
-      "detail_slug": "b63eec49c3df882e85fc49c51d4e6a9be0cbac38",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T23:50:29.902780+00:00"
-    },
-    {
-      "id": "f93083b5843e52de5bd8f01694dd1becf6c8eda8",
-      "title_hash": "ee02ba7c41838f8c64229b60783f4f3cd60812ba",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Why DuckDB 2.0 is faster",
-      "link": "https://motherduck.com/blog/why-duckdb-20-is-faster/",
-      "published_at": "2026-10-10T18:08:49+00:00",
-      "summary": "HN story type: story HN points: 120 HN comments: 40 HN top comments: scythmic_waves: I also love the visualizations but I'm getting heavy LLM vibes from the prose: > One setting drives this,... > The cost is now about the rows you actually touch, not rounds times table size. Etc. I get the brain scramblies [1] from trying to parse this writing style at work so I hate to see it elsewhere. Apologies if I'm wrong. But if I'm not then OP don't use an LLM to write for you. It's hazardous to your reader... stacktraceyo: Great visualization. Side note their new c++ extension api is also gonna be faster from the perspective of development / distribution of those extensions robertclaus: I was ok with the AI writing until I got to the fact that they added Triggers in 2.0 and the article decided that was meh compared to optimizing workers for S3 file access on slow connections. Nope. I'll read the release notes myself.",
-      "fetched_at": "2026-10-10T23:48:10.557098+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50035530",
-      "hn_story_type": "story",
-      "hn_points": "120",
-      "hn_comments_count": "40",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50035530",
-      "hn_item_text": "",
-      "hn_comment_preview": "scythmic_waves: I also love the visualizations but I'm getting heavy LLM vibes from the prose: > One setting drives this,... > The cost is now about the rows you actually touch, not rounds times table size. Etc. I get the brain scramblies [1] from trying to parse this writing style at work so I hate to see it elsewhere. Apologies if I'm wrong. But if I'm not then OP don't use an LLM to write for you. It's hazardous to your reader...\nstacktraceyo: Great visualization. Side note their new c++ extension api is also gonna be faster from the perspective of development / distribution of those extensions\nrobertclaus: I was ok with the AI writing until I got to the fact that they added Triggers in 2.0 and the article decided that was meh compared to optimizing workers for S3 file access on slow connections. Nope. I'll read the release notes myself.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=9,tools_agents=14,strategy_insight=6,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 14,
-        "strategy_insight": 6,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "extension"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "perspective",
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "llm",
-        "extension"
-      ],
-      "detail_slug": "f93083b5843e52de5bd8f01694dd1becf6c8eda8",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T23:50:29.902780+00:00"
-    },
-    {
-      "id": "bcafef5a6ab85d899a424efa6e23acc66043294d",
-      "title_hash": "1b8fb42b75278055b693303752cf3849ab8bcc80",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The Lightbulb Computer",
-      "link": "https://lightbulbcomputer.com/",
-      "published_at": "2026-10-10T04:12:26+00:00",
-      "summary": "HN story type: story HN points: 178 HN comments: 38 HN top comments: heliographe: I made this, fun to see my project on the front page! The main question I tend to get from hacker-types is \"what are the tech specs?\". The demos run on a Mac with custom software I built for projection mapping/rendering/etc. (the hand tracking uses Apple's built-in framework, which is very good), a small consumer 4k laser projector, and a basic webcam for vision. But really, this is primarily a research/design pro... schiffern: Nice. This reminds me how I felt watching the first pre-iPhone multitouch demos. One small quality-of-life improvement that could be added: have the software timestamp when you say \"here\" and then (using a short low-FPS video buffer?) analyze the corresponding frame of video. This would eliminate the pause when you're pointing at something, waiting for the computer to respond. Alternately a low-latency speech anal... socratics: An interesting concept. I'm (probably) one of the few people that thought the Humane Pin had an interesting idea at its core, it was just executed poorly at the wrong time. A stationary version that leans into ambience solves a lot of the interaction and engineering issues. I also like that it addresses my gripe with XR interfaces; you aren't actually sharing a digital object in space and it looks weird to everyon...",
-      "fetched_at": "2026-10-10T23:48:10.557098+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50029487",
-      "hn_story_type": "story",
-      "hn_points": "178",
-      "hn_comments_count": "38",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50029487",
-      "hn_item_text": "",
-      "hn_comment_preview": "heliographe: I made this, fun to see my project on the front page! The main question I tend to get from hacker-types is \"what are the tech specs?\". The demos run on a Mac with custom software I built for projection mapping/rendering/etc. (the hand tracking uses Apple's built-in framework, which is very good), a small consumer 4k laser projector, and a basic webcam for vision. But really, this is primarily a research/design pro...\nschiffern: Nice. This reminds me how I felt watching the first pre-iPhone multitouch demos. One small quality-of-life improvement that could be added: have the software timestamp when you say \"here\" and then (using a short low-FPS video buffer?) analyze the corresponding frame of video. This would eliminate the pause when you're pointing at something, waiting for the computer to respond. Alternately a low-latency speech anal...\nsocratics: An interesting concept. I'm (probably) one of the few people that thought the Humane Pin had an interesting idea at its core, it was just executed poorly at the wrong time. A stationary version that leans into ambience solves a lot of the interaction and engineering issues. I also like that it addresses my gripe with X...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=7,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 7,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "framework",
-            "latency"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "framework",
-        "latency"
-      ],
-      "detail_slug": "bcafef5a6ab85d899a424efa6e23acc66043294d",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T23:50:29.902780+00:00"
-    },
-    {
-      "id": "32cfe666e125f254be18f6feb980d5401359ca5f",
-      "title_hash": "bea95cd7589337c6a93a085b0e526c26af645d08",
-      "source": "TechCrunch",
-      "title": "Apple discloses deal to hire team and license tech from personalized podcast startup Huxe",
-      "link": "https://techcrunch.com/2026/10/10/apple-discloses-deal-to-hire-team-and-license-tech-from-personalized-podcast-startup-huxe/",
-      "published_at": "2026-10-10T19:50:00+00:00",
-      "summary": "Is Apple hoping to get into the AI-generated podcast business?",
-      "fetched_at": "2026-10-10T23:48:10.557098+00:00",
-      "source_priority_boost": "6",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "26",
-      "priority_signal": "slot=industry_business,boost=6,slot_score=20,practical_tech=0,tools_agents=0,strategy_insight=0,industry_business=20",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 0,
-        "strategy_insight": 0,
-        "industry_business": 20
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 20,
-          "strong_hits": [
-            "startup",
-            "deal"
-          ],
-          "support_hits": [
-            "business",
-            "startup"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "techcrunch.com"
-          ]
-        }
-      },
-      "matched_terms": [
-        "startup",
-        "deal",
-        "business",
-        "techcrunch.com"
-      ],
-      "detail_slug": "32cfe666e125f254be18f6feb980d5401359ca5f",
-      "is_english_source": true,
-      "sent_at": "2026-10-10T23:50:29.902780+00:00"
-    },
-    {
-      "id": "4afa6b38488410754313bb74e25b4794e1d75676",
-      "title_hash": "5c4875f0e681949c629bd5c0f731aa798c167b29",
-      "source": "GeekNews",
-      "title": "Talorys - Cloudflare 무료 티어에서 셀프 호스팅하는 개인 AI 에이전트",
-      "link": "https://news.hada.io/topic?id=35128",
-      "published_at": "2026-10-10T17:33:17+00:00",
-      "summary": "Talorys 는 사용자 자신의 Cloudflare 계정에서 실행되는 무료 오픈소스 개인 AI 비서로, 대화와 기억 관리, 작업/노트/프로젝트 관리, 예약 자동화를 지원함 1인 사용 을 전제로 설계되어 회원가입이나 팀 기능이 없으며, 개발자가 운영하는 서버나 데이터베이스 없...",
-      "fetched_at": "2026-10-10T19:38:54.438565+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "59",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=0,tools_agents=14,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 14,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "에이전트",
-            "자동화"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트",
-        "자동화"
-      ],
-      "detail_slug": "4afa6b38488410754313bb74e25b4794e1d75676",
-      "is_english_source": false,
-      "sent_at": "2026-10-10T19:41:14.239714+00:00"
-    },
-    {
-      "id": "cd7da10b3b32f2514e9392d6ad7829adac17bf17",
-      "title_hash": "6a1a8d859755c46cf9f944ee8bc7f3d4e696fbf7",
-      "source": "GeekNews",
-      "title": "수학자가 Lean 정리 증명기에 대해 알아야 할 것: 신뢰성과 AI",
-      "link": "https://news.hada.io/topic?id=35121",
-      "published_at": "2026-10-10T13:39:01+00:00",
-      "summary": "AI가 수학 논문을 형식 증명으로 바꾸는 자동 형식화 가 실용화됐지만, Lean 증명을 받아들이려면 커널 검증과 인간의 명제 충실성 감사 가 모두 필요함 2026년 여름 AI를 활용한 보안 연구자들이 Lean에서 거짓 명제도 증명할 수 있는 건전성 버그 ...",
-      "fetched_at": "2026-10-10T19:38:54.438565+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "신뢰"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "신뢰"
-      ],
-      "detail_slug": "cd7da10b3b32f2514e9392d6ad7829adac17bf17",
-      "is_english_source": false,
-      "sent_at": "2026-10-10T19:41:14.239714+00:00"
     }
   ],
   "topic_digests": {
