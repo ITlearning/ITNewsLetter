@@ -1,6 +1,636 @@
 {
   "items": [
     {
+      "id": "567d291fb0eb118e327c9e12907b9080d4e972e2",
+      "title_hash": "59ada7fd75e90ef8a73f94954c4b8b33fe380a9a",
+      "source": "GeekNews",
+      "title": "Show GN: evalship - 프로덕션 AI 호출 모니터링과 PR마다 확인하는 LLM eval",
+      "link": "https://news.hada.io/topic?id=38612&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-08T16:36:55+00:00",
+      "summary": "evalship은 제품이 하는 AI 호출의 문제를 잡아 주는 서비스입니다. Claude Code, Codex, Cursor 같은 코딩 에이전트에게 \"Set up https://evalship.com/setup.md\" 한 줄을 주면 에이전트가 저장소에서 설정을 진행합니다. 공개 저장소는 무료이고, 무료 플랜에 비공개 저장소 1개가 포함됩니다. 만든 이유: AI 기능을 만드는 팀들과 이야기해 보니, 프로덕션 트레이스를 챙겨 보는 팀도, eval을 CI에서 돌리는 팀도 거의 없었습니다. eval이 있어도 로컬 스크립트를 가끔 손으로 돌리는 정도였습니다. 그래서 설정은 코딩 에이전트에게 맡기고, 문제가 생기면 찾아보지 않아도 알려 주는 쪽으로 만들었습니다. Monitor: 앱이 프로덕션에서 하는 AI 호출을 하나씩 확인합니다. 호출이 실패하거나, 지킬 수 없는 약속을 하거나, 개인정보를 내보내거나, eval이 검사하는 규칙을 어기면 이메일로 알려 줍니다. 원인이 된 호출과 트레이스, 코딩 에이전트에게 넘길 수정 지시가 함께 옵니다. OpenRouter, Cloudflare AI Gateway, OpenTelemetry 또는 코드 한 줄로 연결합니다. …",
+      "fetched_at": "2026-12-08T19:07:04.409253+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "77",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=32,practical_tech=2,tools_agents=32,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 32,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 32,
+          "strong_hits": [
+            "claude code",
+            "cursor",
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [
+            "setup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "cursor",
+        "codex",
+        "에이전트",
+        "setup",
+        "claude + code"
+      ],
+      "detail_slug": "567d291fb0eb118e327c9e12907b9080d4e972e2",
+      "is_english_source": false,
+      "sent_at": "2026-12-08T19:07:45.012063+00:00"
+    },
+    {
+      "id": "27a10bb4dc9a2a2e14c9be459d9fceea8f3578b7",
+      "title_hash": "61835da24250799b16864e739e2e9445e5c53ccd",
+      "source": "GeekNews",
+      "title": "어쩌면 병목은 암기가 될 수도 (Anki와 AI Agent)",
+      "link": "https://news.hada.io/topic?id=38603&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-08T10:42:01+00:00",
+      "summary": "Anki는 Active recall과 Spaced repetition 두 원리로 암기를 돕는 도구로, 생산성 도구 중에서도 역사가 긴 편임 AI가 있으니 암기가 덜 중요해질 것 같지만, 그 논리라면 검색이 가능해진 인터넷 등장 때 이미 줄었어야 함 AI 시대에 암기가 더 중요해지는 이유는 아는 것(레퍼런스)이 많을수록 일을 더 잘 맡길 수 있기 때문 AI가 지능을 제공해도, 그 지능에 일을 제대로 맡기려면 명령하는 사람이 많이 알아야 함 AI 덕에 실무자보다 매니저·사장 역할을 맡게 되는데, 이 역할은 모든 분야의 전문가일 필요는 없어도 잡학을 많이 아 …",
+      "fetched_at": "2026-12-08T19:07:04.409253+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "56",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=11,practical_tech=0,tools_agents=11,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 11,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 11,
+          "strong_hits": [
+            "ai agent"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "병목"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ai agent",
+        "agent"
+      ],
+      "detail_slug": "27a10bb4dc9a2a2e14c9be459d9fceea8f3578b7",
+      "is_english_source": false,
+      "sent_at": "2026-12-08T19:07:45.012063+00:00"
+    },
+    {
+      "id": "1aabee0c29882b15f269c1ab3b29b252935e7294",
+      "title_hash": "0ab83a162f793d0945e1b7c9b8cd06d9e9c5abf1",
+      "source": "GeekNews",
+      "title": "Show GN: 매일열장 - 하루 한 문장만 남기는 독서 기록 앱",
+      "link": "https://news.hada.io/topic?id=38610&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-08T13:58:07+00:00",
+      "summary": "'매일열장'은 하루에 읽은 쪽수와 문장 하나만 남기는 독서 기록 앱입니다. iOS와 Android에서 무료로 받을 수 있고, 로그인하기 전에도 다른 사람이 남긴 한마디를 볼 수 있습니다. 저는 대형 게임 회사에서 일하는 개발자이고 독서 모임을 3년째 꾸리고 있습니다. 이 앱은 혼자 만들어 8월에 App Store에 냈고, 10월에 영어판(Leaf by Leaf)도 열었습니다. 시작은 2024년이었습니다. 취업하고 나니 퇴근하고는 코드 대신 책을 읽고 싶었는데 친구들이랑 하면 매번 저만 읽어서, 사내 동호회에서 책 읽는 사람들을 찾아 \"매일 읽은 만큼 인증하는 스터디\"를 열었습니다. 규칙은 하루 20쪽, 기억에 남는 한 문장. 잘 됐는데 사람이 늘수록 집계가 일이라 한동안 접었고, 올해 6월에 다시 열면서 집계를 홈서버 AI 에이전트한테 시켰습니다. 카톡방에 안드로이드 컨테이너를 붙여 메시지를 받고, 정규식이 먼저 거르고 LLM은 \"이게 인증인지 잡담인지\"만 판단합니다. 6월 한 달에 149회 인증, 8,560쪽, 36권이 쌓였고 10월 7기는 17명이 151회, 11,252쪽, 50권을 읽었습니다. 봇만으로 충분했으면 앱은 안 만들었을 겁니다. 문제는 기록이 쌓이는 쪽이었습니다. 대시보드를 노션으로 쓰고 있었는데, 동아리 밖 사람이 들어오면 노션 외부 인원의 권한 관리가 힘들었고, 일반 플랜으로는 인원도 감당이 안 됐습니다. 그래서 6월 17일에 첫 커밋을 하고 58일 뒤에 출시했습니다. …",
+      "fetched_at": "2026-12-08T19:07:04.409253+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=4,tools_agents=9,strategy_insight=4,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 9,
+        "strategy_insight": 4,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "컨테이너",
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "컨테이너"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트"
+      ],
+      "detail_slug": "1aabee0c29882b15f269c1ab3b29b252935e7294",
+      "is_english_source": false,
+      "sent_at": "2026-12-08T19:07:45.012063+00:00"
+    },
+    {
+      "id": "0cfa006fde9b37116ee51cfdf78ae97bd8a1e18c",
+      "title_hash": "29435cea315d20c82a3772e731ba9761f1be2db2",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "link": "https://github.com/riseandignite/minimail",
+      "published_at": "2026-12-08T12:47:36+00:00",
+      "summary": "HN story type: story HN points: 11 HN comments: 0 HN post text: I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CLI does summaries, tags, drafts and auto-spam 4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don't know I opened it What it can't, yet: 1. It's local, so no mobile support 2. Gmail only 3. No local models support. AI features use Claude CLI, so that text goes to Anthropic You can run a quick demo without connecting anything: \"bun i && bun run demo\". If you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes. I know that many spend hours in email every day and want to optimize/automate different things. I see Minimail as a primitive or starting point for others to build on. So fork it and tell your Claude/Codex what you wish your Gmail would do....",
+      "fetched_at": "2026-12-08T19:07:04.409253+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50807502",
+      "hn_story_type": "story",
+      "hn_points": "11",
+      "hn_comments_count": "0",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50807502",
+      "hn_item_text": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail accounts sit in one inbox 2. From time to time I ask Claude or Codex to read, draft or send something over MCP 3. Claude CLI does summaries, tags, drafts and auto-spam 4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so senders don't know I opened it What it can't, yet: 1. It's local, so no mobile support 2. Gmail only 3. No local models support. AI features use Claude CLI, so that text goes to Anthropic You can run a quick demo without connecting anything: \"bun i && bun run demo\". If you want to use it after, you have to create a Google Cloud OAuth client to connect Gmail, takes under 5 minutes. I know that many spend hours in email every day and want to optimize/automate different things. I see Minimail as a primitive or starting point for others to build on. So fork it and tell your Claude/Codex what you wish your Gmail would do....",
+      "hn_comment_preview": "",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "71",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=47,practical_tech=23,tools_agents=47,strategy_insight=2,industry_business=-2",
+      "slot_scores": {
+        "practical_tech": 23,
+        "tools_agents": 47,
+        "strategy_insight": 2,
+        "industry_business": -2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 23,
+          "strong_hits": [
+            "open source",
+            "show hn"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 47,
+          "strong_hits": [
+            "claude code",
+            "ai agent",
+            "codex",
+            "mcp",
+            "ide",
+            "cli"
+          ],
+          "support_hits": [
+            "agent",
+            "local"
+          ],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [
+            "claude + code",
+            "local + agent"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -2,
+          "strong_hits": [],
+          "support_hits": [
+            "market"
+          ],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "ai agent",
+        "codex",
+        "mcp",
+        "ide",
+        "cli",
+        "agent",
+        "local",
+        "claude + code",
+        "local + agent",
+        "github.com"
+      ],
+      "detail_slug": "0cfa006fde9b37116ee51cfdf78ae97bd8a1e18c",
+      "is_english_source": true,
+      "sent_at": "2026-12-08T19:07:45.012063+00:00"
+    },
+    {
+      "id": "b305bd38dbdf305b5dfbe3b7f6b089cc82656076",
+      "title_hash": "99fe48561d4217893cf06eca2262301bd5086f9d",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "State of AI 2026 by OpenRouter",
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "published_at": "2026-12-08T17:00:16+00:00",
+      "summary": "HN story type: story HN points: 91 HN comments: 32 HN top comments: ddxv: \"57% of enterprises used more tokens in November than June, yet nearly a third saw spending fall\" This seems to be true across other sources as well that track the closed models on Anthropic and OpenAI (ie the Ramp AI index). The volume of tokens has gone up, but the volume of spend has stayed flat or gone down slightly. Also related, the OpenRouter report highlights the switching of models is getting faster and f... JaggerFoo: An excellent report and well written. The best report on AI and pricing i've read. jephs: My goodness, next year we're on pace for models to write more language than humans have ever written in the entirety of human history.",
+      "fetched_at": "2026-12-08T19:07:04.409253+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50810899",
+      "hn_story_type": "story",
+      "hn_points": "91",
+      "hn_comments_count": "32",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50810899",
+      "hn_item_text": "",
+      "hn_comment_preview": "ddxv: \"57% of enterprises used more tokens in November than June, yet nearly a third saw spending fall\" This seems to be true across other sources as well that track the closed models on Anthropic and OpenAI (ie the Ramp AI index). The volume of tokens has gone up, but the volume of spend has stayed flat or gone down slightly. Also related, the OpenRouter report highlights the switching of models is getting faster and f...\nJaggerFoo: An excellent report and well written. The best report on AI and pricing i've read.\njephs: My goodness, next year we're on pace for models to write more language than humans have ever written in the entirety of human history.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=2,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "index"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "enterprise"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "index"
+      ],
+      "detail_slug": "b305bd38dbdf305b5dfbe3b7f6b089cc82656076",
+      "is_english_source": true,
+      "sent_at": "2026-12-08T19:07:45.012063+00:00"
+    },
+    {
+      "id": "f8fc730232c95e7b26e1601af0a758bceea0cf14",
+      "title_hash": "c0243ec49fc9d1fb554a962d24785283bdf6bf9b",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Ask HN: I'm Burned Out",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "published_at": "2026-12-08T14:25:02+00:00",
+      "summary": "HN story type: story HN points: 319 HN comments: 178 HN post text: I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up. I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before. So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad. How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying? HN top comments: retrac98: I suffered with some pretty severe burnout about 6 years ago. What really helped me was learning to keep my work in a box. Not only in terms of hours spent on it, but also in terms of how much I let it form my identity. Something I notice with a lot of developers, especially now their jobs are under threat from AI, is that their work and their ability to code are dangerously intertwined with how they see themselve... choxi: Burnout is a function of effort and reward, it's the result of putting in a lot of effort and getting little to no reward to the point where your body learns to stop expending the effort. In animal psychology it's called learned helplessness. They did studies on animals where they'd shock them every time they tried to leave a fenced area, and eventually the dogs stopped trying to leave even after the fence was rem... vintagedave: I feel you. I'm not sure I'm one to give advice. > but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before. Two thoughts here. First, there's a saying among authors, 'write for yourself'. You write a book that you would want to read. If other people like it, or come across it, great. But your purpose in writing is for you, not them. Second, try hyper-local....",
+      "fetched_at": "2026-12-08T19:07:04.409253+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50808749",
+      "hn_story_type": "story",
+      "hn_points": "319",
+      "hn_comments_count": "178",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50808749",
+      "hn_item_text": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up. I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before. So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad. How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying?",
+      "hn_comment_preview": "retrac98: I suffered with some pretty severe burnout about 6 years ago. What really helped me was learning to keep my work in a box. Not only in terms of hours spent on it, but also in terms of how much I let it form my identity. Something I notice with a lot of developers, especially now their jobs are under threat from AI, is that their work and their ability to code are dangerously intertwined with how they see themselve...\nchoxi: Burnout is a function of effort and reward, it's the result of putting in a lot of effort and getting little to no reward to the point where your body learns to stop expending the effort. In animal psychology it's called learned helplessness. They did studies on animals where they'd shock them every time they tried to leave a fenced area, and eventually the dogs stopped trying to leave even after the fence was rem...\nvintagedave: I feel you. I'm not sure I'm one to give advice. > but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before. Two thoughts here. First, there's a saying among authors, 'write for yourself'. You write a book that you would want to read. If other people like it, or come a...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=28,practical_tech=4,tools_agents=28,strategy_insight=12,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 28,
+        "strategy_insight": 12,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 28,
+          "strong_hits": [
+            "agentic",
+            "ide"
+          ],
+          "support_hits": [
+            "agent",
+            "local"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + coding",
+            "local + agent"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 12,
+          "strong_hits": [
+            "learning",
+            "career"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "agentic",
+        "ide",
+        "agent",
+        "local",
+        "ai + coding",
+        "local + agent"
+      ],
+      "detail_slug": "f8fc730232c95e7b26e1601af0a758bceea0cf14",
+      "is_english_source": true,
+      "sent_at": "2026-12-08T19:07:45.012063+00:00"
+    },
+    {
+      "id": "0afe4364025d1ba3564becaffa5c24d198fea5e8",
+      "title_hash": "e74f0685f38a8675a7ef036d88262d665a63d2f9",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "published_at": "2026-12-08T14:48:53+00:00",
+      "summary": "HN story type: story HN points: 373 HN comments: 268 HN top comments: legitster: I think it's crazy how we humans can romanticize work and suffering. Programming was always a means to an end. Even from their earliest days, computers were sold with the vision that they would be entirely self-managed. It was an intentional decision by Gene Roddenberry that his vision of the future did not include keyboards and mice. There was an era where having a car meant building it yourself. There was an era... noname123: I'm very curious to hear how programmers felt during two previous periods of watershed moments, (a) when C compilers took over assembly, and (b) Visual Basic/PASCAL/Java took over C++, and (c) Web 2.0 languages LAMP took over desktop programming. I also look at the decline of literature, music and art as economic activities in the 20th century but also the moments they die, they also re-birthed as niche crafts. I'... ilaksh: Let's suppose we are near the end of human programming. (I know that not everyone thinks so, it's just a theoretical). Or go further and say we are close to the point where human intellectual effort of all kinds is overall not very relevant to progress. Is there going to be some ideal dial in of just the right level and type of AI that can help us solve most of our problems, but not wipe us out? I would personally...",
+      "fetched_at": "2026-12-08T19:07:04.409253+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50809071",
+      "hn_story_type": "story",
+      "hn_points": "373",
+      "hn_comments_count": "268",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50809071",
+      "hn_item_text": "",
+      "hn_comment_preview": "legitster: I think it's crazy how we humans can romanticize work and suffering. Programming was always a means to an end. Even from their earliest days, computers were sold with the vision that they would be entirely self-managed. It was an intentional decision by Gene Roddenberry that his vision of the future did not include keyboards and mice. There was an era where having a car meant building it yourself. There was an era...\nnoname123: I'm very curious to hear how programmers felt during two previous periods of watershed moments, (a) when C compilers took over assembly, and (b) Visual Basic/PASCAL/Java took over C++, and (c) Web 2.0 languages LAMP took over desktop programming. I also look at the decline of literature, music and art as economic activities in the 20th century but also the moments they die, they also re-birthed as niche crafts. I'...\nilaksh: Let's suppose we are near the end of human programming. (I know that not everyone thinks so, it's just a theoretical). Or go further and say we are close to the point where human intellectual effort of all kinds is overall not very relevant to progress. Is there going to be some ideal dial in of just the right level and typ...",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "39",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=15,practical_tech=9,tools_agents=12,strategy_insight=15,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 12,
+        "strategy_insight": 15,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "compiler"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 15,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [
+            "future"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "future + work"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "compiler"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "decision",
+        "future",
+        "future + work"
+      ],
+      "detail_slug": "0afe4364025d1ba3564becaffa5c24d198fea5e8",
+      "is_english_source": true,
+      "sent_at": "2026-12-08T19:07:45.012063+00:00"
+    },
+    {
       "id": "d44a1173d24eaa49e78d81245c261a71a3a7f81a",
       "title_hash": "b413dc95ce55fdaee4a60be46305424478763c83",
       "source": "GeekNews",
@@ -165289,581 +165919,6 @@
       "detail_slug": "9b128e2c8a9703d765dc52426d5fcef6eb412810",
       "is_english_source": false,
       "sent_at": "2026-10-12T09:06:34.036970+00:00"
-    },
-    {
-      "id": "23aa3b4a7603b5fc0d404d8bcc024eaf284cde0e",
-      "title_hash": "63f90bcaeb12eb6c372b92c480bcede42205a7be",
-      "source": "GeekNews",
-      "title": "상용 공간 오디오 효과를 역공학한 방법",
-      "link": "https://news.hada.io/topic?id=35219",
-      "published_at": "2026-10-12T02:40:13+00:00",
-      "summary": "상용 오디오 프로그램의 내부 알고리듬 대신 입출력 동작을 측정 하고, 스테레오 임펄스 응답 4개를 추출해 Linux에서 공간감을 재현함 고정된 컨볼루션 필터 로 재현할 수 있는지 확인하기 위해 입력 크기별 응답, 신호의 합산, 반복 재생 등으로 선형성과 시간 불변...",
-      "fetched_at": "2026-10-12T09:03:56.459183+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "신호"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "신호"
-      ],
-      "detail_slug": "23aa3b4a7603b5fc0d404d8bcc024eaf284cde0e",
-      "is_english_source": false,
-      "sent_at": "2026-10-12T09:06:34.036970+00:00"
-    },
-    {
-      "id": "3ba5db7c67b0ebf8067c96a6c2cad6880d10aaaf",
-      "title_hash": "d067d3357a4112ab4ed97292b011fd6341050d8e",
-      "source": "GeekNews",
-      "title": "D-Bus 지옥",
-      "link": "https://news.hada.io/topic?id=35234",
-      "published_at": "2026-10-12T08:02:41+00:00",
-      "summary": "David Bushell의 개인 도메인 dbushell.com 을 “D-Bus Hell”로 읽는 댓글이 반복되며, 이름의 어원과 도메인 선택을 돌아보는 계기가 됨 도메인 등록일은 2004년 5월 14일 로, Wikipedia에 적힌 D-Bus 출시 시점인 2006년 11월보다 앞섬 이...",
-      "fetched_at": "2026-10-12T09:03:56.459183+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "출시"
-      ],
-      "detail_slug": "3ba5db7c67b0ebf8067c96a6c2cad6880d10aaaf",
-      "is_english_source": false,
-      "sent_at": "2026-10-12T09:06:34.036970+00:00"
-    },
-    {
-      "id": "c4efa07ce2e43db025bc8703cafdb6af4a041606",
-      "title_hash": "6d3bc3597930511af7872b0df96407604cf96d91",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Postgres isn't slow, your storage is",
-      "link": "https://clickhouse.com/blog/posette-talk-recap-postgres-isnt-slow-your-storage-is",
-      "published_at": "2026-10-12T06:36:53+00:00",
-      "summary": "HN story type: story HN points: 58 HN comments: 31 HN top comments: iancarroll: Recently moved our RDS instances from r8g. to r8gd., which adds local NVMe, and I think the average I/O latency went from 1.0ms to 0.1ms. Adds up in big queries! bob1029: SQLite + NVMe feels like cheating sometimes. If my #1 requirement is lowest possible latency, I can't imagine picking anything else. Kestrel (AspNetCore) + SQLite + NVMe all on the same machine is where things start to get really spicy in my experience. Imagine handling an entire form submission that mutates database state in tens to low-hundreds of microseconds. Total wall clock time required to service any HTTP... nasretdinov: Honestly the network-attached storage only ever made sense with HDDs, it's ridiculous to have to pay 10x penalty for both iops and latency just for some \"operational flexibility\". You get way simpler and much more robust architecture if you just stick to local NVMe and replication -- not that you can forgo one in the (also replicated) network block storage solution anyway...",
-      "fetched_at": "2026-10-12T09:03:56.459183+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50052163",
-      "hn_story_type": "story",
-      "hn_points": "58",
-      "hn_comments_count": "31",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50052163",
-      "hn_item_text": "",
-      "hn_comment_preview": "iancarroll: Recently moved our RDS instances from r8g. to r8gd., which adds local NVMe, and I think the average I/O latency went from 1.0ms to 0.1ms. Adds up in big queries!\nbob1029: SQLite + NVMe feels like cheating sometimes. If my #1 requirement is lowest possible latency, I can't imagine picking anything else. Kestrel (AspNetCore) + SQLite + NVMe all on the same machine is where things start to get really spicy in my experience. Imagine handling an entire form submission that mutates database state in tens to low-hundreds of microseconds. Total wall clock time required to service any HTTP...\nnasretdinov: Honestly the network-attached storage only ever made sense with HDDs, it's ridiculous to have to pay 10x penalty for both iops and latency just for some \"operational flexibility\". You get way simpler and much more robust architecture if you just stick to local NVMe and replication -- not that you can forgo one in the (also replicated) network block storage solution anyway...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "58",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=34,practical_tech=34,tools_agents=9,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 34,
-        "tools_agents": 9,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 34,
-          "strong_hits": [
-            "architecture",
-            "database",
-            "postgres",
-            "storage",
-            "latency",
-            "sql"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "architecture",
-        "database",
-        "postgres",
-        "storage",
-        "latency",
-        "sql"
-      ],
-      "detail_slug": "c4efa07ce2e43db025bc8703cafdb6af4a041606",
-      "is_english_source": true,
-      "sent_at": "2026-10-12T09:06:34.036970+00:00"
-    },
-    {
-      "id": "15bafa68557e47d44530397a9fe75ea9f693e053",
-      "title_hash": "bc22921cc30b7d9ad63cb2904ad5d8e6d589d39f",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Whatever became of holography? (2011)",
-      "link": "https://www.americanscientist.org/article/whatever-became-of-holography",
-      "published_at": "2026-10-11T23:50:34+00:00",
-      "summary": "HN story type: story HN points: 127 HN comments: 62 HN top comments: adastra22: Very few people in the comments seem to understand what holography is. A hologram is not a “3D display” that mimics a sci-fi movie or TV show. A hologram is photographic media / display technology that records and transmits phase as well as intensity of incident photons. By capturing all the properties of the electromagnetic field that strikes the film, and re-emitting the same EM wave when stimulated, the hologra... ubj: Dan Smalley's research lab at BYU is actively developing 3D volumetric holography technology. https://youtu.be/N12i_FaHvOU The video is a bit old, but it has a few fun demos of the capabilities they've developed. midnitewarrior: I wanted to pick up doing holography again, but I discovered that Integraf, founded by legend TJ ( https://www.integraf.com/about/tung-h-jeong ), stopped selling the film and supplies. Much of the supply chain for modern hobbyist holography was sourced out of Russia, and the ongoing wars have made those materials unavailable. There are some newer processes out there, but there were probably thousands of us that gr...",
-      "fetched_at": "2026-10-12T09:03:56.459183+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50049411",
-      "hn_story_type": "story",
-      "hn_points": "127",
-      "hn_comments_count": "62",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50049411",
-      "hn_item_text": "",
-      "hn_comment_preview": "adastra22: Very few people in the comments seem to understand what holography is. A hologram is not a “3D display” that mimics a sci-fi movie or TV show. A hologram is photographic media / display technology that records and transmits phase as well as intensity of incident photons. By capturing all the properties of the electromagnetic field that strikes the film, and re-emitting the same EM wave when stimulated, the hologra...\nubj: Dan Smalley's research lab at BYU is actively developing 3D volumetric holography technology. https://youtu.be/N12i_FaHvOU The video is a bit old, but it has a few fun demos of the capabilities they've developed.\nmidnitewarrior: I wanted to pick up doing holography again, but I discovered that Integraf, founded by legend TJ ( https://www.integraf.com/about/tung-h-jeong ), stopped selling the film and supplies. Much of the supply chain for modern hobbyist holography was sourced out of Russia, and the ongoing wars have made those materials unavailable. There are some newer processes out there, but there were probably thousands of us that gr...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "31",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=7,practical_tech=4,tools_agents=7,strategy_insight=4,industry_business=6",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 7,
-        "strategy_insight": 4,
-        "industry_business": 6
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "supply + chain"
-          ],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide"
-      ],
-      "detail_slug": "15bafa68557e47d44530397a9fe75ea9f693e053",
-      "is_english_source": true,
-      "sent_at": "2026-10-12T09:06:34.036970+00:00"
-    },
-    {
-      "id": "5dac4fe42dd05434998d51646f36ae4988b5d338",
-      "title_hash": "c27471be520d465db909b020032842da62cdc75b",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Type-safe HTML templating in Zig",
-      "link": "https://lalinsky.com/2026/10/11/type-safe-html-templating-in-zig.html",
-      "published_at": "2026-10-12T05:02:34+00:00",
-      "summary": "HN story type: story HN points: 105 HN comments: 45 HN top comments: stefs: i'm also using a \"type safe\" templating engine (for kotlin, as a gradle plugin) of my own design that goes the other way - instead of embedding a model class into the template, a template class is generated that takes all the values as parameters. i.e. MyTemplate.tpl.html {if $foo}hello world, {$myname}!{else}goodbye, world.{/if} which creates a kotlin class that can be used like this: MyTemplate( foo = true, myna... weitzj: Thank you for the article. I remember using Google Soy templates roughly 10 years ago. I think this is similar to what is used now when you make Helm templates for example or Go Templates. It has the html escaping, JavaScript escaping etc built in. Is there maybe a Zig wrapper for Google soy around? pjmlp: > Two years ago, I picked up Zig, and I’d never have imagined I’d be considering web development in such a low-level language. This is kind of funny remark, given that the author started in 2000 in Web development, and with PHP 3.0. I started in 1997, our distributed systems class had exercises to write CGIs in Perl and C. Between 1999 and 2001, most Web development at my employer was in Tcl and C, ASP was natural...",
-      "fetched_at": "2026-10-12T09:03:56.459183+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50051573",
-      "hn_story_type": "story",
-      "hn_points": "105",
-      "hn_comments_count": "45",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50051573",
-      "hn_item_text": "",
-      "hn_comment_preview": "stefs: i'm also using a \"type safe\" templating engine (for kotlin, as a gradle plugin) of my own design that goes the other way - instead of embedding a model class into the template, a template class is generated that takes all the values as parameters. i.e. MyTemplate.tpl.html {if $foo}hello world, {$myname}!{else}goodbye, world.{/if} which creates a kotlin class that can be used like this: MyTemplate( foo = true, myna...\nweitzj: Thank you for the article. I remember using Google Soy templates roughly 10 years ago. I think this is similar to what is used now when you make Helm templates for example or Go Templates. It has the html escaping, JavaScript escaping etc built in. Is there maybe a Zig wrapper for Google soy around?\npjmlp: > Two years ago, I picked up Zig, and I’d never have imagined I’d be considering web development in such a low-level language. This is kind of funny remark, given that the author started in 2000 in Web development, and with PHP 3.0. I started in 1997, our distributed systems class had exercises to write CGIs in Perl and C. Between 1999 and 2001, most Web development at my employer was in Tcl and C, ASP was natural...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=11,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 19,
-        "tools_agents": 11,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 19,
-          "strong_hits": [
-            "distributed",
-            "embedding",
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 11,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "template",
-            "plugin"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "distributed",
-        "embedding",
-        "api"
-      ],
-      "detail_slug": "5dac4fe42dd05434998d51646f36ae4988b5d338",
-      "is_english_source": true,
-      "sent_at": "2026-10-12T09:06:34.036970+00:00"
-    },
-    {
-      "id": "c438450e59dafebf53a135ec1e4d7efc8b44fb64",
-      "title_hash": "8d035455c110b9f17869cc865d8cffdcbe2083e1",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Research Firm Calls Anthropic's IPO 'Unprecedented Test of Investor Gullibity'",
-      "link": "https://www.cnbc.com/2026/10/07/anthropic-will-be-most-ridiculous-ipo-of-year-analyst-says.html",
-      "published_at": "2026-10-12T05:03:47+00:00",
-      "summary": "HN story type: story HN points: 50 HN comments: 9 HN top comments: anon373839: I don't see how Anthropic can become profitable enough to justify its investments unless they can either stop training models (\"Pace the Frontier!!1\"), or magically eliminate open source competition so that their volume x margin on inference is high enough to dwarf the training costs. For the IPO, I assume they're going to try to get everyone to focus on inference - which is profitable in isolation. But I don't kn... sobiolite: New Constructs takes a similar position on all mega IPOs. Sometimes they're right, but sometimes they're wrong. For example, they insisted Uber's IPO valuation was too high due to unsustainable losses, hidden liabilities, etc. Initially they were proved right when the post-IPO stock price plummeted, but in the long term Uber has performed well, become very profitable, and now trades well above its IPO valuation. I... dude250711: Maybe the portion of Anthropic that produces Opus/Sonnet can be spun out for us devs at a reasonable valuation? Keep all the Mythos/Projects/etc. hype/feature-creep crap in some other entity and value that at $5 tn or something if you wish.",
-      "fetched_at": "2026-10-12T09:03:56.459183+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50051583",
-      "hn_story_type": "story",
-      "hn_points": "50",
-      "hn_comments_count": "9",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50051583",
-      "hn_item_text": "",
-      "hn_comment_preview": "anon373839: I don't see how Anthropic can become profitable enough to justify its investments unless they can either stop training models (\"Pace the Frontier!!1\"), or magically eliminate open source competition so that their volume x margin on inference is high enough to dwarf the training costs. For the IPO, I assume they're going to try to get everyone to focus on inference - which is profitable in isolation. But I don't kn...\nsobiolite: New Constructs takes a similar position on all mega IPOs. Sometimes they're right, but sometimes they're wrong. For example, they insisted Uber's IPO valuation was too high due to unsustainable losses, hidden liabilities, etc. Initially they were proved right when the post-IPO stock price plummeted, but in the long term Uber has performed well, become very profitable, and now trades well above its IPO valuation. I...\ndude250711: Maybe the portion of Anthropic that produces Opus/Sonnet can be spun out for us devs at a reasonable valuation? Keep all the Mythos/Projects/etc. hype/feature-creep crap in some other entity and value that at $5 tn or something if you wish.",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "34",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=10,practical_tech=6,tools_agents=2,strategy_insight=4,industry_business=10",
-      "slot_scores": {
-        "practical_tech": 6,
-        "tools_agents": 2,
-        "strategy_insight": 4,
-        "industry_business": 10
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 6,
-          "strong_hits": [
-            "open source",
-            "inference"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "valuation",
-            "ipo"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 10,
-          "strong_hits": [
-            "valuation",
-            "ipo"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "valuation",
-        "ipo"
-      ],
-      "detail_slug": "c438450e59dafebf53a135ec1e4d7efc8b44fb64",
-      "is_english_source": true,
-      "sent_at": "2026-10-12T09:06:34.036970+00:00"
-    },
-    {
-      "id": "fb841a205c4fd9a40b0abb5e6e86690c1750353b",
-      "title_hash": "853ee9796ec42d69b808ea4f26af1e75d1757bce",
-      "source": "GeekNews",
-      "title": "MCP Gateway - 기존 API를 MCP 도구로 통합하는 Uber의 플랫폼 설계",
-      "link": "https://news.hada.io/topic?id=35213",
-      "published_at": "2026-10-12T00:55:02+00:00",
-      "summary": "Uber는 분산된 MCP 연동을 MCP Gateway 로 통합해 기존 API와 네이티브 MCP 서버를 일관된 방식으로 제공하며, 현재 800개 이상의 서버와 5,000개 이상의 도구 를 운영함 MCP Registry 가 검색, 소유권, 활성화 설정을 관리하고, Proxy Gate...",
-      "fetched_at": "2026-10-12T04:54:08.476655+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=5,tools_agents=9,strategy_insight=3,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "mcp"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "mcp"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "mcp"
-      ],
-      "detail_slug": "fb841a205c4fd9a40b0abb5e6e86690c1750353b",
-      "is_english_source": false,
-      "sent_at": "2026-10-12T04:56:43.289263+00:00"
     }
   ],
   "topic_digests": {
