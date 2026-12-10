@@ -1,6 +1,575 @@
 {
   "items": [
     {
+      "id": "410b6ab76776c237f8c64929968e7e0db8d423f3",
+      "title_hash": "93d79b814dd31f5cf2d859bce0853ef4dbf1551e",
+      "source": "GeekNews",
+      "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+      "link": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-10T06:16:48+00:00",
+      "summary": "직접 만들어 쓰고 있는 이슈 트래커입니다. 완전 무료이고, 개인이든 회사든 마음대로 가져다 쓰고 고쳐 쓰셔도 됩니다. 팔지만 마세요. ^^ 써 보는 방법 서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일 저장소가 함께 뜹니다. 처음 가입한 계정이 관리자가 되고, 샘플 프로젝트와 안내 문서가 같이 만들어집니다. 서버 없이: macOS·Windows 데스크톱 앱을 설치하고 단독버전을 켜면 가입·로그인 없이 내 컴퓨터에서만 돕니다. https://github.com/TypoStudio/issue-tracker-desktop/releases/latest 무엇이 다른 …",
+      "fetched_at": "2026-12-10T07:37:50.749756+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "55",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=10,practical_tech=10,tools_agents=9,strategy_insight=3,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 10,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 10,
+          "strong_hits": [
+            "docker",
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "docker"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "docker",
+        "api"
+      ],
+      "detail_slug": "410b6ab76776c237f8c64929968e7e0db8d423f3",
+      "is_english_source": false,
+      "sent_at": "2026-12-10T07:38:34.245703+00:00"
+    },
+    {
+      "id": "6a371d500ffcf4effcc47183670606ff9ddf3ba1",
+      "title_hash": "82b85dbfd82fa267e8daadc73e8863ab7cf1991b",
+      "source": "GeekNews",
+      "title": "GPUI, 독립 저장소로 분리",
+      "link": "https://news.hada.io/topic?id=38715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-10T03:32:35+00:00",
+      "summary": "Zed의 화면을 그려 온 Rust UI 프레임워크 GPUI 가 Zed 저장소에서 분리돼, Apache 2.0 라이선스의 독립 저장소와 새로운 crates.io 릴리스로 제공됨 게임 엔진처럼 GPU 셰이더에 데이터를 공급하는 구조 로 설계됐으며, 키 입력에 한 프레임 안에 반응하는 편집기를 만들기 위해 처음부터 개발됨 Zed의 후속 제품인 Delta 를 개발하면서 웹으로 이식됐고, 데스크톱 화면을 그리는 동일한 Rust 코드가 WebAssembly 로 컴파일돼 브라우저에서도 실행됨 Rust 코딩 에이전트의 발전 과 GPUI를 채택하는 팀의 증가가 분리의 계기가 됐으며, 독립 저 …",
+      "fetched_at": "2026-12-10T07:37:50.749756+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=7,tools_agents=9,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트"
+      ],
+      "detail_slug": "6a371d500ffcf4effcc47183670606ff9ddf3ba1",
+      "is_english_source": false,
+      "sent_at": "2026-12-10T07:38:34.245703+00:00"
+    },
+    {
+      "id": "d7fcd886c3ab88364c7caeea7295dea03eade443",
+      "title_hash": "f17b0058784ecbaadd082d0acdffe7ac7d367a2c",
+      "source": "GeekNews",
+      "title": "AI는 물과 전기를 얼마나 사용할까?",
+      "link": "https://news.hada.io/topic?id=38712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-10T02:36:25+00:00",
+      "summary": "OpenAI가 2026년 7월 ChatGPT와 Codex의 실제 요청 및 데이터센터 기록 을 분석해 질의당 전력, 물 소비량과 배출량을 추산함. 데이터센터의 직접 물 소비와 발전 과정의 간접 물 소비를 함께 측정함 질의당 전력 소비는 중앙값 0.33Wh, 평균 2.9Wh 로 나타남. 일부 길고 복잡한 작업이 많은 전력을 사용해 평균을 크게 끌어올림 질의당 물 소비는 데이터센터에서 중앙값 0.002mL, 평균 0.97mL , 미국 시설의 발전 과정에서 별도로 중앙값 0.91mL, 평균 11mL였음. 각 중앙값은 서로 다른 질의에 해당할 수 있어 합산하면 안 됨 분석은 전체 …",
+      "fetched_at": "2026-12-10T07:37:50.749756+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "codex"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "codex"
+      ],
+      "detail_slug": "d7fcd886c3ab88364c7caeea7295dea03eade443",
+      "is_english_source": false,
+      "sent_at": "2026-12-10T07:38:34.245703+00:00"
+    },
+    {
+      "id": "32747a7b56c0cbd0387e2a92f3a117a41bff3bb3",
+      "title_hash": "e6ca45e8efe6b7fa62c3559908bd044da16bf341",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "published_at": "2026-12-09T21:03:04+00:00",
+      "summary": "HN story type: story HN points: 208 HN comments: 83 HN top comments: polishninja: We got hit with this but it was because the default web site in IIS enables the .net framework by default. All our apps run net core so the framework is not enabled on anything we run, except the default website apparently. As mentioned elsewhere in this thread, it was just a probe and no other action was taken to try to move around or gather info. coolguysailer: The page says no exploitation as of December 8, but the UK NCSC said today it's aware of active exploitation. I work in .NET, and this is the old Framework's runtime compilation pipeline. .NET Core and .NET 5 and later are fine. I'm sure there are tons of people who still have apps on the old framework though. cube00: I naively thought I could avoid paying for a managed WAF if I stayed on top of updates but I'm starting to feel that's becoming table stakes for exposed web services now.",
+      "fetched_at": "2026-12-10T07:37:50.749756+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50828804",
+      "hn_story_type": "story",
+      "hn_points": "208",
+      "hn_comments_count": "83",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50828804",
+      "hn_item_text": "",
+      "hn_comment_preview": "polishninja: We got hit with this but it was because the default web site in IIS enables the .net framework by default. All our apps run net core so the framework is not enabled on anything we run, except the default website apparently. As mentioned elsewhere in this thread, it was just a probe and no other action was taken to try to move around or gather info.\ncoolguysailer: The page says no exploitation as of December 8, but the UK NCSC said today it's aware of active exploitation. I work in .NET, and this is the old Framework's runtime compilation pipeline. .NET Core and .NET 5 and later are fine. I'm sure there are tons of people who still have apps on the old framework though.\ncube00: I naively thought I could avoid paying for a managed WAF if I stayed on top of updates but I'm starting to feel that's becoming table stakes for exposed web services now.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=2,strategy_insight=2,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "framework",
+            "runtime"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "runtime"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "framework",
+        "runtime"
+      ],
+      "detail_slug": "32747a7b56c0cbd0387e2a92f3a117a41bff3bb3",
+      "is_english_source": true,
+      "sent_at": "2026-12-10T07:38:34.245703+00:00"
+    },
+    {
+      "id": "4879611a20d3fe2a78f6c38ec51fe2f882fd5cf0",
+      "title_hash": "b8e839c99070082ab64392f60ca6d1d36e424ad5",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "published_at": "2026-12-08T13:18:55+00:00",
+      "summary": "HN story type: story HN points: 96 HN comments: 16 HN top comments: LaurensBER: Given the prices of RAM at the moment I figured it would be wise to dive into how Linux uses swap and how we can tune Linux to make optimal use of the memory that we have available. I wrote down my insights and I hope it'll be usefull for other users. rietta: I turned this on with the last article mentioning it. Works great on Ubuntu. I have 128 GB on my workstation and am kicking myself for not buying the full 256 GB kit at the time. I spent 4x as much dor 64 gb on my may build. julianlam: When I installed Fedora, it came with zswap set up. I had no idea until I tried to load a small LLM into memory and it blew up (figuratively) my system. I figured the OS would move running apps to swap. It turns out when your underlying assumption that \"swap\" means \"something on disk\" no longer holds true, there's nowhere to push stuff to make memory when your swapfile lives in memory.",
+      "fetched_at": "2026-12-10T07:37:50.749756+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50807851",
+      "hn_story_type": "story",
+      "hn_points": "96",
+      "hn_comments_count": "16",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50807851",
+      "hn_item_text": "",
+      "hn_comment_preview": "LaurensBER: Given the prices of RAM at the moment I figured it would be wise to dive into how Linux uses swap and how we can tune Linux to make optimal use of the memory that we have available. I wrote down my insights and I hope it'll be usefull for other users.\nrietta: I turned this on with the last article mentioning it. Works great on Ubuntu. I have 128 GB on my workstation and am kicking myself for not buying the full 256 GB kit at the time. I spent 4x as much dor 64 gb on my may build.\njulianlam: When I installed Fedora, it came with zswap set up. I had no idea until I tried to load a small LLM into memory and it blew up (figuratively) my system. I figured the OS would move running apps to swap. It turns out when your underlying assumption that \"swap\" means \"something on disk\" no longer holds true, there's nowhere to push stuff to make memory when your swapfile lives in memory.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm"
+      ],
+      "detail_slug": "4879611a20d3fe2a78f6c38ec51fe2f882fd5cf0",
+      "is_english_source": true,
+      "sent_at": "2026-12-10T07:38:34.245703+00:00"
+    },
+    {
+      "id": "bd9ba21c6b7492feb1bb81e57a369315d7539fa8",
+      "title_hash": "ad45ed3bac941aa648576b99f8cd856e84b44842",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+      "link": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
+      "published_at": "2026-12-08T03:46:14+00:00",
+      "summary": "HN story type: story HN points: 32 HN comments: 3 HN top comments: utopiah: Really wish this was an immersive interactive exploration, ported to WebXR where you would bring your finger to a virtual phone, then have the visualization in place, namely see the resistance field visibly changing, then at the end a little \"game\" that summarizes what you should have learned and finally a way to leverage that somehow, e.g. pointing toward DIY project with resistant sheet or a JavaScript library f... OuterVale: I very much recommend the entire PerThirtySix blog. So many great visualisations upon it.",
+      "fetched_at": "2026-12-10T07:37:50.749756+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50803988",
+      "hn_story_type": "story",
+      "hn_points": "32",
+      "hn_comments_count": "3",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50803988",
+      "hn_item_text": "",
+      "hn_comment_preview": "utopiah: Really wish this was an immersive interactive exploration, ported to WebXR where you would bring your finger to a virtual phone, then have the visualization in place, namely see the resistance field visibly changing, then at the end a little \"game\" that summarizes what you should have learned and finally a way to leverage that somehow, e.g. pointing toward DIY project with resistant sheet or a JavaScript library f...\nOuterVale: I very much recommend the entire PerThirtySix blog. So many great visualisations upon it.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "35",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=11,practical_tech=11,tools_agents=2,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 11,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 11,
+          "strong_hits": [
+            "rag"
+          ],
+          "support_hits": [
+            "library"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rag",
+        "library"
+      ],
+      "detail_slug": "bd9ba21c6b7492feb1bb81e57a369315d7539fa8",
+      "is_english_source": true,
+      "sent_at": "2026-12-10T07:38:34.245703+00:00"
+    },
+    {
+      "id": "d3f13a08ae7c1a1692c04761a2525983c6b1dd2e",
+      "title_hash": "db8db50d5a87d1dd79bf9fcbcf80b282d3dff7a2",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "link": "https://github.com/facebookresearch/universal-brain",
+      "published_at": "2026-12-10T02:39:35+00:00",
+      "summary": "HN story type: story HN points: 187 HN comments: 106 HN top comments: utopiah: Before people get too excited, or scared, or both, they are talking about \"brain activity\" not \"thoughts\" as some people in the discussion are using. This is quite different. To accentuate a bit, it's like comparison the noise of your CPU fan vs the actual computation. Sure the two are related and recorded one can be useful, but it's just a small part of the signal. It's the best we have in this context... but it'... reddmachine: Simultaneously scary and exciting. Does consumer hardware support recording these signals or does it need something medical-grade? rramadass: From Meta Universal Brain blog visual walkthrough (also has the paper/weights/code etc.) - https://aidemos.atmeta.com/universal-brain/blog/ 06 DECODING: What was the person typing, or seeing? A simple test of how well a model understands brain activity: from the recording alone, find the sentence a person typed, or the image they saw among 100. Typing - From MEG alone, our Universal Brain Model gets 71% of the typ...",
+      "fetched_at": "2026-12-10T07:37:50.749756+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50832741",
+      "hn_story_type": "story",
+      "hn_points": "187",
+      "hn_comments_count": "106",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50832741",
+      "hn_item_text": "",
+      "hn_comment_preview": "utopiah: Before people get too excited, or scared, or both, they are talking about \"brain activity\" not \"thoughts\" as some people in the discussion are using. This is quite different. To accentuate a bit, it's like comparison the noise of your CPU fan vs the actual computation. Sure the two are related and recorded one can be useful, but it's just a small part of the signal. It's the best we have in this context... but it'...\nreddmachine: Simultaneously scary and exciting. Does consumer hardware support recording these signals or does it need something medical-grade?\nrramadass: From Meta Universal Brain blog visual walkthrough (also has the paper/weights/code etc.) - https://aidemos.atmeta.com/universal-brain/blog/ 06 DECODING: What was the person typing, or seeing? A simple test of how well a model understands brain activity: from the recording alone, find the sentence a person typed, or the image they saw among 100. Typing - From MEG alone, our Universal Brain Model gets 71% of the typ...",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "44",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=20,practical_tech=7,tools_agents=16,strategy_insight=20,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 16,
+        "strategy_insight": 20,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 16,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + coding"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 20,
+          "strong_hits": [
+            "signal",
+            "noise"
+          ],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "signal + noise"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "signal",
+        "noise",
+        "research",
+        "signal + noise"
+      ],
+      "detail_slug": "d3f13a08ae7c1a1692c04761a2525983c6b1dd2e",
+      "is_english_source": true,
+      "sent_at": "2026-12-10T07:38:34.245703+00:00"
+    },
+    {
       "id": "2ddc37b73a688f1860b4b48478184ba4c6faacda",
       "title_hash": "081a948a7569813cabc460dd94b22f9305d24e66",
       "source": "GeekNews",
@@ -165209,604 +165778,6 @@
       "detail_slug": "3996143720cc1048fb9d7ab85c20911d1d2b078c",
       "is_english_source": false,
       "sent_at": "2026-10-13T22:38:46.306730+00:00"
-    },
-    {
-      "id": "a6f36485330b86277ca69c942f99f7002fb8e4dc",
-      "title_hash": "07b06764cf1dffd7160c2082a6c41af64149a6cc",
-      "source": "GeekNews",
-      "title": "Google, Gemini 4 Argon 정식 출시 - 긴 추론과 대규모 코드 작업 지원",
-      "link": "https://news.hada.io/topic?id=35306",
-      "published_at": "2026-10-13T17:35:14+00:00",
-      "summary": "대규모 코드 리팩터링, 과학 연구, 3D 제작과 여러 단계의 자율 작업 을 위한 Google의 추론 모델로, 일반 이용자와 개발자를 대상으로 정식 공개 long decode로 최대 약 100만 토큰의 추론과 출력 지원. 기본 출력 한도는 65,536토큰이며, 입력과 추론, 출력이 전체...",
-      "fetched_at": "2026-10-13T22:36:31.496581+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=2,tools_agents=4,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 4,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "출시"
-      ],
-      "detail_slug": "a6f36485330b86277ca69c942f99f7002fb8e4dc",
-      "is_english_source": false,
-      "sent_at": "2026-10-13T22:38:46.306730+00:00"
-    },
-    {
-      "id": "0224305bfa30031d1046e89a77867fad887db538",
-      "title_hash": "624cdfb928c35bbd80bc82741d1c02383f8dd8b3",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Parsimony – an open-source benchmark for how much code AI models add",
-      "link": "https://parsimony.lasu.dev/",
-      "published_at": "2026-10-13T19:50:31+00:00",
-      "summary": "HN story type: story HN points: 21 HN comments: 1 HN post text: Existing benchmarks measure solve rate and token output/cost, but don't punish excess code, which makes a codebase harder to work with in the long term. I wanted to measure this since it matters most for long-term projects. Method: it takes the patches that benchmarks already publish (DeepSWE, SWE-bench Verified, SWE-bench Live) and counts \"coding units\": syntax elements like statements, calls, names and literals. I didn't use lines of code, so cramming code isn't rewarded. Deleted code is subtracted, so it measures net units. GPT-6 and Claude 5.5 have no public patches yet, so I ran them myself on 3–10 tasks on my own subscriptions (shown as faded circles, not ranked). Any feedback or model contributions are welcome, especially public patch exports for newer models. GitHub: https://github.com/La5u/Parsimony Not affiliated with any of the benchmarks. HN top comments: fastball: On the one hand, I absolutely agree that we should try to measure and reduce verbosity that LLMs are slopping into our codebases. On the other hand, the fact that Astra is \"winning\" this bench is not great signal for me, since imo Astra produces basically unreadable code. Astra plays code golf. My own revealed preference is that I'd rather have the excessive comments and tests of Claude rather than the inscrutabil...",
-      "fetched_at": "2026-10-13T22:36:31.496581+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50077619",
-      "hn_story_type": "story",
-      "hn_points": "21",
-      "hn_comments_count": "1",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50077619",
-      "hn_item_text": "Existing benchmarks measure solve rate and token output/cost, but don't punish excess code, which makes a codebase harder to work with in the long term. I wanted to measure this since it matters most for long-term projects. Method: it takes the patches that benchmarks already publish (DeepSWE, SWE-bench Verified, SWE-bench Live) and counts \"coding units\": syntax elements like statements, calls, names and literals. I didn't use lines of code, so cramming code isn't rewarded. Deleted code is subtracted, so it measures net units. GPT-6 and Claude 5.5 have no public patches yet, so I ran them myself on 3–10 tasks on my own subscriptions (shown as faded circles, not ranked). Any feedback or model contributions are welcome, especially public patch exports for newer models. GitHub: https://github.com/La5u/Parsimony Not affiliated with any of the benchmarks.",
-      "hn_comment_preview": "fastball: On the one hand, I absolutely agree that we should try to measure and reduce verbosity that LLMs are slopping into our codebases. On the other hand, the fact that Astra is \"winning\" this bench is not great signal for me, since imo Astra produces basically unreadable code. Astra plays code golf. My own revealed preference is that I'd rather have the excessive comments and tests of Claude rather than the inscrutabil...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=19,practical_tech=14,tools_agents=19,strategy_insight=7,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 19,
-        "strategy_insight": 7,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "benchmark",
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 19,
-          "strong_hits": [
-            "llm"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code",
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "signal"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "llm",
-        "claude + code",
-        "ai + coding"
-      ],
-      "detail_slug": "0224305bfa30031d1046e89a77867fad887db538",
-      "is_english_source": true,
-      "sent_at": "2026-10-13T22:38:46.306730+00:00"
-    },
-    {
-      "id": "e9bff74dccf2196d0a6a7f0b8763a615db3ea5e9",
-      "title_hash": "127fc28098f8a12cef416160bf774397743980aa",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Spotatui, a Spotify TUI/GUI without web API rate limits",
-      "link": "https://github.com/LargeModGames/spotatui",
-      "published_at": "2026-10-13T11:32:00+00:00",
-      "summary": "HN story type: story HN points: 36 HN comments: 4 HN post text: About 11 months ago i revived the amazing but unfortunately unmaintained spotify-tui. Since then I have been working on it almost non stop, finding a lot of problems on the way. One of the main issues I ran into were the Spotify web API rate limits. Third party clients like spotatui are dependent on a developer app made in the Spotify developer dashboard, which get rate limited a lot and Spotify has slowly been deprecating endpoints from it. The workaround for this used to be using a shared client id from ncspot but unfortunately that got rate limited too. This is when i started adding other playback sources, including YouTube, Navidrome/Subsonic, Internet radio with +- 30.000 stations, local files, Qobuz for lossless audio and Apple Music for macOS only where it controls the music app remotely. I fixed both the deprecated endpoints and the rate limits with one solution. It still uses librespot in the back, my spotatui specific fork, but gets all data from it instead of only playback. The data comes from the internal API of the official clients, that API gives metadata, playlists, the user library, devices, lyrics and audio analysis. For searching it uses Pathfinder, the interna... HN top comments: daem: What’s your motivation for implementing a third-party Spotify GUI?",
-      "fetched_at": "2026-10-13T22:36:31.496581+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50070010",
-      "hn_story_type": "story",
-      "hn_points": "36",
-      "hn_comments_count": "4",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50070010",
-      "hn_item_text": "About 11 months ago i revived the amazing but unfortunately unmaintained spotify-tui. Since then I have been working on it almost non stop, finding a lot of problems on the way. One of the main issues I ran into were the Spotify web API rate limits. Third party clients like spotatui are dependent on a developer app made in the Spotify developer dashboard, which get rate limited a lot and Spotify has slowly been deprecating endpoints from it. The workaround for this used to be using a shared client id from ncspot but unfortunately that got rate limited too. This is when i started adding other playback sources, including YouTube, Navidrome/Subsonic, Internet radio with +- 30.000 stations, local files, Qobuz for lossless audio and Apple Music for macOS only where it controls the music app remotely. I fixed both the deprecated endpoints and the rate limits with one solution. It still uses librespot in the back, my spotatui specific fork, but gets all data from it instead of only playback. The data comes from the internal API of the official clients, that API gives metadata, playlists, the user library, devices, lyrics and audio analysis. For searching it uses Pathfinder, the interna...",
-      "hn_comment_preview": "daem: What’s your motivation for implementing a third-party Spotify GUI?",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=12,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 19,
-        "tools_agents": 12,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 19,
-          "strong_hits": [
-            "show hn",
-            "api"
-          ],
-          "support_hits": [
-            "library"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 12,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "show hn",
-        "api",
-        "library",
-        "github.com"
-      ],
-      "detail_slug": "e9bff74dccf2196d0a6a7f0b8763a615db3ea5e9",
-      "is_english_source": true,
-      "sent_at": "2026-10-13T22:38:46.306730+00:00"
-    },
-    {
-      "id": "ccc6b8ed99469b54fed411e0073c31836c40df46",
-      "title_hash": "e67ea4c09822a805a3d382f1b5b7e6f0fd3518e2",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Ledger confirms spy chip implant behind wallet crypto thefts",
-      "link": "https://www.bleepingcomputer.com/news/security/ledger-confirms-hardware-wallet-spy-implant-behind-crypto-thefts/",
-      "published_at": "2026-10-12T10:09:37+00:00",
-      "summary": "HN story type: story HN points: 318 HN comments: 272 HN post text: https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wa... https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wa... https://www.youtube.com/watch?v=8JnHdr30v4g https://www.youtube.com/watch?v=Nf4FEFlgv3Q https://www.tibane.net/research/ledger-nano-x-implant HN top comments: TacticalCoder: No matter whether you like or hate or don't care about cryptocurrencies, this is incredible stuff... Now basically: every single attack that's been described as \"theoretical\" or \"far-fetched\" or \"only existing in the mind of a paranoid person\" did actually happen. We're talking here about a tiny eSIM implant and a little CPU doing OCR on the fonts appearing on the hardware wallet's screen to read the secrets durin... redox99: I never understood why people considered specialized hardware more secure than general purpose hardware. A hardware wallet is way way way more likely to be backdoored[1] than an off the shelve Intel or AMD CPU. [1] by people wanting to steal your crypto (unlike the NSA or Intel) cowlevel: Not mentioned in article: MediaMarkt, the German equivalent of Best Buy, was selling these compromised devices on store shelves in every city in Germany.",
-      "fetched_at": "2026-10-13T22:36:31.496581+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50054092",
-      "hn_story_type": "story",
-      "hn_points": "318",
-      "hn_comments_count": "272",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50054092",
-      "hn_item_text": "https://www.heise.de/en/news/Crypto-thieves-sell-hardware-wa... https://crypto.news/ledger-confirms-hidden-chip-in-crypto-wa... https://www.youtube.com/watch?v=8JnHdr30v4g https://www.youtube.com/watch?v=Nf4FEFlgv3Q https://www.tibane.net/research/ledger-nano-x-implant",
-      "hn_comment_preview": "TacticalCoder: No matter whether you like or hate or don't care about cryptocurrencies, this is incredible stuff... Now basically: every single attack that's been described as \"theoretical\" or \"far-fetched\" or \"only existing in the mind of a paranoid person\" did actually happen. We're talking here about a tiny eSIM implant and a little CPU doing OCR on the fonts appearing on the hardware wallet's screen to read the secrets durin...\nredox99: I never understood why people considered specialized hardware more secure than general purpose hardware. A hardware wallet is way way way more likely to be backdoored[1] than an off the shelve Intel or AMD CPU. [1] by people wanting to steal your crypto (unlike the NSA or Intel)\ncowlevel: Not mentioned in article: MediaMarkt, the German equivalent of Best Buy, was selling these compromised devices on store shelves in every city in Germany.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "39",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=15,practical_tech=15,tools_agents=7,strategy_insight=6,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 15,
-        "tools_agents": 7,
-        "strategy_insight": 6,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 15,
-          "strong_hits": [
-            "security"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + security"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "research",
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "security",
-        "code + security"
-      ],
-      "detail_slug": "ccc6b8ed99469b54fed411e0073c31836c40df46",
-      "is_english_source": true,
-      "sent_at": "2026-10-13T22:38:46.306730+00:00"
-    },
-    {
-      "id": "37ceeedeae8eb748616de06664da47d8a1611970",
-      "title_hash": "0ef2d5eb0e9cffec9d215c64660cab12f8d18747",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Apple's new 'Switch to Safari' campaign details why you should ditch Chrome",
-      "link": "https://9to5mac.com/2026/10/12/apples-new-switch-to-safari-campaign-details-why-you-should-ditch-chrome/",
-      "published_at": "2026-10-13T14:26:08+00:00",
-      "summary": "HN story type: story HN points: 146 HN comments: 237 HN post text: https://www.apple.com/safari/switch/ HN top comments: TheDong: First let us install other browser engines on iOS, and then we can talk. Safari has the most obscene monopoly of any browser ever. IE 6 came pre-installed on windows machines, but you could always install Mosaic or such. Google Chromebooks come with Chrome as the only default browser, but you can still run Firefox on Chromebooks just fine (even in two different ways, the supported android app version, and the semi... jillesvangurp: Chrome is the new internet explorer. Lots of people coming up with all sorts of arguments why they have to use it and can't switch. Internet Explorer used to be like that. MS really abused users and they still wouldn't switch. It's a form of Stockholm syndrome. The history of Chrome is that it first displaced Firefox as a reasonable alternative (while funding that via a nice ad deal). And then they just steam roll... bobmarleybiceps: at least IME, chrome was unusable on Mac because it would regularly use an absurd amount of memory and freeze everything up.",
-      "fetched_at": "2026-10-13T22:36:31.496581+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50072286",
-      "hn_story_type": "story",
-      "hn_points": "146",
-      "hn_comments_count": "237",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50072286",
-      "hn_item_text": "https://www.apple.com/safari/switch/",
-      "hn_comment_preview": "TheDong: First let us install other browser engines on iOS, and then we can talk. Safari has the most obscene monopoly of any browser ever. IE 6 came pre-installed on windows machines, but you could always install Mosaic or such. Google Chromebooks come with Chrome as the only default browser, but you can still run Firefox on Chromebooks just fine (even in two different ways, the supported android app version, and the semi...\njillesvangurp: Chrome is the new internet explorer. Lots of people coming up with all sorts of arguments why they have to use it and can't switch. Internet Explorer used to be like that. MS really abused users and they still wouldn't switch. It's a form of Stockholm syndrome. The history of Chrome is that it first displaced Firefox as a reasonable alternative (while funding that via a nice ad deal). And then they just steam roll...\nbobmarleybiceps: at least IME, chrome was unusable on Mac because it would regularly use an absurd amount of memory and freeze everything up.",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "34",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=10,practical_tech=0,tools_agents=-2,strategy_insight=0,industry_business=10",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": -2,
-        "strategy_insight": 0,
-        "industry_business": 10
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 10,
-          "strong_hits": [
-            "funding",
-            "deal"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "funding",
-        "deal"
-      ],
-      "detail_slug": "37ceeedeae8eb748616de06664da47d8a1611970",
-      "is_english_source": true,
-      "sent_at": "2026-10-13T22:38:46.306730+00:00"
-    },
-    {
-      "id": "7263cbba7a7c02acfe36791a8345048b2f02344f",
-      "title_hash": "022325e82e05efc27c22bb43f61c899db07371f7",
-      "source": "GeekNews",
-      "title": "Show GN: Flats – AI 에이전트가 만든 웹사이트를 내 컴퓨터에서 호스팅",
-      "link": "https://news.hada.io/topic?id=35303",
-      "published_at": "2026-10-13T14:59:52+00:00",
-      "summary": "안녕하세요. Claude Code, Codex 같은 AI 에이전트가 만든 결과물을 자신의 컴퓨터에서 실행하고 공유할 수 있는 오픈소스 프로젝트 Flats를 만들었습니다. Claude Artifacts나 ChatGPT의 Sites처럼 AI가 웹사이트나 앱을 만들어주는 경험은 편리하지만, 결과물을 실행하고 공유하려면 외부 서비스에 의존하게",
-      "fetched_at": "2026-10-13T18:25:34.350451+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "70",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=0,tools_agents=25,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 25,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "claude code",
-            "codex",
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "codex",
-        "에이전트",
-        "claude + code"
-      ],
-      "detail_slug": "7263cbba7a7c02acfe36791a8345048b2f02344f",
-      "is_english_source": false,
-      "sent_at": "2026-10-13T18:29:39.451481+00:00"
-    },
-    {
-      "id": "a12cd0f45d93966e398f86f29904a61aa6e22f2b",
-      "title_hash": "c10160231f951786a510c723f2bf28ca34a370fb",
-      "source": "GeekNews",
-      "title": "Mozilla, Firefox Enterprise 공개",
-      "link": "https://news.hada.io/topic?id=35301",
-      "published_at": "2026-10-13T14:34:50+00:00",
-      "summary": "Firefox Enterprise 는 규제 및 보안에 민감한 조직을 위한 기업용 브라우저로, 자체 인프라에서 브라우저 관리와 정책, 데이터를 통제하도록 설계됨 온프레미스 배포 를 지원하며, 조직이 데이터와 정책, 관리 기능의 위치를 정하고 감사할 수 있음",
-      "fetched_at": "2026-10-13T18:25:34.350451+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "57",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=12,practical_tech=-2,tools_agents=0,strategy_insight=3,industry_business=12",
-      "slot_scores": {
-        "practical_tech": -2,
-        "tools_agents": 0,
-        "strategy_insight": 3,
-        "industry_business": 12
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [
-            "인프라"
-          ],
-          "negative_hits": [
-            "규제"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "규제"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 12,
-          "strong_hits": [
-            "enterprise",
-            "규제"
-          ],
-          "support_hits": [
-            "기업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "enterprise",
-        "규제",
-        "기업"
-      ],
-      "detail_slug": "a12cd0f45d93966e398f86f29904a61aa6e22f2b",
-      "is_english_source": false,
-      "sent_at": "2026-10-13T18:29:39.451481+00:00"
     }
   ],
   "topic_digests": {
