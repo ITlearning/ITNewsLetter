@@ -1,6 +1,525 @@
 {
   "items": [
     {
+      "id": "181d5fa41517457f7fc0082d1e81bd0fe34cf2b5",
+      "title_hash": "861dad1e1543f011f5ab5772093b82fe8d9a839f",
+      "source": "GeekNews",
+      "title": "Show GN: commercial-license-skill - AI로 만든 앱, 배포 버튼 앞에서 멈춘 이야기",
+      "link": "https://news.hada.io/topic?id=38783&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-11T02:02:38+00:00",
+      "summary": "AI에게 앱을 만들어달라고 했다. 화면도 기능도 금방 나왔다. 배포 버튼만 누르면 끝인 줄 알았다. 그런데 의존성 목록을 열어보니 낯선 이름이 수십 개였다. MIT도 있고 Apache도 있고, GPL·AGPL도 섞여 있었다. 하나라도 팀 정책을 어기면 배포 권한이 사라져 계속 배포하는 것이 저작권 침해가 될 수 있다는 걸 그때 알았다. 실제 사례도 있다. 2024년 프랑스 법원은 GPL 위반에 86만 유로를 물렸고, 미국의 BusyBox 소송들은 소스 공개와 합의금으로 끝났다. 판매 금지까지 나온 사례도 있다. 법률 자문이 아니라, 배포 전에 확인하라는 이야기다. 그래서 배포 전에 꼭 실행하는 습관을 만들었다. commercial-license-skill 1.0.0은 프로젝트를 스캔해 팀 라이선스 정책에 안 맞는 의존성과 코드에서의 사용 위치를 보여주고, 허용 라이선스의 대체 후보를 최신 릴리스 날짜·GitHub 스타 수·저장소 링크와 함께 보여준다. 스캔하고, 검토 대상을 찾고, 대체 라이브러리로 교체하고, 다시 확인하는 흐름이다. CLI로 실행하거나 Codex·Claude Code에 스킬로 설치할 수 있다. …",
+      "fetched_at": "2026-12-11T03:56:39.999576+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "66",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=21,practical_tech=-2,tools_agents=21,strategy_insight=3,industry_business=5",
+      "slot_scores": {
+        "practical_tech": -2,
+        "tools_agents": 21,
+        "strategy_insight": 3,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [
+            "소송"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 21,
+          "strong_hits": [
+            "claude code",
+            "codex",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "소송"
+          ],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "소송"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "codex",
+        "cli",
+        "claude + code"
+      ],
+      "detail_slug": "181d5fa41517457f7fc0082d1e81bd0fe34cf2b5",
+      "is_english_source": false,
+      "sent_at": "2026-12-11T03:57:21.558443+00:00"
+    },
+    {
+      "id": "dbbb37c2da9f0dfe8a78e8bb21907d79cffb9a85",
+      "title_hash": "b0e8391fca0a5463a374c467310d101d298ddf70",
+      "source": "GeekNews",
+      "title": "취약점 홍수는 40년간 쌓인 기술 부채다 [pdf]",
+      "link": "https://news.hada.io/topic?id=38776&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-11T00:41:17+00:00",
+      "summary": "AI가 쏟아내는 취약점 발견은 새로운 결함을 만든 결과가 아니라, 업계가 수십 년간 출하하고 수정을 미뤄온 코드에 대한 감사 에 가까움 발견 비용이 급락하면서 병목은 탐지에서 검증과 패치 적용 역량 으로 이동했으며, 적은 수의 실제 악용 취약점만으로도 큰 피해가 발생함 메모리 안전성, 명세, 검토 같은 예방책을 알고도 일정과 기능을 우선한 의도적 기술 부채 가 문제의 중심에 있으며, 개선 여부는 과거 코드의 패치 수보다 새 코드의 품질로 판단해야 함 기능과 납기를 우선한 구매 관행도 기술 부채를 키웠음. 구매자는 같은 결 …",
+      "fetched_at": "2026-12-11T03:56:39.999576+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "58",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=13,practical_tech=2,tools_agents=4,strategy_insight=13,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 4,
+        "strategy_insight": 13,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 13,
+          "strong_hits": [
+            "판단",
+            "병목"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단",
+        "병목"
+      ],
+      "detail_slug": "dbbb37c2da9f0dfe8a78e8bb21907d79cffb9a85",
+      "is_english_source": false,
+      "sent_at": "2026-12-11T03:57:21.558443+00:00"
+    },
+    {
+      "id": "f281cf4e4bb9441bc21b8c07da7723c0c60f6e5a",
+      "title_hash": "0a81fc820ef9600cfb9ef3d785a62cab02d690c9",
+      "source": "GeekNews",
+      "title": "Python JSON 라이브러리 orjson에서 코드 실행 취약점 발견, 아직 패치 없음",
+      "link": "https://news.hada.io/topic?id=38762&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-10T19:49:36+00:00",
+      "summary": "Python JSON 라이브러리 orjson 에서 신뢰할 수 없는 데이터 직렬화 시 임의 코드 실행이 가능하고, JSON 파싱 시 애플리케이션이 읽는 데이터를 공격자가 바꿀 수 있는 취약점이 발견됨 Trail of Bits와 OpenAI 가 독립적으로 취약점을 발견했으며, 양측 모두 테스트에서 코드 실행을 입증 함 역직렬화 캐시 오염 으로 JSON 키와 값을 조작할 수 있으며, 유효하게 서명된 JWT의 관리자 권한 판정을 바꾸거나 다른 사용자의 요청에까지 영향을 줄 수 있음 수정된 업스트림 릴리스가 없으며 , 최신 3.13.0부터 최소 2024년 7월 출시된 3.10.6까 …",
+      "fetched_at": "2026-12-11T03:56:39.999576+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=2,tools_agents=4,strategy_insight=4,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 4,
+        "strategy_insight": 4,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [
+            "신뢰"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "출시"
+      ],
+      "detail_slug": "f281cf4e4bb9441bc21b8c07da7723c0c60f6e5a",
+      "is_english_source": false,
+      "sent_at": "2026-12-11T03:57:21.558443+00:00"
+    },
+    {
+      "id": "4d29c0fb8d9bed999118c4ddf1dbff6c9ee7c476",
+      "title_hash": "2a6a9f31c8820d507308f8905476bafa32129e82",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Artex: AI autonomous penetration testing system",
+      "link": "https://github.com/BaaRai/ARTEX",
+      "published_at": "2026-12-11T00:31:36+00:00",
+      "summary": "HN story type: story HN points: 62 HN comments: 24 HN top comments: thepace: Outisde-in cybersecurity testing should be part of regular deployment pipeline going forward. Artex can be part of the pipeline which is run on every deployment just like CI/CD. Being reactive about service security is not going to cut it. Enterprises must be proactive and integrate the same offensive tooling that the attackers are using to improve their security posture. The FBI threat overview document ( https:/... reassess_blind: For solo developers, any tips on running this locally against your own production systems? I've heard there are versions getting around with malware, so running in a VM with locked down limited network access? Safer to run it against a locally running build, but that may miss production specific issues? Which LLMs are best to run it with? Are there settings to prevent it from causing actual damage, e.g. non-destru... hunterjrj: FBI threat overview of this: https://www.ic3.gov/csa/2026/261113.pdf",
+      "fetched_at": "2026-12-11T03:56:39.999576+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50846892",
+      "hn_story_type": "story",
+      "hn_points": "62",
+      "hn_comments_count": "24",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50846892",
+      "hn_item_text": "",
+      "hn_comment_preview": "thepace: Outisde-in cybersecurity testing should be part of regular deployment pipeline going forward. Artex can be part of the pipeline which is run on every deployment just like CI/CD. Being reactive about service security is not going to cut it. Enterprises must be proactive and integrate the same offensive tooling that the attackers are using to improve their security posture. The FBI threat overview document ( https:/...\nreassess_blind: For solo developers, any tips on running this locally against your own production systems? I've heard there are versions getting around with malware, so running in a VM with locked down limited network access? Safer to run it against a locally running build, but that may miss production specific issues? Which LLMs are best to run it with? Are there settings to prevent it from causing actual damage, e.g. non-destru...\nhunterjrj: FBI threat overview of this: https://www.ic3.gov/csa/2026/261113.pdf",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "51",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=27,practical_tech=27,tools_agents=14,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 27,
+        "tools_agents": 14,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 27,
+          "strong_hits": [
+            "production",
+            "security"
+          ],
+          "support_hits": [
+            "deployment",
+            "testing"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [
+            "local",
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "enterprise"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "production",
+        "security",
+        "deployment",
+        "testing",
+        "local + run",
+        "github.com"
+      ],
+      "detail_slug": "4d29c0fb8d9bed999118c4ddf1dbff6c9ee7c476",
+      "is_english_source": true,
+      "sent_at": "2026-12-11T03:57:21.558443+00:00"
+    },
+    {
+      "id": "5e09387eee7d0d44b8be1356c29a8af1b0864d74",
+      "title_hash": "c7d4ee0a800d7c74a53fb4fb0587e4c2810827a8",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Grafana introduces open-weight models for Observability",
+      "link": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "published_at": "2026-12-10T19:37:37+00:00",
+      "summary": "HN story type: story HN points: 189 HN comments: 13 HN top comments: gopalv: Really like that they based it on models we all have been playing around with for weeks. Qwen 27B and Perplexity Decider are well known targets and they have used Fireworks AI to do this, not some special internal hardware pool of GPUs. Other than the training data itself, the rest of everything in this post is achievable for less than a Porsche. There's probably a full harness which we're still not seeing from th... e12e: I wonder how specialized they will turn out to be - if I can point them at Victoria metrics and get something useful? islewis: Curious to see how these models perform against the large general purpose models with gcx (the cli tool) and/or mcp server access. Claude has been doing vibe queries and dashboards for me for a while now, with a good amount of success.",
+      "fetched_at": "2026-12-11T03:56:39.999576+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50843120",
+      "hn_story_type": "story",
+      "hn_points": "189",
+      "hn_comments_count": "13",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50843120",
+      "hn_item_text": "",
+      "hn_comment_preview": "gopalv: Really like that they based it on models we all have been playing around with for weeks. Qwen 27B and Perplexity Decider are well known targets and they have used Fireworks AI to do this, not some special internal hardware pool of GPUs. Other than the training data itself, the rest of everything in this post is achievable for less than a Porsche. There's probably a full harness which we're still not seeing from th...\ne12e: I wonder how specialized they will turn out to be - if I can point them at Victoria metrics and get something useful?\nislewis: Curious to see how these models perform against the large general purpose models with gcx (the cli tool) and/or mcp server access. Claude has been doing vibe queries and dashboards for me for a while now, with a good amount of success.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "43",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=19,practical_tech=9,tools_agents=19,strategy_insight=7,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 19,
+        "strategy_insight": 7,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "observability"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 19,
+          "strong_hits": [
+            "mcp",
+            "ide",
+            "cli"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "mcp",
+        "ide",
+        "cli",
+        "tool"
+      ],
+      "detail_slug": "5e09387eee7d0d44b8be1356c29a8af1b0864d74",
+      "is_english_source": true,
+      "sent_at": "2026-12-11T03:57:21.558443+00:00"
+    },
+    {
+      "id": "fdcae9ca69d243779194100cc08925395356ef2b",
+      "title_hash": "20e133a9b38f5c9add5563f0b7ebdadfc0657d02",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
+      "link": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
+      "published_at": "2026-12-09T10:58:22+00:00",
+      "summary": "HN story type: story HN points: 8 HN comments: 0",
+      "fetched_at": "2026-12-11T03:56:39.999576+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50821077",
+      "hn_story_type": "story",
+      "hn_points": "8",
+      "hn_comments_count": "0",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50821077",
+      "hn_item_text": "",
+      "hn_comment_preview": "",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=7,strategy_insight=2,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "compiler",
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "compiler"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "compiler",
+        "rag"
+      ],
+      "detail_slug": "fdcae9ca69d243779194100cc08925395356ef2b",
+      "is_english_source": true,
+      "sent_at": "2026-12-11T03:57:21.558443+00:00"
+    },
+    {
       "id": "23f569b57b7423a987697a695b62a1a8a2a95d72",
       "title_hash": "f7ee5618cc30956663bb7288834caec8be483de8",
       "source": "GeekNews",
@@ -165321,487 +165840,6 @@
       "detail_slug": "bda34dab5587eaacf95a464a66693978cc163fe7",
       "is_english_source": true,
       "sent_at": "2026-10-14T19:28:24.046001+00:00"
-    },
-    {
-      "id": "2f2123dd640dfc63b6b1ecbd27bfbfa53e800c0d",
-      "title_hash": "ce21b2c1bd18bdd36f309cbd8bb95d6240420f94",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "LittleJS is 2D and 3D now",
-      "link": "https://frankforce.com/littlejs-is-2d-and-3d-now/",
-      "published_at": "2026-10-13T01:50:17+00:00",
-      "summary": "HN story type: story HN points: 53 HN comments: 8 HN top comments: aquariusDue: It's interesting that while gamers are pretty critical of games made with AI/LLM assistance there are some game developers really going full steam ahead (pun intended) with coding agents for game development. The website redesign is incredibly cool too, sure it starts the fans on my potato of a laptop (and stutters a bit) but it runs well enough that it's actually made me interested to give it a go. I'll save ever... em3rgent0rdr: On the train jumping demo, I'm noticing a lag after pressing space bar before I see my character jump. I remember even with the 8-bit Nintendo, the controller would be polled and my sprite immediately updated every 60Hz screen draw cycle. Despite all the new technology, that simple thing doesn't happen here. bel8: I love LittleJS so much! And I invite everyone to join their Discord: https://discord.gg/zb7hcGkyZe The author is very welcoming and helpful.",
-      "fetched_at": "2026-10-14T19:25:51.665525+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50065572",
-      "hn_story_type": "story",
-      "hn_points": "53",
-      "hn_comments_count": "8",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50065572",
-      "hn_item_text": "",
-      "hn_comment_preview": "aquariusDue: It's interesting that while gamers are pretty critical of games made with AI/LLM assistance there are some game developers really going full steam ahead (pun intended) with coding agents for game development. The website redesign is incredibly cool too, sure it starts the fans on my potato of a laptop (and stutters a bit) but it runs well enough that it's actually made me interested to give it a go. I'll save ever...\nem3rgent0rdr: On the train jumping demo, I'm noticing a lag after pressing space bar before I see my character jump. I remember even with the 8-bit Nintendo, the controller would be polled and my sprite immediately updated every 60Hz screen draw cycle. Despite all the new technology, that simple thing doesn't happen here.\nbel8: I love LittleJS so much! And I invite everyone to join their Discord: https://discord.gg/zb7hcGkyZe The author is very welcoming and helpful.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "44",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=20,practical_tech=4,tools_agents=20,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 20,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 20,
-          "strong_hits": [
-            "coding agent",
-            "llm"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "coding agent",
-        "llm",
-        "agent",
-        "ai + coding"
-      ],
-      "detail_slug": "2f2123dd640dfc63b6b1ecbd27bfbfa53e800c0d",
-      "is_english_source": true,
-      "sent_at": "2026-10-14T19:28:24.046001+00:00"
-    },
-    {
-      "id": "f420f03d219f14b655f338c56085e6869dbba2cb",
-      "title_hash": "a76054523c674320c9f9af5e76aa3a54fe5ee852",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Petal, open-source CoScreen/ScreenHero finally free",
-      "link": "https://petal.live/",
-      "published_at": "2026-10-14T18:23:14+00:00",
-      "summary": "HN story type: story HN points: 12 HN comments: 3 HN post text: Hi HN! I’m Jason Thomas, one of the founders of CoScreen. As some of you may know, Datadog sunset the CoScreen service on July 31st. Four of us from the original CoScreen team have spent the last couple months building a free and open source pair programming tool inspired by those that came before us: It’s called Petal ( https://github.com/kiruna-labs/petal ) Some history first, because when we started CoScreen we had hoped to break the sad and established pattern of this industry. Screenhero was an exceptional tool that a lot of us loved for pairing. Multiple cursors, low latency, you could click your partner’s editor, and just start typing. It felt like magic while we had it. Then Slack bought it in 2015, and shut down the standalone app in December 2017. When Till, Max, and I started CoScreen, we were aware of this history, and wanted to build an even more magical collaboration and screen sharing experience: the entire concept was “throw a window from your laptop up on someone else’s screen, and start collaborating with zero friction.” Datadog acquired us in 2022, and thus began the great adventure of adapting our real-time technology into Datadog products, while also continu... HN top comments: coscreen: Till here, another co-founder of CoScreen. Like Jason wrote, our launches on HN and the feedback by many of you in 2019 were really important all the way back to the earliest days of our small and fancy tool. We did a lot of things since we're proud of but a few plans remained unfulfilled, like support for Linux, until now. We'd love to work with you and see what you'll build, now that Petal is out in the open for... iovrthoughtthis: i loved screen hero but this is probably 10 years too late therealbithead: Thank you for your work, looking forward to the Linux version!",
-      "fetched_at": "2026-10-14T19:25:51.665525+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50092470",
-      "hn_story_type": "story",
-      "hn_points": "12",
-      "hn_comments_count": "3",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50092470",
-      "hn_item_text": "Hi HN! I’m Jason Thomas, one of the founders of CoScreen. As some of you may know, Datadog sunset the CoScreen service on July 31st. Four of us from the original CoScreen team have spent the last couple months building a free and open source pair programming tool inspired by those that came before us: It’s called Petal ( https://github.com/kiruna-labs/petal ) Some history first, because when we started CoScreen we had hoped to break the sad and established pattern of this industry. Screenhero was an exceptional tool that a lot of us loved for pairing. Multiple cursors, low latency, you could click your partner’s editor, and just start typing. It felt like magic while we had it. Then Slack bought it in 2015, and shut down the standalone app in December 2017. When Till, Max, and I started CoScreen, we were aware of this history, and wanted to build an even more magical collaboration and screen sharing experience: the entire concept was “throw a window from your laptop up on someone else’s screen, and start collaborating with zero friction.” Datadog acquired us in 2022, and thus began the great adventure of adapting our real-time technology into Datadog products, while also continu...",
-      "hn_comment_preview": "coscreen: Till here, another co-founder of CoScreen. Like Jason wrote, our launches on HN and the feedback by many of you in 2019 were really important all the way back to the earliest days of our small and fancy tool. We did a lot of things since we're proud of but a few plans remained unfulfilled, like support for Linux, until now. We'd love to work with you and see what you'll build, now that Petal is out in the open for...\niovrthoughtthis: i loved screen hero but this is probably 10 years too late\ntherealbithead: Thank you for your work, looking forward to the Linux version!",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=14,strategy_insight=-2,industry_business=9",
-      "slot_scores": {
-        "practical_tech": 19,
-        "tools_agents": 14,
-        "strategy_insight": -2,
-        "industry_business": 9
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 19,
-          "strong_hits": [
-            "open source",
-            "latency",
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "cursor",
-            "cli"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "launches"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 9,
-          "strong_hits": [
-            "launches"
-          ],
-          "support_hits": [
-            "industry",
-            "venture"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "latency",
-        "show hn"
-      ],
-      "detail_slug": "f420f03d219f14b655f338c56085e6869dbba2cb",
-      "is_english_source": true,
-      "sent_at": "2026-10-14T19:28:24.046001+00:00"
-    },
-    {
-      "id": "cff089d64e3b558b6f1df0c4646441371b2b49d4",
-      "title_hash": "2368b70046eb9cfebcdfd1e73b9d13d2b4b5249c",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "How the Military Will Hack the Election",
-      "link": "https://www.kenklippenstein.com/p/how-the-military-will-hack-the-election",
-      "published_at": "2026-10-14T18:43:57+00:00",
-      "summary": "HN story type: story HN points: 110 HN comments: 34 HN top comments: hnedeotes: One year ago. https://www.youtube.com/watch?v=ooXAyprJohY It's good that we now have a recorded timeline for history... softwaredoug: No this isn’t about hacking voting machines, it’s about controversial defense work to stop outside foreign influence on social media. unethical_ban: Ideally, a patriotic, nonpartisan, civilian group would monitor large social media networks and outlets for evidence of direct funding from foreign sources, or parroting of information from known foreign propaganda networks. Then at the least, have a public database of (public) accounts and sites known to be under this influence. It seems naive to think that there aren't massive information warfare campaigns targe...",
-      "fetched_at": "2026-10-14T19:25:51.665525+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50092847",
-      "hn_story_type": "story",
-      "hn_points": "110",
-      "hn_comments_count": "34",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50092847",
-      "hn_item_text": "",
-      "hn_comment_preview": "hnedeotes: One year ago. https://www.youtube.com/watch?v=ooXAyprJohY It's good that we now have a recorded timeline for history...\nsoftwaredoug: No this isn’t about hacking voting machines, it’s about controversial defense work to stop outside foreign influence on social media.\nunethical_ban: Ideally, a patriotic, nonpartisan, civilian group would monitor large social media networks and outlets for evidence of direct funding from foreign sources, or parroting of information from known foreign propaganda networks. Then at the least, have a public database of (public) accounts and sites known to be under this influence. It seems naive to think that there aren't massive information warfare campaigns targe...",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "34",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=10,practical_tech=5,tools_agents=3,strategy_insight=-2,industry_business=10",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 3,
-        "strategy_insight": -2,
-        "industry_business": 10
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "database"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 3,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "funding"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 10,
-          "strong_hits": [
-            "funding",
-            "deal"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "funding",
-        "deal"
-      ],
-      "detail_slug": "cff089d64e3b558b6f1df0c4646441371b2b49d4",
-      "is_english_source": true,
-      "sent_at": "2026-10-14T19:28:24.046001+00:00"
-    },
-    {
-      "id": "5e73b1543bdb363a459d4df676aa6ce67f6b5422",
-      "title_hash": "640575bb7a19e0bc187eb8cf587116b089d426cf",
-      "source": "GeekNews",
-      "title": "Show GN: Second Look - AI 웹 수정본의 기능·회귀·스크린샷 비교 도구",
-      "link": "https://news.hada.io/topic?id=35345",
-      "published_at": "2026-10-14T12:03:55+00:00",
-      "summary": "새 모델이 나오면 예전 AI 작업물을 다시 고쳐보고 싶지만, 원래 요구를 더 잘 만족하는지와 기존 기능이 망가지지 않았는지를 확인하는 데 시간이 듭니다. 이 과정을 도우려고 만든 MIT 라이선스 CLI Second Look을 소개합니다. 개발에 AI의 도움을 받았습니다. 원래 목적, 개선할 점, 유지할 동작을 기록하고",
-      "fetched_at": "2026-10-14T15:16:57.524309+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "cli"
-      ],
-      "detail_slug": "5e73b1543bdb363a459d4df676aa6ce67f6b5422",
-      "is_english_source": false,
-      "sent_at": "2026-10-14T15:19:16.676037+00:00"
-    },
-    {
-      "id": "e440d45eb08cf41f6309ac44571792587096b5df",
-      "title_hash": "0f1584bb3260e4aeb6c6ae157ff64aae3b8c2f75",
-      "source": "GeekNews",
-      "title": "스위스, 미성년자 대상 프로파일링 기반 광고 금지 제안",
-      "link": "https://news.hada.io/topic?id=35351",
-      "published_at": "2026-10-14T14:37:46+00:00",
-      "summary": "스위스 연방평의회가 통신 플랫폼 및 검색엔진 신법 의 의견수렴 결과를 검토하고 후속 입법 문서 작성을 지시함 예비 법안에 아동 보호 조치 를 추가할 예정임 신고 절차 의 적용 범위를 불법으로 의심되는 모든 콘텐츠로 확대할 계획임...",
-      "fetched_at": "2026-10-14T15:16:57.524309+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=4,practical_tech=0,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [],
-      "detail_slug": "e440d45eb08cf41f6309ac44571792587096b5df",
-      "is_english_source": false,
-      "sent_at": "2026-10-14T15:19:16.676037+00:00"
-    },
-    {
-      "id": "8b84ba93b5a23370d9b335299d848341edf8eb93",
-      "title_hash": "af46c2585a7ed2afe0de9eac4b9dbafb6a7f8476",
-      "source": "GeekNews",
-      "title": "Show HN: 당신은 얼마나 무작위로 숫자를 고를 수 있나요?",
-      "link": "https://news.hada.io/topic?id=35350",
-      "published_at": "2026-10-14T14:34:46+00:00",
-      "summary": "1부터 9까지 숫자를 무작위로 말하면 , 브라우저의 예측기가 다음 숫자를 얼마나 잘 맞히는지 확인하는 실험임 예측기는 사용자가 숫자를 말하기 전에 추측을 확정 하고, 숫자를 말하면 봉투를 열어 예측값을 공개함 작은 예측기 10개 를 동...",
-      "fetched_at": "2026-10-14T15:16:57.524309+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=4,practical_tech=0,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [],
-      "detail_slug": "8b84ba93b5a23370d9b335299d848341edf8eb93",
-      "is_english_source": false,
-      "sent_at": "2026-10-14T15:19:16.676037+00:00"
     }
   ],
   "topic_digests": {
