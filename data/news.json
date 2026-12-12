@@ -1,6 +1,585 @@
 {
   "items": [
     {
+      "id": "8adafd04e640f94fc434fe14461950a70894948e",
+      "title_hash": "e53bccc84346b0a1909c221ed706f2ca2597cdd2",
+      "source": "GeekNews",
+      "title": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+      "link": "https://news.hada.io/topic?id=38850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T11:40:22+00:00",
+      "summary": "에이전트가 작성한 코드가 명세대로 동작하는지 확인하려면 Dafny 를 먼저 고려할 만함. 코드와 계약, 루프 불변식을 작성하면 SMT 솔버가 증명을 탐색하므로, 모델이 증명 구조까지 작성해야 하는 Lean과 차이가 있음 vericoding 벤치마크 에서 명세를 제공하고 코드와 증명을 생성하게 했을 때, 별도 특화 없이 사용한 모델들의 성공률은 Dafny 약 82% , Verus 44%, Lean 27%였음 Dafny는 이진 탐색의 경계값 오류, 종료 실패, 정수 오버플로 를 검증 과정에서 찾아내며, 실패한 조건과 위치를 에이전트의 수정 반복에 활용할 수 있음 검증 …",
+      "fetched_at": "2026-12-12T20:36:02.408040+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=2,tools_agents=9,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트"
+      ],
+      "detail_slug": "8adafd04e640f94fc434fe14461950a70894948e",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T20:36:48.069893+00:00"
+    },
+    {
+      "id": "8f99b893c2721fd5118daa9d9b550f4542c979ee",
+      "title_hash": "8ac062f9f0010f04626977b1c54232a035ab80f4",
+      "source": "GeekNews",
+      "title": "Apple Store 직원들, 고객 동의 없이 자동 갱신 체험 구독에 가입시켰다는 의혹",
+      "link": "https://news.hada.io/topic?id=38864&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T16:33:54+00:00",
+      "summary": "일부 Apple Store 직원이 고객 대신 “Agree”를 눌러 자동 갱신 체험 구독에 가입시켰다는 의혹이 나옴. 직원과 고객의 제보 상당수는 검증되지 않았으며, 본사가 무단 가입을 명시적으로 지시했다는 증거는 확인되지 않음 매장의 Connect and Personalize 절차에서는 직원 기기에 구독 제안과 동의 버튼이 표시되고, 고객 계정의 유효한 기본 결제 수단을 가입에 바로 사용할 수 있음 미국 일부 매장은 기기 구매 고객의 40% 이상을 구독에 가입시키는 실적 목표 를 운영했음. Apple은 해당 지표를 제거하고 고객 동의를 받으라는 내부 메모를 배포했지만, 영구 폐지 여부와 논란이 조치에 영향을 줬는지는 불확실함 …",
+      "fetched_at": "2026-12-12T20:36:02.408040+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 0,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "실적"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "실적"
+      ],
+      "detail_slug": "8f99b893c2721fd5118daa9d9b550f4542c979ee",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T20:36:48.069893+00:00"
+    },
+    {
+      "id": "6834f622b73ccfcbfbe65d037fb8986975e97578",
+      "title_hash": "ff0b042f8eb5b773b5db65aba0bcdadb718b187b",
+      "source": "GeekNews",
+      "title": "Show GN: offidia - 동기화 가능한 오프라인 노션 스타일 에디터",
+      "link": "https://news.hada.io/topic?id=38857&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T14:36:06+00:00",
+      "summary": "offidia는 편집기와 문서가 파일 하나로 구성되어 있는 단일 HTML 앱입니다. 네트워크와 서버 상태에 영향을 크게 받는 Notion Notion의 데이터베이스처럼 사용하기 어려운 Obsidion의 Base 위 두 대체제로 직접 사용하고자 만들었습니다. 로컬에서 종속성 없이 바로 작동하며, 클라우드 서비스에 동기화 설정을 지원합니다. 노션과 옵시디언 문서들을 마이그레이션 할 수 있습니다. OpenAI, OpenRouter를 연결해서 Agent를 사용하여 편집 할 수 있습니다.",
+      "fetched_at": "2026-12-12T20:36:02.408040+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "51",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=6,practical_tech=0,tools_agents=6,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 6,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "agent"
+      ],
+      "detail_slug": "6834f622b73ccfcbfbe65d037fb8986975e97578",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T20:36:48.069893+00:00"
+    },
+    {
+      "id": "0f8397088f886a7988a57ad6290cff6d6ab513bf",
+      "title_hash": "0dfa78db35e9264b2eddbbdf9bfe810daa3f5b25",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: Hacker News Power Tools",
+      "link": "https://veeragoni.github.io/hackernews-powertools/",
+      "published_at": "2026-12-12T17:58:30+00:00",
+      "summary": "HN story type: story HN points: 20 HN comments: 3 HN post text: I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view keyboard shortcuts for navigation custom theme design - you don't like the color you make your own and save it custom profiles so that you can save a combination timeline view favicons open source HN top comments: greggsy: There are some things I’d like to change about this site (native dark mode without Dark Reader). Turning it into Reddit is at the very bottom of that list. I like not having everything at my finger tips. It’s one of the last vestiges of ‘slow’ internet. It would be naive of me to think that power users and marketing teams aren’t already using vibe-coded tools like this, but seeing it packaged up in the flesh kind... bjord: your leading feature is the ability to generate responses with an LLM? this sucks",
+      "fetched_at": "2026-12-12T20:36:02.408040+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50867755",
+      "hn_story_type": "story",
+      "hn_points": "20",
+      "hn_comments_count": "3",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50867755",
+      "hn_item_text": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view keyboard shortcuts for navigation custom theme design - you don't like the color you make your own and save it custom profiles so that you can save a combination timeline view favicons open source",
+      "hn_comment_preview": "greggsy: There are some things I’d like to change about this site (native dark mode without Dark Reader). Turning it into Reddit is at the very bottom of that list. I like not having everything at my finger tips. It’s one of the last vestiges of ‘slow’ internet. It would be naive of me to think that power users and marketing teams aren’t already using vibe-coded tools like this, but seeing it packaged up in the flesh kind...\nbjord: your leading feature is the ability to generate responses with an LLM? this sucks",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "43",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=5,strategy_insight=2,industry_business=8",
+      "slot_scores": {
+        "practical_tech": 19,
+        "tools_agents": 5,
+        "strategy_insight": 2,
+        "industry_business": 8
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 19,
+          "strong_hits": [
+            "open source",
+            "show hn",
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 8,
+          "strong_hits": [],
+          "support_hits": [
+            "market"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "market + share"
+          ],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "show hn",
+        "rag"
+      ],
+      "detail_slug": "0f8397088f886a7988a57ad6290cff6d6ab513bf",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T20:36:48.069893+00:00"
+    },
+    {
+      "id": "f79a20f3e738652f50143002c2ad3d127177c447",
+      "title_hash": "223cd4c43f1b3ae1252efda0a72184d105b277fa",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "The abc conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "published_at": "2026-12-12T18:11:14+00:00",
+      "summary": "HN story type: story HN points: 319 HN comments: 302 HN top comments: hkmaxpro: Euclidean geometry of tensors plays a role in many recent breakthroughs: https://github.com/openai/math/blob/main/history.md#december... - abc conjecture - Vojta’s conjecture - Schanuel’s conjecture - extended Riemann hypothesis And previously: - matrix multiplication exponent - integer multiplication - finite Fourier transforms - VP ≠ VNP - Erdős–Rado sunflower conjecture See https://news.ycombinator.com/item?id=... pelican0: > N.B. on December 7, 2026, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here (family 383 and family 384) by sharing their formal problem statements in Lean. We wanted to share our own approach, especially the remarkable connection it reveals between number theory and the Euclidean geometry of tensors. What a time to be alive! https://github.c... bhouston: Why did Levent Alpöge pre announce he had solved this but then never released the results? That sort of feels sloppy and was just asking for other competing labs to double down on getting the result out first. Anyone know what is going on with Levent here?",
+      "fetched_at": "2026-12-12T20:36:02.408040+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50867875",
+      "hn_story_type": "story",
+      "hn_points": "319",
+      "hn_comments_count": "302",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50867875",
+      "hn_item_text": "",
+      "hn_comment_preview": "hkmaxpro: Euclidean geometry of tensors plays a role in many recent breakthroughs: https://github.com/openai/math/blob/main/history.md#december... - abc conjecture - Vojta’s conjecture - Schanuel’s conjecture - extended Riemann hypothesis And previously: - matrix multiplication exponent - integer multiplication - finite Fourier transforms - VP ≠ VNP - Erdős–Rado sunflower conjecture See https://news.ycombinator.com/item?id=...\npelican0: > N.B. on December 7, 2026, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here (family 383 and family 384) by sharing their formal problem statements in Lean. We wanted to share our own approach, especially the remarkable connection it reveals between number theory and the Euclidean geometry of tensors. What a time to be alive! https://github.c...\nbhouston: Why did Levent Alpöge pre announce he had solved this but then never released the results? That sort of feels sloppy and was just asking for other competing labs to double down on getting the result out first. Anyone know what is going on with Levent here?",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "39",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=15,practical_tech=7,tools_agents=15,strategy_insight=4,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 15,
+        "strategy_insight": 4,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 15,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "cli",
+        "github.com"
+      ],
+      "detail_slug": "f79a20f3e738652f50143002c2ad3d127177c447",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T20:36:48.069893+00:00"
+    },
+    {
+      "id": "1564fc8b4dac11d8fdff90a684f377cb17c96a10",
+      "title_hash": "5dde49812df2630115cea34574d5c18ceb7f8064",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Fi.net is a P2P messenger of new gen",
+      "link": "https://github.com/ficecompany/finet",
+      "published_at": "2026-12-12T18:26:32+00:00",
+      "summary": "HN story type: story HN points: 19 HN comments: 15 HN top comments: desspech: I've spent the last year building Fi.Net, a decentralized P2P communicator. 17th December I'm releasing 1.4.0 (Kennet), the first stable public build. It's a desktop app for Windows, Linux, and macOS. You can chat, send files, make calls, share screens, and run community servers — all without a central server. People find each other via Mainline DHT, local network discovery, your own bootstrap node, or your own re... tasuki: Nothing screams \"trustworthy\" more than a Russian readme! I like Session[0], although cryptographers apparently hate it, for reasons beyond my comprehension. I like that I don't need an email nor a phone number nor anything else to register. I like that all I need to preserve and keep secret are just twelve words. [0]: https://getsession.org/ geek_at: I don't have high hopes in a product where the official way to communicate with the devs is via telegram",
+      "fetched_at": "2026-12-12T20:36:02.408040+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50868034",
+      "hn_story_type": "story",
+      "hn_points": "19",
+      "hn_comments_count": "15",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50868034",
+      "hn_item_text": "",
+      "hn_comment_preview": "desspech: I've spent the last year building Fi.Net, a decentralized P2P communicator. 17th December I'm releasing 1.4.0 (Kennet), the first stable public build. It's a desktop app for Windows, Linux, and macOS. You can chat, send files, make calls, share screens, and run community servers — all without a central server. People find each other via Mainline DHT, local network discovery, your own bootstrap node, or your own re...\ntasuki: Nothing screams \"trustworthy\" more than a Russian readme! I like Session[0], although cryptographers apparently hate it, for reasons beyond my comprehension. I like that I don't need an email nor a phone number nor anything else to register. I like that all I need to preserve and keep secret are just twelve words. [0]: https://getsession.org/\ngeek_at: I don't have high hopes in a product where the official way to communicate with the devs is via telegram",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "42",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=18,practical_tech=18,tools_agents=7,strategy_insight=7,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 18,
+        "tools_agents": 7,
+        "strategy_insight": 7,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 18,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [],
+          "support_hits": [
+            "local"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "trust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "company"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust",
+        "local + run",
+        "github.com"
+      ],
+      "detail_slug": "1564fc8b4dac11d8fdff90a684f377cb17c96a10",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T20:36:48.069893+00:00"
+    },
+    {
+      "id": "1028cfd4482e6f2e276412ed045ac63d4dc104fa",
+      "title_hash": "c0c2684a1f8d13351c1bffe762f68da6ee6d1617",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Apple Store subscription trial sign-ups",
+      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "published_at": "2026-12-12T10:14:16+00:00",
+      "summary": "HN story type: story HN points: 449 HN comments: 259 HN top comments: otterley: Source article: https://www.macrumors.com/2026/11/08/apple-store-subscriptio... Royce-CMR: Below is my experience but full disclosure - tad of a rant ahead :P When Apple first started the Apple stores all of us - with our experiences of Best Buy and Circuit City antics - were like how's this going to work. To my surprise, it worked BETTER than anyone else for years. I knew friends who got their phone screens fixed under cost, staff were at the right ratio to the customers, you could walk in with a probl... musictubes: I just left Apple retail after working there 16 years. Feel free to ask me anything… Most of the issues people have with the stores boils down to Apple being too successful. Personal attention simply does not scale at the same rate as Apple’s growth. Still, I was appalled when they rolled out the “one to many” initiative where we were expected to help multiple people at the same time. It went against the concierge...",
+      "fetched_at": "2026-12-12T20:36:02.408040+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50864336",
+      "hn_story_type": "story",
+      "hn_points": "449",
+      "hn_comments_count": "259",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50864336",
+      "hn_item_text": "",
+      "hn_comment_preview": "otterley: Source article: https://www.macrumors.com/2026/11/08/apple-store-subscriptio...\nRoyce-CMR: Below is my experience but full disclosure - tad of a rant ahead :P When Apple first started the Apple stores all of us - with our experiences of Best Buy and Circuit City antics - were like how's this going to work. To my surprise, it worked BETTER than anyone else for years. I knew friends who got their phone screens fixed under cost, staff were at the right ratio to the customers, you could walk in with a probl...\nmusictubes: I just left Apple retail after working there 16 years. Feel free to ask me anything… Most of the issues people have with the stores boils down to Apple being too successful. Personal attention simply does not scale at the same rate as Apple’s growth. Still, I was appalled when they rolled out the “one to many” initiative where we were expected to help multiple people at the same time. It went against the concierge...",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "29",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=5,practical_tech=4,tools_agents=2,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "customers"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "customers"
+      ],
+      "detail_slug": "1028cfd4482e6f2e276412ed045ac63d4dc104fa",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T20:36:48.069893+00:00"
+    },
+    {
       "id": "83eda6e73264ba9b1998f8e2211cf098479a684d",
       "title_hash": "3358904547e990635666d5dcd983a1272f05d0e5",
       "source": "GeekNews",
@@ -165276,562 +165855,6 @@
       "detail_slug": "643911bbcf8e3608255196b919ba25b68a761c44",
       "is_english_source": true,
       "sent_at": "2026-10-16T13:02:03.604181+00:00"
-    },
-    {
-      "id": "d7380a7c9453b4cc38e11ce50de96d9cc67efd37",
-      "title_hash": "d2017227c6ac2a26f44aa8c63037fb3c0450405c",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Celebrating 70 Years of Fortran",
-      "link": "https://fortran-lang.org/news/2026/09-15-Fortran-birthday/",
-      "published_at": "2026-10-15T15:03:17+00:00",
-      "summary": "HN story type: story HN points: 290 HN comments: 126 HN top comments: obviouslynotme: I used to work on software that still uses Fortran from the 50's and is still in maintenance and use today. IIRC, it had ~700kloc of Fortran. It may be the oldest and largest Fortran codebase still in use. My first project there was removing all of the Hollerith from the code. Since Fortran predated strings, you had to manipulate them as integers. When you tied that to the original Fortran dynamic memory system, D... EvanAnderson: The Computer History Museum collected an oral history[0] of John Backus[1] and there's some discussion about what computing was like when Fortran was created. I really enjoy CHM's oral histories. I'm slowly working my way thru all of them and there are some real gems in there (Ken Thompson, Dennis Ritchie, Margaret Hamilton, Gordon Moore, Fred Brooks, John Warnock, etc). [0] https://www.youtube.com/watch?v=dDsWTyL... whartung: FORTRAN was a very important language for me. Growing up on early micros, with BASIC, my father had Fortran for the TRS-80. I took a stab at learning it, but the documentation was reference for calling the compiler, not so much learning the language. And when I found a FORTRAN book, it was quite dated and talking about things like tapes and punches and what not. So, that effort stalled. But, my first quarter in co...",
-      "fetched_at": "2026-10-16T12:59:28.857474+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50104726",
-      "hn_story_type": "story",
-      "hn_points": "290",
-      "hn_comments_count": "126",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50104726",
-      "hn_item_text": "",
-      "hn_comment_preview": "obviouslynotme: I used to work on software that still uses Fortran from the 50's and is still in maintenance and use today. IIRC, it had ~700kloc of Fortran. It may be the oldest and largest Fortran codebase still in use. My first project there was removing all of the Hollerith from the code. Since Fortran predated strings, you had to manipulate them as integers. When you tied that to the original Fortran dynamic memory system, D...\nEvanAnderson: The Computer History Museum collected an oral history[0] of John Backus[1] and there's some discussion about what computing was like when Fortran was created. I really enjoy CHM's oral histories. I'm slowly working my way thru all of them and there are some real gems in there (Ken Thompson, Dennis Ritchie, Margaret Hamilton, Gordon Moore, Fred Brooks, John Warnock, etc). [0] https://www.youtube.com/watch?v=dDsWTyL...\nwhartung: FORTRAN was a very important language for me. Growing up on early micros, with BASIC, my father had Fortran for the TRS-80. I took a stab at learning it, but the documentation was reference for calling the compiler, not so much learning the language. And when I found a FORTRAN book, it was quite dated and talking...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=2,strategy_insight=7,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 2,
-        "strategy_insight": 7,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "compiler"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "learning"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "compiler"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "compiler"
-      ],
-      "detail_slug": "d7380a7c9453b4cc38e11ce50de96d9cc67efd37",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T13:02:03.604181+00:00"
-    },
-    {
-      "id": "2a3f1fd91f468bc045d4c4b8359ef927684cdf33",
-      "title_hash": "500cf7ea33afaeb2a713025a9c9ce70be90cfbe9",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Jev meets the Trolley Problem",
-      "link": "https://zachlandes.com/trolley-problem/",
-      "published_at": "2026-10-15T16:24:52+00:00",
-      "summary": "HN story type: story HN points: 526 HN comments: 215 HN top comments: tomrod: One of my greatest AI-related fears is that we build critical systems into kafkaesque hellscapes. Yes, nukes would be bad to give control to an AI with no workaround. But so are customer service groups of fraud departments at banks. A kafkaesque hellscape is where a customer or beneficiary of your service cannot get the help they need by policy and by design. Like getting Google on the phone, getting a non-scripte... zlandes86: Hey, I'm Zach, the author of this. I had this idea as soon as Jev appeared: how would Jev and other decision models handle the Trolley Problem? So I ran Jev and 13 other models through many different versions of the question. I used resampling and multiple variations and orderings of each question so a random lucky phrasing wouldn't dominate the result. Happy to chat about the philosophical side of the article, st... nextaccountic: > Second, for critical decisions, there are useful lessons here that we can take to building with decision models. Knowing these models’ decisionmaking is inconsistently aligned with human preferences tells us we can’t just trust their decisions out of the box. This specific model is unaligned, this doesn't say anything about decision models in general. The more troubling statement is to assert that alignment is a...",
-      "fetched_at": "2026-10-16T12:59:28.857474+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50106023",
-      "hn_story_type": "story",
-      "hn_points": "526",
-      "hn_comments_count": "215",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50106023",
-      "hn_item_text": "",
-      "hn_comment_preview": "tomrod: One of my greatest AI-related fears is that we build critical systems into kafkaesque hellscapes. Yes, nukes would be bad to give control to an AI with no workaround. But so are customer service groups of fraud departments at banks. A kafkaesque hellscape is where a customer or beneficiary of your service cannot get the help they need by policy and by design. Like getting Google on the phone, getting a non-scripte...\nzlandes86: Hey, I'm Zach, the author of this. I had this idea as soon as Jev appeared: how would Jev and other decision models handle the Trolley Problem? So I ran Jev and 13 other models through many different versions of the question. I used resampling and multiple variations and orderings of each question so a random lucky phrasing wouldn't dominate the result. Happy to chat about the philosophical side of the article, st...\nnextaccountic: > Second, for critical decisions, there are useful lessons here that we can take to building with decision models. Knowing these models’ decisionmaking is inconsistently aligned with human preferences tells us we can’t just trust their decisions out of the box. This specific model is unaligned, this doesn't say anything...",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "38",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=14,practical_tech=9,tools_agents=7,strategy_insight=14,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 7,
-        "strategy_insight": 14,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 14,
-          "strong_hits": [
-            "decision",
-            "trust"
-          ],
-          "support_hits": [
-            "lessons"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "decision",
-        "trust",
-        "lessons"
-      ],
-      "detail_slug": "2a3f1fd91f468bc045d4c4b8359ef927684cdf33",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T13:02:03.604181+00:00"
-    },
-    {
-      "id": "aa6e69ebd695b2b58eeeb36c830f945fbc1ee640",
-      "title_hash": "00b2740fc8119026bc84134cc1fb936f7866848c",
-      "source": "GeekNews",
-      "title": "Self-Evolving Agent Harness - 모델은 그대로, 하네스(프롬프트·기억·도구)를 스스로 고치는 에이전트",
-      "link": "https://news.hada.io/topic?id=35463",
-      "published_at": "2026-10-16T05:04:10+00:00",
-      "summary": "모델 가중치는 고정하고, 에이전트를 감싼 프롬프트 · 기억 · 워크플로 · 도구 코드를 실행 피드백으로 고쳐 나가는 「하네스 자기 진화」를 형식화한 논문 수정 대상과, 수정 안을 내는 방법, 적용 기준을 나눠서 봄 받아들인 수정은 다음 실행에도 남고, 적용할지는 새 독립 검증 데이터로...",
-      "fetched_at": "2026-10-16T08:50:10.766913+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "58",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=13,practical_tech=2,tools_agents=13,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 13,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 13,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [
-            "agent",
-            "프롬프트"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트",
-        "agent",
-        "프롬프트"
-      ],
-      "detail_slug": "aa6e69ebd695b2b58eeeb36c830f945fbc1ee640",
-      "is_english_source": false,
-      "sent_at": "2026-10-16T08:52:39.725101+00:00"
-    },
-    {
-      "id": "ea0bde6ac0b8dcab27447881671a787d22f20b15",
-      "title_hash": "cd19bd50d48825334a25069a74f104323583410f",
-      "source": "GeekNews",
-      "title": "나의 C23 코딩 관례",
-      "link": "https://news.hada.io/topic?id=35466",
-      "published_at": "2026-10-16T07:02:10+00:00",
-      "summary": "사용자 규모가 있는 C 프로젝트를 유지보수하며 실수를 줄이기 위해, Zig 빌드에 -std=c23 을 추가한 뒤 정착한 세 가지 코딩 관례를 공유함 [[nodiscard]] 로 반환값 확인을 요구하되, 의도적으로 사용하지 않는 경우에는 UNUSED...",
-      "fetched_at": "2026-10-16T08:50:10.766913+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=5,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 5,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 5,
-          "strong_hits": [],
-          "support_hits": [
-            "실수"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "실수"
-      ],
-      "detail_slug": "ea0bde6ac0b8dcab27447881671a787d22f20b15",
-      "is_english_source": false,
-      "sent_at": "2026-10-16T08:52:39.725101+00:00"
-    },
-    {
-      "id": "07472b132dc9feb568ff4939f72f5a290b7e5203",
-      "title_hash": "ea29b76f7f29501425c94b6b8e3f7389e4f2246b",
-      "source": "GeekNews",
-      "title": "Show GN: Typescript – 한/영 키 누르기 귀찮아서 직접 만든 한·영·일 자동 판별 입력기",
-      "link": "https://news.hada.io/topic?id=35462",
-      "published_at": "2026-10-16T03:28:08+00:00",
-      "summary": "안녕하세요. 평소에 코딩하다가 슬랙이나 노션으로 넘어갈 때마다 한/영 키 안 눌러서 ⁠dkssudgktpdy⁠ 치고 백스페이스로 지우는 게 하루에도 수십 번씩 반복되다 보니, \"그냥 내가 치는 걸 보고 입력기가 알아서 언어를 바꿔주면 안 되나?\" 싶어서 직접 입력기를 하나 만들었습니다. 이름은 Type",
-      "fetched_at": "2026-10-16T08:50:10.766913+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "50",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "typescript"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "typescript"
-      ],
-      "detail_slug": "07472b132dc9feb568ff4939f72f5a290b7e5203",
-      "is_english_source": false,
-      "sent_at": "2026-10-16T08:52:39.725101+00:00"
-    },
-    {
-      "id": "d03eebbcf73be94c21b341161aadac714fd7269d",
-      "title_hash": "47670401409d66e2fc5ca14f4cb197ae02dae650",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "RPKI now protects 70% of internet routes",
-      "link": "https://ipinfo.io/blog/rpki-protects-70-internet-routes",
-      "published_at": "2026-10-16T00:52:35+00:00",
-      "summary": "HN story type: story HN points: 145 HN comments: 42 HN top comments: cowlevel: My concern about RPKI is legal pressure on the registries. By centralising all of Russia's allowed routes on a database server in the Netherlands and automatically enforcing it , it's trivial for the Dutch government to cut off Russia's internet access by tampering with that database. 1473-bytes: A couple years ago our org made a big push to have our routes and our downstream customer routes RPKI valid. It's good to see the high adoption rate. It looks like ASPA is now available for ASN path validation. Probably should look at adopting ASPA at some point here. 0xbadcafebee: > Much of the jump came from one country: China went from 3.7% of its IPv4 addresses in valid routes to 83.0%, almost 60% of the global gain counted by addresses. Interesting. China may have predicted cyber attacks in the near future. Or perhaps are readying for retaliation. It's possible their military or intelligence branches didn't anticipate this getting published. (Unless somebody knows if this year just happ...",
-      "fetched_at": "2026-10-16T08:50:10.766913+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50112330",
-      "hn_story_type": "story",
-      "hn_points": "145",
-      "hn_comments_count": "42",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50112330",
-      "hn_item_text": "",
-      "hn_comment_preview": "cowlevel: My concern about RPKI is legal pressure on the registries. By centralising all of Russia's allowed routes on a database server in the Netherlands and automatically enforcing it , it's trivial for the Dutch government to cut off Russia's internet access by tampering with that database.\n1473-bytes: A couple years ago our org made a big push to have our routes and our downstream customer routes RPKI valid. It's good to see the high adoption rate. It looks like ASPA is now available for ASN path validation. Probably should look at adopting ASPA at some point here.\n0xbadcafebee: > Much of the jump came from one country: China went from 3.7% of its IPv4 addresses in valid routes to 83.0%, almost 60% of the global gain counted by addresses. Interesting. China may have predicted cyber attacks in the near future. Or perhaps are readying for retaliation. It's possible their military or intelligence branches didn't anticipate this getting published. (Unless somebody knows if this year just happ...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=2,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 2,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "database"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "future"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "database"
-      ],
-      "detail_slug": "d03eebbcf73be94c21b341161aadac714fd7269d",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T08:52:39.725101+00:00"
-    },
-    {
-      "id": "6ce77d17668a1d242590278a56368c99497c137c",
-      "title_hash": "de3f27f2e0075d6e916d0eee4836ae149d0d6ddd",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The insider trading you're allowed to do",
-      "link": "https://coached.com/essays/the-insider-trading-youre-allowed-to-do/",
-      "published_at": "2026-10-16T07:12:09+00:00",
-      "summary": "HN story type: story HN points: 5 HN comments: 1 HN top comments: sixtyj: This is not an “insider trading”, it is an insider’s knowledge (affinity to knowledge) and ability to use it.",
-      "fetched_at": "2026-10-16T08:50:10.766913+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50115144",
-      "hn_story_type": "story",
-      "hn_points": "5",
-      "hn_comments_count": "1",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50115144",
-      "hn_item_text": "",
-      "hn_comment_preview": "sixtyj: This is not an “insider trading”, it is an insider’s knowledge (affinity to knowledge) and ability to use it.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "31",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=7,practical_tech=4,tools_agents=7,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 7,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "essay"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide"
-      ],
-      "detail_slug": "6ce77d17668a1d242590278a56368c99497c137c",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T08:52:39.725101+00:00"
     }
   ],
   "topic_digests": {
