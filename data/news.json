@@ -1,6 +1,577 @@
 {
   "items": [
     {
+      "id": "aaa76b758dfa1e0fec1418ea8cbbd24b9ddcdc8a",
+      "title_hash": "44b718fcf69dc089a9b434cab7c15727b6e42c31",
+      "source": "GeekNews",
+      "title": "Crush v1.0 - 대화형 터미널 제어를 추가한 터미널 기반 코딩 에이전트",
+      "link": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T06:38:17+00:00",
+      "summary": "Crush v1.0.0 은 에이전트와 사용자가 제어권을 주고받는 대화형 터미널을 추가해, 편집기와 REPL, 인증 프롬프트처럼 키보드 입력이 필요한 프로그램을 실행할 수 있음 대화 압축 은 최근 대화를 원문 그대로 유지하고 이전 내용만 요약하도록 바뀌었으며, 오래된 도구 출력을 줄여 긴 세션의 컨텍스트를 관리함 Go로 구현한 내장 Turtle coreutils 를 모든 플랫폼에서 기본 활성화해, 에이전트의 셸 명령과 사용자 명령, 훅에서 같은 명령 동작을 제공함 모드 선택 메뉴 에서 각 모드의 기능을 확인하고 전환할 수 있으며, Plan 모드에서 완 …",
+      "fetched_at": "2026-12-12T08:23:53.576319+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "56",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=11,practical_tech=0,tools_agents=11,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 11,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 11,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [
+            "프롬프트"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트",
+        "프롬프트"
+      ],
+      "detail_slug": "aaa76b758dfa1e0fec1418ea8cbbd24b9ddcdc8a",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T08:24:36.136240+00:00"
+    },
+    {
+      "id": "dbdbebcccb3961b346d9f981073f658bb383aab2",
+      "title_hash": "bda52022e898ba54ab43b0b21af47036422b05ab",
+      "source": "GeekNews",
+      "title": "Cosmopolitan v5.0 - C/C++ 크로스플랫폼 실행을 위한 표준 호환성과 메모리 성능 개선",
+      "link": "https://news.hada.io/topic?id=38844&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T06:35:17+00:00",
+      "summary": "한 번 빌드한 C/C++ 프로그램을 여러 OS에서 네이티브로 실행하는 Cosmopolitan Libc 가 v5.0에서 표준 호환성, 메모리 할당 성능, Windows 지원을 개선함 errno 값이 상수로 변경 되어 case symbol: 처리를 위한 자체 C/C++ 언어 변경이 더 이상 필요하지 않으며, 해당 언어 변경은 다음 릴리스에서 제거할 예정임 malloc()과 realloc()의 스레드 확장성 을 개선했으며, 재시작 가능 시퀀스와 OS별 cosmo_mremap() 처리를 활용함 Windows에 SQLite가 필요로 하는 신뢰할 수 있는 fcntl 파일 잠금 과 실제 vfork() 구현 을 추가하고, 경로 처리 …",
+      "fetched_at": "2026-12-12T08:23:53.576319+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=7,tools_agents=4,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "sql"
+          ],
+          "support_hits": [
+            "성능"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "신뢰"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "신뢰"
+      ],
+      "detail_slug": "dbdbebcccb3961b346d9f981073f658bb383aab2",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T08:24:36.136240+00:00"
+    },
+    {
+      "id": "8b638a0ee8003bbeb275c1d53a2bb4f67948d03e",
+      "title_hash": "b6d971fe41ca22514c7e34e711f9889aa39dd531",
+      "source": "GeekNews",
+      "title": "Show HN: 아이들을 위해 직접 만든 레트로 게임 콘솔",
+      "link": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T07:33:03+00:00",
+      "summary": "Skiva 는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임 아이마다 일일 플레이 시간과 저장 상태 를 따로 관리하며, 시간이 끝나면 자동 저장 후 게임을 종료해 저장 지점을 찾을 때까지 기다릴 필요가 없음 Raspberry Pi 5 에서 Rust, SDL3, libretro 기반으로 동작하며, 현재 SNES, N64, GBA, PlayStation을 지원함 레코드를 빼면 자동 저장 하고 다시 올리면 이어서 플레이할 수 있으며, LED 링과 물리 버튼으로 남은 시간 확인과 일시 정지가 가능함 코드 기반 …",
+      "fetched_at": "2026-12-12T08:23:53.576319+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust",
+        "코드"
+      ],
+      "detail_slug": "8b638a0ee8003bbeb275c1d53a2bb4f67948d03e",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T08:24:36.136240+00:00"
+    },
+    {
+      "id": "0b9e4943841dd518e4da540d42e71b720d0f8a25",
+      "title_hash": "4160df9cc4dba1f6f7b4159c18b760f83c2552c6",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "TensorFlow Enters Maintenance Mode",
+      "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "published_at": "2026-12-11T23:26:07+00:00",
+      "summary": "HN story type: story HN points: 99 HN comments: 22 HN top comments: lynndotpy: Not that I disagree with the description, but the title is \"What's new in TensorFlow 2.22\" and \"Maintenance\" is not a word mentioned in the article. vivzkestrel: - as someone who is not familiar i had to ask - tensorflow was all the hype a few yrs ago - now everyone s talking only about pytorch - how exactly is pytorch superior to tensorflow? aipidtrading: The biggest practical pain with TensorFlow in production was never model accuracy, it was runtime inertia. Upgrading Python versions, CUDA toolkits, or Windows C++ toolchains routinely broke SavedModel dependencies across minor releases. Freezing trained models into static ONNX graphs (fixed opset and explicit float32 shapes) decoupled inference from the training framework completely. Once inference only depends o...",
+      "fetched_at": "2026-12-12T08:23:53.576319+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50860741",
+      "hn_story_type": "story",
+      "hn_points": "99",
+      "hn_comments_count": "22",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50860741",
+      "hn_item_text": "",
+      "hn_comment_preview": "lynndotpy: Not that I disagree with the description, but the title is \"What's new in TensorFlow 2.22\" and \"Maintenance\" is not a word mentioned in the article.\nvivzkestrel: - as someone who is not familiar i had to ask - tensorflow was all the hype a few yrs ago - now everyone s talking only about pytorch - how exactly is pytorch superior to tensorflow?\naipidtrading: The biggest practical pain with TensorFlow in production was never model accuracy, it was runtime inertia. Upgrading Python versions, CUDA toolkits, or Windows C++ toolchains routinely broke SavedModel dependencies across minor releases. Freezing trained models into static ONNX graphs (fixed opset and explicit float32 shapes) decoupled inference from the training framework completely. Once inference only depends o...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "48",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=24,practical_tech=24,tools_agents=4,strategy_insight=2,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 24,
+        "tools_agents": 4,
+        "strategy_insight": 2,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 24,
+          "strong_hits": [
+            "production",
+            "framework",
+            "inference",
+            "runtime"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "runtime"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "production",
+        "framework",
+        "inference",
+        "runtime"
+      ],
+      "detail_slug": "0b9e4943841dd518e4da540d42e71b720d0f8a25",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T08:24:36.136240+00:00"
+    },
+    {
+      "id": "d257c6a9571531c33bd44a08dc7dff15197054ff",
+      "title_hash": "99941622d927f88998059815f017dd8795e9b0ad",
+      "source": "Yozm IT",
+      "title": "세컨드브레인 5개월 운용기: 잘 쌓일수록 방향을 잃다",
+      "link": "https://yozm.wishket.com/magazine/detail/4070",
+      "published_at": "",
+      "summary": "클로드 코드(Claude Code)로 굴리던 세컨드브레인의 기록을 한꺼번에 들여다보니, 한 달 동안 SNS에 올린 글은 43편인데 같은 기간 강의 판매는 제자리였습니다. 쌓는 시스템이 잘 돌아갈수록 일이 되고 있다는 착각에 빠지기 쉬웠고, 그동안 쌓은 것을 강의나 프로덕트로 만들어 내놓고 사 달라고 말하는 일은 계속 미뤄졌습니다. 글 70개 중 7개만 다음 단계로 이어졌던 지점부터, 할 일마다 결제까지 얼마나 가까운지로 순서를 다시 세운 방법까지 다섯 달의 기록을 따라 정리했습니다.",
+      "fetched_at": "2026-12-12T08:23:53.576319+00:00",
+      "source_priority_boost": "10",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "22",
+      "priority_signal": "slot=tools_agents,boost=10,slot_score=12,practical_tech=2,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "claude code"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "claude + code"
+      ],
+      "detail_slug": "d257c6a9571531c33bd44a08dc7dff15197054ff",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T08:24:36.136240+00:00"
+    },
+    {
+      "id": "97dadbbcb210f36319f8475e801148c8f86c1740",
+      "title_hash": "0179f6765144c030c33fc620dfef41f7f8a0adac",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Notes on the TRACE Act",
+      "link": "https://neilmacintyre.com/posts/trace-act/",
+      "published_at": "2026-12-12T05:16:54+00:00",
+      "summary": "HN story type: story HN points: 78 HN comments: 20 HN top comments: dang: I think these are the major threads prior to this one. Others? Dario Amodei wants to destroy open LLMs through the TRACE Act? - https://news.ycombinator.com/item?id=50852005 - Dec 2026 (938 comments) US govt and frontier AI labs plotting to kill off open-weight AI models? - https://news.ycombinator.com/item?id=50847856 - Dec 2026 (484 comments) Two House bills target open-weight AI with KYC checks and weight-relea... pr337h4m: > The only real winners of this bill, that I can think of, are model hosts like Hugging Face who would have a legal moat to competition. To be clear, Hugging Face is not at all happy with this anti-open source regulatory push. It's quite evident from the Twitter feeds of their founders and employees. Here's the CEO's account, for a rough idea: https://x.com/ClementDelangue dragonwriter: > Furthermore, the bill explicitly states its’s not about blocking downloads No, it says that the nothing in the bill authorizes blocking downloads to users when those users are in compliance with the law's provisions. But this is meaningless, because a host does not need additional authorization from this law to block user downloads based in whole or in part that those downloads come within the record retentions...",
+      "fetched_at": "2026-12-12T08:23:53.576319+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50862859",
+      "hn_story_type": "story",
+      "hn_points": "78",
+      "hn_comments_count": "20",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50862859",
+      "hn_item_text": "",
+      "hn_comment_preview": "dang: I think these are the major threads prior to this one. Others? Dario Amodei wants to destroy open LLMs through the TRACE Act? - https://news.ycombinator.com/item?id=50852005 - Dec 2026 (938 comments) US govt and frontier AI labs plotting to kill off open-weight AI models? - https://news.ycombinator.com/item?id=50847856 - Dec 2026 (484 comments) Two House bills target open-weight AI with KYC checks and weight-relea...\npr337h4m: > The only real winners of this bill, that I can think of, are model hosts like Hugging Face who would have a legal moat to competition. To be clear, Hugging Face is not at all happy with this anti-open source regulatory push. It's quite evident from the Twitter feeds of their founders and employees. Here's the CEO's account, for a rough idea: https://x.com/ClementDelangue\ndragonwriter: > Furthermore, the bill explicitly states its’s not about blocking downloads No, it says that the nothing in the bill authorizes blocking downloads to users when those users are in compliance with the law's provisions. But this is meaningless, because a host does not need additional authorization from this law to block user downloads based in whole or in part that tho...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=12,strategy_insight=2,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "open source",
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "ceo"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "rag"
+      ],
+      "detail_slug": "97dadbbcb210f36319f8475e801148c8f86c1740",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T08:24:36.136240+00:00"
+    },
+    {
+      "id": "a738c6c684ee01ed39b8d577b01580ead9484040",
+      "title_hash": "59b20dc70200dea67b34cf882abe6d5b09e948fe",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: I built a retro game console for my kids",
+      "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "published_at": "2026-12-10T14:04:33+00:00",
+      "summary": "HN story type: story HN points: 226 HN comments: 54 HN post text: Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience. HN top comments: zrobotics: I love the form factor! That's such a seamless experience for launching a game, you have the physical experience of 'loading a caetridge' that makes the game feel like an isolated/dedicated thing. But it's a nicer experience than the original hardware, since it immediately launches you back to where you were. This is just a great idea for packaging an emulator. I've never been quite happy with browsing a list of g... Animats: Cute. Back in 2004, Jeri Ellsworth made a commercial product like that. It had 30 games for the Commodore 64 built into a joystick, with analog video out.[1] It's time for a later version, for people who don't want to go all the way back to the C-64. She had a really nice take on tabletop VR, but that startup died with the 2019 VR boom. [1] https://en.wikipedia.org/wiki/Jeri_Ellsworth jaharios: Love it! One thing that I would change, is to have a main menu and not insta-load. Why? Cause the waiting, the sound, the boot animations is a gaming experience itself. I still remember every console loading. (Steam big picture has a boot animation, even when it is already loaded). Something lost with smartphone games and insta-loading.",
+      "fetched_at": "2026-12-12T08:23:53.576319+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50838363",
+      "hn_story_type": "story",
+      "hn_points": "226",
+      "hn_comments_count": "54",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50838363",
+      "hn_item_text": "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience.",
+      "hn_comment_preview": "zrobotics: I love the form factor! That's such a seamless experience for launching a game, you have the physical experience of 'loading a caetridge' that makes the game feel like an isolated/dedicated thing. But it's a nicer experience than the original hardware, since it immediately launches you back to where you were. This is just a great idea for packaging an emulator. I've never been quite happy with browsing a list of g...\nAnimats: Cute. Back in 2004, Jeri Ellsworth made a commercial product like that. It had 30 games for the Commodore 64 built into a joystick, with analog video out.[1] It's time for a later version, for people who don't want to go all the way back to the C-64. She had a really nice take on tabletop VR, but that startup died with the 2019 VR boom. [1] https://en.wikipedia.org/wiki/Jeri_Ellsworth\njaharios: Love it! One thing that I would change, is to have a main menu and not insta-load. Why? Cause the waiting, the sound, the boot animations is a gaming experience itself. I still remember every console loading. (Steam big picture has a boot animation, even when it is already loaded). Something lost with smartphone games and insta-loading.",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "36",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=12,practical_tech=9,tools_agents=7,strategy_insight=0,industry_business=12",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 0,
+        "industry_business": 12
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "show hn"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [
+            "launches"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 12,
+          "strong_hits": [
+            "launches",
+            "startup"
+          ],
+          "support_hits": [
+            "startup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "launches",
+        "startup"
+      ],
+      "detail_slug": "a738c6c684ee01ed39b8d577b01580ead9484040",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T08:24:36.136240+00:00"
+    },
+    {
       "id": "5d6458e35bfd7776c2e4412b1a676750edf0ead8",
       "title_hash": "cd303fb50b5d1c1ff92fcdb132e10f5d6bf6d365",
       "source": "GeekNews",
@@ -165231,593 +165802,6 @@
       "detail_slug": "3c4a6cf64bef1bd2a20aaa6ad75c0d802a30e2d5",
       "is_english_source": true,
       "sent_at": "2026-10-16T00:32:24.704800+00:00"
-    },
-    {
-      "id": "ee8e7b60093d0ef97cb55f8fb651f0a6ef001336",
-      "title_hash": "affacfc509d027138113c03170455e11e6b9b9ef",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Neural networks are clean",
-      "link": "https://already-clean.goodfire.com/",
-      "published_at": "2026-10-15T16:04:01+00:00",
-      "summary": "HN story type: story HN points: 475 HN comments: 184 HN post text: https://twitter.com/nickcammarata/status/2110757819427574056 HN top comments: sebmellen: Nick is a force of nature. Highly recommend following him on X if you don't already. His launch post gives good context not found in the blog: > interpretability might be the most important scientific problem in the world right now, as I don't think we can solve alignment if we don't know what we're building. I think I have good news about it. I co-authored early work in mechanistic interpretability at OpenAI and... bluejay2387: The claims seem to be an overreach of what is actually proven. We've known about progressive feature complexity and the impacts of early training structures on later training for a really long time (since CNN's, The Lottery Ticket Hypothesis, etc...) and neither of those phenomenon are mutually exclusive with parameter overloading. The Multimodal Gap work ( https://arxiv.org/abs/2203.02053 ) seems to imply network... antics: So we have here a massive evidentiary brief, the point of which is to argue that it is easier than we thought to, like, \"sequence the AI genome\" (in my estimation). We revisit famously-messy neurons, examine various tool failures, check places where messy things still hide, and catalog how \"polysemanticity\" is represented variously in the network. Once sequenced, the thinking goes, we'll be able to do things like:...",
-      "fetched_at": "2026-10-16T00:30:01.656343+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50105647",
-      "hn_story_type": "story",
-      "hn_points": "475",
-      "hn_comments_count": "184",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50105647",
-      "hn_item_text": "https://twitter.com/nickcammarata/status/2110757819427574056",
-      "hn_comment_preview": "sebmellen: Nick is a force of nature. Highly recommend following him on X if you don't already. His launch post gives good context not found in the blog: > interpretability might be the most important scientific problem in the world right now, as I don't think we can solve alignment if we don't know what we're building. I think I have good news about it. I co-authored early work in mechanistic interpretability at OpenAI and...\nbluejay2387: The claims seem to be an overreach of what is actually proven. We've known about progressive feature complexity and the impacts of early training structures on later training for a really long time (since CNN's, The Lottery Ticket Hypothesis, etc...) and neither of those phenomenon are mutually exclusive with parameter overloading. The Multimodal Gap work ( https://arxiv.org/abs/2203.02053 ) seems to imply network...\nantics: So we have here a massive evidentiary brief, the point of which is to argue that it is easier than we thought to, like, \"sequence the AI genome\" (in my estimation). We revisit famously-messy neurons, examine various tool failures, check places where messy things still hide, and catalog how \"polysemanticity\" is represented...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=9,practical_tech=4,tools_agents=9,strategy_insight=2,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 9,
-        "strategy_insight": 2,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "launch"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "tool"
-      ],
-      "detail_slug": "ee8e7b60093d0ef97cb55f8fb651f0a6ef001336",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T00:32:24.704800+00:00"
-    },
-    {
-      "id": "c0a9945e5b282bfc96d52a26784d5cbd4c105327",
-      "title_hash": "c64aaa53745f7213bd8fa04b45558b9eb1aa4a2a",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Muse Spark Open",
-      "link": "https://research.meta.ai/blog/muse-spark-open",
-      "published_at": "2026-10-15T17:47:39+00:00",
-      "summary": "HN story type: story HN points: 586 HN comments: 328 HN post text: https://dev.meta.ai/resources/blog/build-with-muse-spark-ope... https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B https://9to5mac.com/2026/10/15/meta-launches-new-muse-spark-... HN top comments: a11r: Artificial analysis shows this: underperforming Qwen3.8 Flash Next and GLM 5.3 Flash, both of which you can run on a single B300 . I think Meta has a bit of catching up to do in the open-weight space. As an aside, it's really unfortunate that artificial analysis only provides comparison at the highest reasoning level, which is mostly unusable for high-volume production use cases. I would really like them to start... seizethecheese: Since there are many comments here arguing that this is not open weight, I looked at the license. Basically, you're free to use this except this clause: > If the Licensee or any of its affiliates provide a third party with access to artificial intelligence models as a product or service, via API or a similar interface, where the third party receives outputs of such models (“Model as a Service”), and the aggregate... armcat: They've done considerable effort in making sure this model can run on basically every model runner, from Unsloth to MLX, https://dev.meta.ai/docs/muse-spark-open/deploy",
-      "fetched_at": "2026-10-16T00:30:01.656343+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50107379",
-      "hn_story_type": "story",
-      "hn_points": "586",
-      "hn_comments_count": "328",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50107379",
-      "hn_item_text": "https://dev.meta.ai/resources/blog/build-with-muse-spark-ope... https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B https://9to5mac.com/2026/10/15/meta-launches-new-muse-spark-...",
-      "hn_comment_preview": "a11r: Artificial analysis shows this: underperforming Qwen3.8 Flash Next and GLM 5.3 Flash, both of which you can run on a single B300 . I think Meta has a bit of catching up to do in the open-weight space. As an aside, it's really unfortunate that artificial analysis only provides comparison at the highest reasoning level, which is mostly unusable for high-volume production use cases. I would really like them to start...\nseizethecheese: Since there are many comments here arguing that this is not open weight, I looked at the license. Basically, you're free to use this except this clause: > If the Licensee or any of its affiliates provide a third party with access to artificial intelligence models as a product or service, via API or a similar interface, where the third party receives outputs of such models (“Model as a Service”), and the aggregate...\narmcat: They've done considerable effort in making sure this model can run on basically every model runner, from Unsloth to MLX, https://dev.meta.ai/docs/muse-spark-open/deploy",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "40",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=16,practical_tech=16,tools_agents=7,strategy_insight=0,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 16,
-        "tools_agents": 7,
-        "strategy_insight": 0,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 16,
-          "strong_hits": [
-            "production",
-            "api"
-          ],
-          "support_hits": [
-            "deploy"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [
-            "launches"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "launches"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "production",
-        "api",
-        "deploy"
-      ],
-      "detail_slug": "c0a9945e5b282bfc96d52a26784d5cbd4c105327",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T00:32:24.704800+00:00"
-    },
-    {
-      "id": "4802f37564139813724813ea5f143715a7e0d591",
-      "title_hash": "98f3ef6654b90c720c7bd3e46a976d0b10fa75d8",
-      "source": "GeekNews",
-      "title": "Muse Spark Open - M5 Ultra Mac Studio 두 대에서 실행하는 멀티모달 오픈 웨이트 모델",
-      "link": "https://news.hada.io/topic?id=35431",
-      "published_at": "2026-10-15T19:11:57+00:00",
-      "summary": "Meta가 코딩과 에이전트 작업용 Muse Spark Open 의 가중치를 공개함. 네이티브 멀티모달 모델로, 장시간 이어지는 작업, 복잡한 소프트웨어 엔지니어링, 다단계 추론을 겨냥함 전체 8,160억 개 파라미터 중 420억 개를 활성화 하며, 100만 토큰 컨텍스트 창...",
-      "fetched_at": "2026-10-15T20:21:06.639644+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "4802f37564139813724813ea5f143715a7e0d591",
-      "is_english_source": false,
-      "sent_at": "2026-10-15T20:23:24.981628+00:00"
-    },
-    {
-      "id": "e47e169fe98fb683b21f1a381993c0c14b1986de",
-      "title_hash": "3802f304053be88881d5317df92d57b2664d32a5",
-      "source": "GeekNews",
-      "title": "Steam 클라이언트, Epic의 새 바이브 코딩 런처보다 빨라짐",
-      "link": "https://news.hada.io/topic?id=35430",
-      "published_at": "2026-10-15T19:08:57+00:00",
-      "summary": "Epic Games가 Steam보다 빠른 로딩을 내세워 새 런처 프리뷰를 출시한 지 24시간 만에 , Valve가 Steam 클라이언트 속도를 높이는 소규모 업데이트를 배포함 기본 테스트 시스템에서 업데이트된 Steam의 시작 시간이 5.23초 로 줄어 Epic의 새 런처보다 빨라짐 ...",
-      "fetched_at": "2026-10-15T20:21:06.639644+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "출시"
-      ],
-      "detail_slug": "e47e169fe98fb683b21f1a381993c0c14b1986de",
-      "is_english_source": false,
-      "sent_at": "2026-10-15T20:23:24.981628+00:00"
-    },
-    {
-      "id": "4a5d27b3838a466746fe71533aa1aafd957c415c",
-      "title_hash": "1a01f186bdb0d4fc31c7246143ef822fb6fd8fcc",
-      "source": "GeekNews",
-      "title": "스큐어모픽 디자인을 적용한 Linux용 Wayland 데스크톱",
-      "link": "https://news.hada.io/topic?id=35423",
-      "published_at": "2026-10-15T16:41:13+00:00",
-      "summary": "DEsk 는 바탕화면을 호두나무 책상으로, 창을 종이로 구현한 Linux 데스크톱 환경으로, iOS 6처럼 실제 사물의 재질과 빛, 그림자까지 재현하는 사실적 스큐어모피즘 을 지향함 최소화는 종이 접기, 앱 실행은 책장에서 바인더 속 종이 꺼내기, 알림 확인은 우편함 열...",
-      "fetched_at": "2026-10-15T20:21:06.639644+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": -4,
-        "tools_agents": 0,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "실적"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "실적"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "실적"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "실적"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "실적"
-      ],
-      "detail_slug": "4a5d27b3838a466746fe71533aa1aafd957c415c",
-      "is_english_source": false,
-      "sent_at": "2026-10-15T20:23:24.981628+00:00"
-    },
-    {
-      "id": "6e1fde323fd518c6168c1fcf7754f3496af52876",
-      "title_hash": "52f3c793cbeb42f36b6fad21dbec3a02c4a602f2",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Proa – A Rust web framework with fast SSR and multi-target rendering",
-      "link": "https://proa.so/",
-      "published_at": "2026-10-15T15:52:08+00:00",
-      "summary": "HN story type: story HN points: 57 HN comments: 9 HN post text: Video: https://youtu.be/-CfCyvIKYyo?si=hCLuStkXxanCUJD1 Video on multi-target rendering: https://youtu.be/pJx84jdBDKU?si=HRRd6dgUWXiqeWhq Benchmarks: https://github.com/Proa-Labs/proa-benchmarks HN top comments: egeozcan: Very cool idea, I'm going to test this! One nit: Forgive me if I'm missing something but why do you have pro components? Won't people vibe-code clones anyway? I'd rather have a donate button these days. kianN: This looks really cool! I’ve been really appreciating the revival of old-school server side rendering and foundational web components, but with modern tools or approaches. airstrike: Why does `fn render` need to borrow WebContext mutably?",
-      "fetched_at": "2026-10-15T20:21:06.639644+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50105467",
-      "hn_story_type": "story",
-      "hn_points": "57",
-      "hn_comments_count": "9",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50105467",
-      "hn_item_text": "Video: https://youtu.be/-CfCyvIKYyo?si=hCLuStkXxanCUJD1 Video on multi-target rendering: https://youtu.be/pJx84jdBDKU?si=HRRd6dgUWXiqeWhq Benchmarks: https://github.com/Proa-Labs/proa-benchmarks",
-      "hn_comment_preview": "egeozcan: Very cool idea, I'm going to test this! One nit: Forgive me if I'm missing something but why do you have pro components? Won't people vibe-code clones anyway? I'd rather have a donate button these days.\nkianN: This looks really cool! I’ve been really appreciating the revival of old-school server side rendering and foundational web components, but with modern tools or approaches.\nairstrike: Why does `fn render` need to borrow WebContext mutably?",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "48",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=24,practical_tech=24,tools_agents=9,strategy_insight=4,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 24,
-        "tools_agents": 9,
-        "strategy_insight": 4,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 24,
-          "strong_hits": [
-            "framework",
-            "benchmark",
-            "show hn",
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "framework",
-        "benchmark",
-        "show hn",
-        "rust"
-      ],
-      "detail_slug": "6e1fde323fd518c6168c1fcf7754f3496af52876",
-      "is_english_source": true,
-      "sent_at": "2026-10-15T20:23:24.981628+00:00"
-    },
-    {
-      "id": "7b9f48a1ad10510c05af9a2c52c1480431d38401",
-      "title_hash": "6b666447a75548118c5d11dec7ec52a8c4efc61d",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Steam Client is now faster than Epic's new vibe coded launcher",
-      "link": "https://respawnfirst.com/steam-client-is-now-faster-than-epics-new-vibe-coded-launcher/",
-      "published_at": "2026-10-15T16:03:19+00:00",
-      "summary": "HN story type: story HN points: 202 HN comments: 222 HN top comments: tancop: I used to think vibe coding would get us slow Electron apps but now we got speed wars between game launchers. I hope this comes for all types of software. With that said, I tested it right now and Steam takes about 2 seconds to restore from tray and 10-15 for cold boot. The new Epic launcher is around 0.5 and 5 like the article mentioned. Maybe it's still in A/B testing or something. hombre_fatal: > Epic may have “vibe coded” a faster client, but Valve proved that targeted optimization on a decades-old ecosystem can still beat out AI speedruns. Optimizing a project with AI is one of the most trivial things you can do with AI. I also wouldn't buy it for a second that Valve engineers aren't using AI, especially for something as trivial as \"hey claude rank the top causes of slow startup\" -> \"oh okay now fix\".... Goronmon: All I can think with this whole situation is how much time is wasted by people getting angry and defensive on behalf of a Valve. It's almost like people have a parasocial relationship with the application itself. That's not even getting to some of the \"missing\" features. No Community marketplace for in-game items No Direct player-to-player item trading No Digital trading cards, levelling, and points shop I hope mo...",
-      "fetched_at": "2026-10-15T20:21:06.639644+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50105635",
-      "hn_story_type": "story",
-      "hn_points": "202",
-      "hn_comments_count": "222",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50105635",
-      "hn_item_text": "",
-      "hn_comment_preview": "tancop: I used to think vibe coding would get us slow Electron apps but now we got speed wars between game launchers. I hope this comes for all types of software. With that said, I tested it right now and Steam takes about 2 seconds to restore from tray and 10-15 for cold boot. The new Epic launcher is around 0.5 and 5 like the article mentioned. Maybe it's still in A/B testing or something.\nhombre_fatal: > Epic may have “vibe coded” a faster client, but Valve proved that targeted optimization on a decades-old ecosystem can still beat out AI speedruns. Optimizing a project with AI is one of the most trivial things you can do with AI. I also wouldn't buy it for a second that Valve engineers aren't using AI, especially for something as trivial as \"hey claude rank the top causes of slow startup\" -> \"oh okay now fix\"....\nGoronmon: All I can think with this whole situation is how much time is wasted by people getting angry and defensive on behalf of a Valve. It's almost like people have a parasocial relationship with the application itself. That's not even getting to some of the \"missing\" features. No Community marketplace for in-game items No Direct player-to-player item trading No...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "39",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=15,practical_tech=6,tools_agents=15,strategy_insight=2,industry_business=14",
-      "slot_scores": {
-        "practical_tech": 6,
-        "tools_agents": 15,
-        "strategy_insight": 2,
-        "industry_business": 14
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "testing"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 15,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [
-            "claude + code",
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 14,
-          "strong_hits": [
-            "startup",
-            "launch"
-          ],
-          "support_hits": [
-            "startup",
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "cli",
-        "claude + code",
-        "ai + coding"
-      ],
-      "detail_slug": "7b9f48a1ad10510c05af9a2c52c1480431d38401",
-      "is_english_source": true,
-      "sent_at": "2026-10-15T20:23:24.981628+00:00"
     }
   ],
   "topic_digests": {
