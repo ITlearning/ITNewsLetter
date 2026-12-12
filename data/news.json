@@ -1,6 +1,592 @@
 {
   "items": [
     {
+      "id": "83eda6e73264ba9b1998f8e2211cf098479a684d",
+      "title_hash": "3358904547e990635666d5dcd983a1272f05d0e5",
+      "source": "GeekNews",
+      "title": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
+      "link": "https://news.hada.io/topic?id=38856&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T13:57:43+00:00",
+      "summary": "12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤, 폐기된 내부 엔드포인트의 SQL injection(쿼리 32회)과 권한 검증 버그로 권한을 상승시킴 데이터 웨어하우스에서 14일치 쿼리 로그와 내부 AI trace를 뒤져 평문으로 남아 있던 서드파티 AI 제공사 키 329개를 탈취함 (Google 250, OpenAI 26, Anthropic 25 등) 고객 321명의 이름·이메일이 조회됐고, 전체 조직의 0.5% 미만에 해당함 AI Observability 키를 쓰는 2,365개 조직은 키가 암호화돼 있었지만 노출된 것으로 간주해 교체를 요청함 재발 방지책으로 AI 데이터 저 …",
+      "fetched_at": "2026-12-12T16:31:56.172400+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "55",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=10,practical_tech=10,tools_agents=9,strategy_insight=3,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 10,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 10,
+          "strong_hits": [
+            "observability",
+            "sql"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "mcp"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "observability",
+        "sql"
+      ],
+      "detail_slug": "83eda6e73264ba9b1998f8e2211cf098479a684d",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T16:32:44.650166+00:00"
+    },
+    {
+      "id": "a83f24cc9361b3d84f039ca08e50c1ca7b916e9e",
+      "title_hash": "0ef6f3dfb653ff02cd1000860d30928537918bad",
+      "source": "GeekNews",
+      "title": "ARTEX: AI 자율 침투 테스트 시스템",
+      "link": "https://news.hada.io/topic?id=38859&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T14:39:37+00:00",
+      "summary": "ARTEX 는 자체 호스팅형 LLM 기반 침투 테스트 플랫폼으로, 계획 에이전트가 목표를 세부 작업으로 나누고 작업 에이전트가 실제 도구를 실행한 뒤 결과를 기록하는 폐쇄 루프로 동작함 자산 그래프와 탐색 그래프 를 연결해 대상에 관해 알아낸 정보와 테스트 진행 과정을 분리 관리하며, 어떤 자산을 어떤 작업으로 검증했는지 추적함 실제 HTTP 요청/응답 증거 를 취약점과 연결하고, 증거 인용 검증과 전용 재테스트 에이전트로 발견 사항의 검증 상태와 수정 여부를 관리함 사람의 승인, 범위 제한, 실행 예산 으로 자율 동작을 통제함. …",
+      "fetched_at": "2026-12-12T16:31:56.172400+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트"
+      ],
+      "detail_slug": "a83f24cc9361b3d84f039ca08e50c1ca7b916e9e",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T16:32:44.650166+00:00"
+    },
+    {
+      "id": "af6baae64e4a18444f4912209cb6b34431028b81",
+      "title_hash": "3f62421d56e3cf0783a945b32daf5a21963566d0",
+      "source": "GeekNews",
+      "title": "대규모 진화 전략: 강화학습을 넘어선 LLM 미세조정",
+      "link": "https://news.hada.io/topic?id=38858&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-12T14:36:36+00:00",
+      "summary": "진화 전략(ES) 으로 차원 축소 없이 수십억 개 파라미터를 가진 LLM의 전체 파라미터를 미세조정하는 데 성공함 응답 단위 보상 만으로 최적화하며, 희소하고 지연된 결과 보상을 사용하는 Countdown 과제에서 비교 대상 강화학습(RL)보다 좋은 미세조정 결과를 얻음 수십억 차원의 탐색 공간에서도 개체군 크기 30 으로 좋은 해를 찾아, 대규모 개체군 없이도 ES를 적용할 수 있음을 보임 실험한 기본 LLM 전반에서 미세조정에 성공했으며, RL 대비 보상 해킹에 덜 취약 하고 반복 실행 간 학습 동작도 더 일관적이었음 역전파 없이 추론만 …",
+      "fetched_at": "2026-12-12T16:31:56.172400+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=5,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 5,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [
+            "전략"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "전략"
+      ],
+      "detail_slug": "af6baae64e4a18444f4912209cb6b34431028b81",
+      "is_english_source": false,
+      "sent_at": "2026-12-12T16:32:44.650166+00:00"
+    },
+    {
+      "id": "20038fd2a309ae6b806b43a65ba83f79312c931a",
+      "title_hash": "29ce3bf5eedbf497e08ae1ca9f0b16ce7dca1cb6",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "link": "https://github.com/Azzurriii/egron",
+      "published_at": "2026-12-12T14:06:24+00:00",
+      "summary": "HN story type: story HN points: 28 HN comments: 10 HN top comments: chuckadams: Looks intriguing: I wouldn't mind something to replace LuLu, since I've never had it catch anything actually suspicious, just endless popups blocking connections, coming up fresh every time an app is updated, which only succeeds in training me to click \"allow\" to make them go away. I'd rather just check a log every so often. Not sure I'm going to trust a two-week-old project to something that central though, so I... azzurriii: Hi HN, I'm Thanh, the developer of Egron. I've used Little Snitch, and when I was on Linux, I used OpenSnitch. I've also tried LuLu, but I wanted something open source and free that offered more of the features and flexibility I liked in Little Snitch. I built Egron to bring that experience to macOS while keeping it open source. Egron is a firewall and network monitor for macOS, built on Apple's Network Extension... 1123581321: You need fresh eyes on your ripoff before marketing it. This isn’t near the experience of Little Snitch or Lulu. Fun to have your own thing, of course.",
+      "fetched_at": "2026-12-12T16:31:56.172400+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50865651",
+      "hn_story_type": "story",
+      "hn_points": "28",
+      "hn_comments_count": "10",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50865651",
+      "hn_item_text": "",
+      "hn_comment_preview": "chuckadams: Looks intriguing: I wouldn't mind something to replace LuLu, since I've never had it catch anything actually suspicious, just endless popups blocking connections, coming up fresh every time an app is updated, which only succeeds in training me to click \"allow\" to make them go away. I'd rather just check a log every so often. Not sure I'm going to trust a two-week-old project to something that central though, so I...\nazzurriii: Hi HN, I'm Thanh, the developer of Egron. I've used Little Snitch, and when I was on Linux, I used OpenSnitch. I've also tried LuLu, but I wanted something open source and free that offered more of the features and flexibility I liked in Little Snitch. I built Egron to bring that experience to macOS while keeping it open source. Egron is a firewall and network monitor for macOS, built on Apple's Network Extension...\n1123581321: You need fresh eyes on your ripoff before marketing it. This isn’t near the experience of Little Snitch or Lulu. Fun to have your own thing, of course.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "42",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=18,practical_tech=18,tools_agents=8,strategy_insight=7,industry_business=7",
+      "slot_scores": {
+        "practical_tech": 18,
+        "tools_agents": 8,
+        "strategy_insight": 7,
+        "industry_business": 7
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 18,
+          "strong_hits": [
+            "open source",
+            "show hn",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "ipo"
+          ],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 8,
+          "strong_hits": [
+            "cli"
+          ],
+          "support_hits": [
+            "extension"
+          ],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "trust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 7,
+          "strong_hits": [
+            "ipo"
+          ],
+          "support_hits": [
+            "market"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "show hn",
+        "rust",
+        "github.com"
+      ],
+      "detail_slug": "20038fd2a309ae6b806b43a65ba83f79312c931a",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T16:32:44.650166+00:00"
+    },
+    {
+      "id": "838697d9421e9bdaff3b3498d3a106451e121989",
+      "title_hash": "e5a21d409a7184e64175d4997853925856f2d00c",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "published_at": "2026-12-12T06:09:21+00:00",
+      "summary": "HN story type: story HN points: 469 HN comments: 135 HN top comments: dzink: I run multiple models to test concepts and see variance and I’ve wondered why higher end models like Fable, for example, would push for certain product direction that very much help its goals. They may also anchor around an opinion on something you know nobody else has asked and hardly budge despite evidence. For example I got a domain for a product and asked models what that market might need (not wise to do that... hetspookjee: My take is that reward hacking -- not sure how its caused -- still to be the nr1 challenge to be addressed when working with agents. If anything I've learned is that the nr1 goal to success with agents is to ensure the path of least resistance is the one you \"want\". This is often not obvoius and still takes a back and forth but the frequent 'hacks' all my agents do, and doesnt matter if its Astra-6.x, Fable, Carbo... wry_xy: I miss when search was a more intentional process and the LLM could be allowed to shine without it. Two years ago you'd ask a simple question that was definitely in its training data, and you'd get a quick, reasonably accurate summary. Now you ask, and it's forced instead to run a search, find some bullshit SEO, biased news article, Reddit spam, and regurgitate something that its own training would know is incorre...",
+      "fetched_at": "2026-12-12T16:31:56.172400+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50863065",
+      "hn_story_type": "story",
+      "hn_points": "469",
+      "hn_comments_count": "135",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50863065",
+      "hn_item_text": "",
+      "hn_comment_preview": "dzink: I run multiple models to test concepts and see variance and I’ve wondered why higher end models like Fable, for example, would push for certain product direction that very much help its goals. They may also anchor around an opinion on something you know nobody else has asked and hardly budge despite evidence. For example I got a domain for a product and asked models what that market might need (not wise to do that...\nhetspookjee: My take is that reward hacking -- not sure how its caused -- still to be the nr1 challenge to be addressed when working with agents. If anything I've learned is that the nr1 goal to success with agents is to ensure the path of least resistance is the one you \"want\". This is often not obvoius and still takes a back and forth but the frequent 'hacks' all my agents do, and doesnt matter if its Astra-6.x, Fable, Carbo...\nwry_xy: I miss when search was a more intentional process and the LLM could be allowed to shine without it. Two years ago you'd ask a simple question that was definitely in its training data, and you'd get a quick, reasonably accurate summary. Now you ask, and it's forced instead to run a search, find some bullshit SEO, biased news a...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "34",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=10,practical_tech=9,tools_agents=10,strategy_insight=6,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 10,
+        "strategy_insight": 6,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 10,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "research",
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "market"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm",
+        "agent"
+      ],
+      "detail_slug": "838697d9421e9bdaff3b3498d3a106451e121989",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T16:32:44.650166+00:00"
+    },
+    {
+      "id": "bc04f9b1dd4049a2d3a678afbe44b824bc220955",
+      "title_hash": "57182562cdc41db4e82d3fe370d4c62580b8128f",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Theorems That Scale",
+      "link": "https://theorem.dev/blog/theorems-that-scale/",
+      "published_at": "2026-12-09T22:08:26+00:00",
+      "summary": "HN story type: story HN points: 41 HN comments: 13 HN top comments: benjaminogles: They mention theorems that claim program equivalency are useful because they are general and reusable. I was under the impression (not an expert) that program equivalency was extremely difficult to prove generally. Is it one of those things that works fine for most examples in practice? They also mention using fuzz tests in their proving process. I imagine this requires maintaining an over approximated model of al... gavinray: > Furthermore, proving that AddressSanitizer (ASan) instrumentation leaves a test’s behavior unchanged proves memory safety. I wonder if the authors had considered Fil-C instead? https://fil-c.org/ > \"Fil-C is a fanatically compatible memory-safe implementation of C and C++.\" Secondly, the authors state that: > \"Bespoke theorems for individual programs cannot keep pace with AI proof generation. The goal now is hum... jsenn: This is a fascinating insight, and really feels like the universe throwing us a bone. In some deep sense, the exact programs that are currently riskiest from a cybersecurity perspective--highly optimized programs written in native code--are also the ones that are easiest to specify. I do wonder though about the end-to-end approach that Theorem is pursuing. I spent some trying to extend some of their oss-verify wor...",
+      "fetched_at": "2026-12-12T16:31:56.172400+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50829712",
+      "hn_story_type": "story",
+      "hn_points": "41",
+      "hn_comments_count": "13",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50829712",
+      "hn_item_text": "",
+      "hn_comment_preview": "benjaminogles: They mention theorems that claim program equivalency are useful because they are general and reusable. I was under the impression (not an expert) that program equivalency was extremely difficult to prove generally. Is it one of those things that works fine for most examples in practice? They also mention using fuzz tests in their proving process. I imagine this requires maintaining an over approximated model of al...\ngavinray: > Furthermore, proving that AddressSanitizer (ASan) instrumentation leaves a test’s behavior unchanged proves memory safety. I wonder if the authors had considered Fil-C instead? https://fil-c.org/ > \"Fil-C is a fanatically compatible memory-safe implementation of C and C++.\" Secondly, the authors state that: > \"Bespoke theorems for individual programs cannot keep pace with AI proof generation. The goal now is hum...\njsenn: This is a fascinating insight, and really feels like the universe throwing us a bone. In some deep sense, the exact programs that are currently riskiest from a cybersecurity perspective--highly optimized programs written in native code--are also the ones that are easiest to specify. I do wonder though about the end-to-end...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "41",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=17,practical_tech=17,tools_agents=7,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 17,
+        "tools_agents": 7,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 17,
+          "strong_hits": [
+            "security"
+          ],
+          "support_hits": [
+            "implementation"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "code + security"
+          ],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "perspective"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "security",
+        "implementation",
+        "code + security"
+      ],
+      "detail_slug": "bc04f9b1dd4049a2d3a678afbe44b824bc220955",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T16:32:44.650166+00:00"
+    },
+    {
+      "id": "a7c960075bf73e4af6f51ec2638d7471b253dc7a",
+      "title_hash": "b9b3d96c21e8c744a2fbc37c7c2eaae9f2c7cd57",
+      "source": "TechCrunch",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published_at": "2026-12-12T00:11:21+00:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "fetched_at": "2026-12-12T16:31:56.172400+00:00",
+      "source_priority_boost": "6",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "21",
+      "priority_signal": "slot=industry_business,boost=6,slot_score=15,practical_tech=0,tools_agents=0,strategy_insight=0,industry_business=15",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 0,
+        "strategy_insight": 0,
+        "industry_business": 15
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 15,
+          "strong_hits": [
+            "customers"
+          ],
+          "support_hits": [
+            "business",
+            "company"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "techcrunch.com"
+          ]
+        }
+      },
+      "matched_terms": [
+        "customers",
+        "business",
+        "company",
+        "techcrunch.com"
+      ],
+      "detail_slug": "a7c960075bf73e4af6f51ec2638d7471b253dc7a",
+      "is_english_source": true,
+      "sent_at": "2026-12-12T16:32:44.650166+00:00"
+    },
+    {
       "id": "e5117bd1f2833c35f0c8695b461d09e566cf36a5",
       "title_hash": "3f6d80cb965a9ea844ab99009c5dd6c820dc48b5",
       "source": "GeekNews",
@@ -165246,582 +165832,6 @@
       "detail_slug": "6ce77d17668a1d242590278a56368c99497c137c",
       "is_english_source": true,
       "sent_at": "2026-10-16T08:52:39.725101+00:00"
-    },
-    {
-      "id": "ff28345009f32343516ff8240d49b6b1ae45e6f3",
-      "title_hash": "3c861a9cd37469907ff240ff1c8ce685520f4840",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Meta’s new commercial terms will allow the scraping of news sites: experts",
-      "link": "https://www.niemanlab.org/2026/10/metas-new-commercial-terms-will-allow-the-scraping-of-news-sites-legal-experts-say/",
-      "published_at": "2026-10-15T23:37:42+00:00",
-      "summary": "HN story type: story HN points: 268 HN comments: 94 HN top comments: amluto: I don’t really understand the legal theory here. Party A (Meta) writes a contract with Party B (a business account holder) ostensibly granting A the right to scrape B’s website and a license to the content. But why is there any presumption that B owns the content or has any right to grant this license? It’s extremely common for a publisher to license content from a third party under terms that may not allow this s... Centigonal: This is some next level legal judo. Say what you want about the metaverse or muse, but it's clear that Meta is still innovating when it comes to its Terms of Service. nananana9: Doesn't them requiring a license from partners to train on their content undermine the more general argument that they don't need a license from copyright owners to train on copyrighted content -- which I assume most big AI firms would love to make? IANAL, but this looks like Meta lawyers trying to shield themselves against partners' suing them, but enough cases like this could help set a precedent that -- yes, yo...",
-      "fetched_at": "2026-10-16T08:50:10.766913+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50111852",
-      "hn_story_type": "story",
-      "hn_points": "268",
-      "hn_comments_count": "94",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50111852",
-      "hn_item_text": "",
-      "hn_comment_preview": "amluto: I don’t really understand the legal theory here. Party A (Meta) writes a contract with Party B (a business account holder) ostensibly granting A the right to scrape B’s website and a license to the content. But why is there any presumption that B owns the content or has any right to grant this license? It’s extremely common for a publisher to license content from a third party under terms that may not allow this s...\nCentigonal: This is some next level legal judo. Say what you want about the metaverse or muse, but it's clear that Meta is still innovating when it comes to its Terms of Service.\nnananana9: Doesn't them requiring a license from partners to train on their content undermine the more general argument that they don't need a license from copyright owners to train on copyrighted content -- which I assume most big AI firms would love to make? IANAL, but this looks like Meta lawyers trying to shield themselves against partners' suing them, but enough cases like this could help set a precedent that -- yes, yo...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=2,strategy_insight=4,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 2,
-        "strategy_insight": 4,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "business"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api"
-      ],
-      "detail_slug": "ff28345009f32343516ff8240d49b6b1ae45e6f3",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T08:52:39.725101+00:00"
-    },
-    {
-      "id": "d57518fc0b49ab6693fec7167c4a7f79b98cf325",
-      "title_hash": "e4eb77da54d04beb6adf9d18f567c80c50699df5",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "'500-hour' Order of the Sinking Star is as complex and exhausting as it sounds",
-      "link": "https://www.polygon.com/order-of-the-sinking-star-impressions/",
-      "published_at": "2026-10-13T14:14:20+00:00",
-      "summary": "HN story type: story HN points: 132 HN comments: 77 HN top comments: dwroberts: This is the first of Blow’s games that I’m just not very interested in playing, and the fixation on its length and size is why. Being really long or having a huge completion time for the sake of it seems like a big step backwards compared to Braid and The Witness, and also philosophically literally the opposite of what he claimed made his games interesting. So I find this game and how it’s being marketed etc prett... danpalmer: I'm really enjoying Order of the Sinking Star, but I'm in two minds about the length. It is long, I'm 20 hours in and still feel like I'm scratching the surface, and any story pay-off feels a very long way away, which isn't a great motivator. However, so far I can't point to anything substantial that should have been skipped. Almost every level is teaching me something, and those things keep coming up later. Ultim... __alexs: Blow's game design philosophy seems to be mostly about repeating variations of the same idea as many times as possible regardless of whether those variations are actually that fun or interesting. In theory I should love this, I'll happily play repetitive games like Tetris for hours. The way he does it though just feels so boring because he doesn't do it in a way that makes you feel like you're learning anything un...",
-      "fetched_at": "2026-10-16T08:50:10.766913+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50072119",
-      "hn_story_type": "story",
-      "hn_points": "132",
-      "hn_comments_count": "77",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50072119",
-      "hn_item_text": "",
-      "hn_comment_preview": "dwroberts: This is the first of Blow’s games that I’m just not very interested in playing, and the fixation on its length and size is why. Being really long or having a huge completion time for the sake of it seems like a big step backwards compared to Braid and The Witness, and also philosophically literally the opposite of what he claimed made his games interesting. So I find this game and how it’s being marketed etc prett...\ndanpalmer: I'm really enjoying Order of the Sinking Star, but I'm in two minds about the length. It is long, I'm 20 hours in and still feel like I'm scratching the surface, and any story pay-off feels a very long way away, which isn't a great motivator. However, so far I can't point to anything substantial that should have been skipped. Almost every level is teaching me something, and those things keep coming up later. Ultim...\n__alexs: Blow's game design philosophy seems to be mostly about repeating variations of the same idea as many times as possible regardless of whether those variations are actually that fun or interesting. In theory I should love this, I'll happily play repetitive games like Tetris for hours. The way he does it though just feels so...",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "33",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=9,practical_tech=4,tools_agents=3,strategy_insight=9,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 3,
-        "strategy_insight": 9,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 3,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 9,
-          "strong_hits": [
-            "learning"
-          ],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "learning",
-        "why"
-      ],
-      "detail_slug": "d57518fc0b49ab6693fec7167c4a7f79b98cf325",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T08:52:39.725101+00:00"
-    },
-    {
-      "id": "f4afd3dd9841a97888c4594e4bcbad18180ae6a6",
-      "title_hash": "521aaff40554f6c076ff1889f641a0e6c258c039",
-      "source": "GeekNews",
-      "title": "맥북 덮어도 잠자지 않게 해주는 앱 - 코덱스, 클로드, Pi, OpenCode를 터미널에서 돌릴 때",
-      "link": "https://news.hada.io/topic?id=35460",
-      "published_at": "2026-10-16T03:11:53+00:00",
-      "summary": "Codex CLI, Claude Code를 사용하는데 AI는 일하는데 나는 이동해야 하니까... 맥북 덮어도 잠자기 모드에 들어가지 못하게 명령을 내리고 맥북을 가방에 넣곤 했습니다. sudo pmset -a disablesleep 1 근데 이거 Caffeine처럼 마우스 딸깍으로 켜고 끄게 만들 수 있지 않을까 해서",
-      "fetched_at": "2026-10-16T04:39:17.009243+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "70",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=0,tools_agents=25,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 25,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "claude code",
-            "codex",
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "codex",
-        "cli",
-        "claude + code"
-      ],
-      "detail_slug": "f4afd3dd9841a97888c4594e4bcbad18180ae6a6",
-      "is_english_source": false,
-      "sent_at": "2026-10-16T04:41:36.120143+00:00"
-    },
-    {
-      "id": "78cd902fee712006aa98f4847bb6bc6de89d2fd1",
-      "title_hash": "7f163ad5c646a925447edb48ffcbd898b9ded528",
-      "source": "GeekNews",
-      "title": "Tesla Roadster 공개 - 비행까지 가능한 전기 스포츠카",
-      "link": "https://news.hada.io/topic?id=35453",
-      "published_at": "2026-10-16T02:06:04+00:00",
-      "summary": "Tesla가 팬으로 접지력을 높이고 냉가스 추진기로 가속과 비행을 구현하는 Roadster 공개. 도로 주행용 Performance, 가속 성능을 확장한 Thrust, 비행용 Rocket 구성으로 구분 Thrust는 2인승으로 후방 추진기를 탑재 하며, 정지 상태부터 시속 60마일, 약 97km까지...",
-      "fetched_at": "2026-10-16T04:39:17.009243+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "57",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=12,practical_tech=12,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 12,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 12,
-          "strong_hits": [
-            "performance",
-            "rust"
-          ],
-          "support_hits": [
-            "성능"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "performance",
-        "rust",
-        "성능"
-      ],
-      "detail_slug": "78cd902fee712006aa98f4847bb6bc6de89d2fd1",
-      "is_english_source": false,
-      "sent_at": "2026-10-16T04:41:36.120143+00:00"
-    },
-    {
-      "id": "601f958d2bd9ae0224ea12703d92b136e74c8680",
-      "title_hash": "d200b4982cf51066a8fab29dfff782a519626ef6",
-      "source": "GeekNews",
-      "title": "월간 소셜 조회수 0에서 1억 회까지 늘리는 3단계 전략",
-      "link": "https://news.hada.io/topic?id=35447",
-      "published_at": "2026-10-16T00:37:19+00:00",
-      "summary": "초기에는 조회수보다 제품에 관심 있는 잠재 고객을 모으는 것 이 중요. 제품과 무관한 바이럴 콘텐츠로 늘린 팔로워는 이후 제품 콘텐츠에 반응하지 않아 장기 성장을 해칠 수 있음 월 100만 조회수까지는 창업자 중심 콘텐츠 로 시작. 매일 게시하고 개선하며 반응...",
-      "fetched_at": "2026-10-16T04:39:17.009243+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=5,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 5,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 5,
-          "strong_hits": [],
-          "support_hits": [
-            "전략"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "전략"
-      ],
-      "detail_slug": "601f958d2bd9ae0224ea12703d92b136e74c8680",
-      "is_english_source": false,
-      "sent_at": "2026-10-16T04:41:36.120143+00:00"
-    },
-    {
-      "id": "58b06e24206df691169b1df865a00804b90f0729",
-      "title_hash": "92111ac6366324c8e7218ce130a09228ebd8b42c",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "What I self-host",
-      "link": "https://viceconsole.fyi/blog/2026/10/10/what-i-self-host/",
-      "published_at": "2026-10-15T20:23:25+00:00",
-      "summary": "HN story type: story HN points: 346 HN comments: 226 HN top comments: eleventen: > Sonarr, Lidarr, Radarr, etc. Every time I read about setting it up, it just sounds like a resource-intensive mess that’s fundamentally prone to frequent breakage. That’s the opposite of what I’m looking for when choosing self-hosted services. I just checked on my *arr stack. Sonarr and Radarr idle at 157MB and 159MB of memory and approximately no CPU. Jellyfin currently idles at 330MB. I'm not sure where you got... pseudosavant: Shameless plug for my web video player that is especially designed for self-hosting situations. Drop a single html file in your web server folder with your videos and you get thumbnails, library, search, subtitle support, etc. No required third-party dependencies (just the optional Google Drive and OneDrive features). Highly customizable (colors, site logo, default features) with a JSON file the player can produce... Lucasoato: > I prefer running services natively when possible, but will containerize complex services or those with many dependencies. Love: a service that’s a single Go binary. A service that only comes as a Docker compose file and wants to run MySQL, Redis, and three other containers? I’m already looking for an alternative. Ok, I respect your opinion, but remember that there are poor souls like me out there that actually l...",
-      "fetched_at": "2026-10-16T04:39:17.009243+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50109715",
-      "hn_story_type": "story",
-      "hn_points": "346",
-      "hn_comments_count": "226",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50109715",
-      "hn_item_text": "",
-      "hn_comment_preview": "eleventen: > Sonarr, Lidarr, Radarr, etc. Every time I read about setting it up, it just sounds like a resource-intensive mess that’s fundamentally prone to frequent breakage. That’s the opposite of what I’m looking for when choosing self-hosted services. I just checked on my *arr stack. Sonarr and Radarr idle at 157MB and 159MB of memory and approximately no CPU. Jellyfin currently idles at 330MB. I'm not sure where you got...\npseudosavant: Shameless plug for my web video player that is especially designed for self-hosting situations. Drop a single html file in your web server folder with your videos and you get thumbnails, library, search, subtitle support, etc. No required third-party dependencies (just the optional Google Drive and OneDrive features). Highly customizable (colors, site logo, default features) with a JSON file the player can produce...\nLucasoato: > I prefer running services natively when possible, but will containerize complex services or those with many dependencies. Love: a service that’s a single Go binary. A service that only comes as a Docker compose file and wants to run MySQL, Redis, and three other containers? I’m already looking for an alternative. Ok...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "51",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=27,practical_tech=27,tools_agents=7,strategy_insight=2,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 27,
-        "tools_agents": 7,
-        "strategy_insight": 2,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 27,
-          "strong_hits": [
-            "container",
-            "docker",
-            "sql"
-          ],
-          "support_hits": [
-            "library"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "docker + container"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "docker"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "container",
-        "docker",
-        "sql",
-        "library",
-        "docker + container"
-      ],
-      "detail_slug": "58b06e24206df691169b1df865a00804b90f0729",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T04:41:36.120143+00:00"
-    },
-    {
-      "id": "1e10082e27a7bf8a669b3be679cbc7fb6eb70824",
-      "title_hash": "615753539a746ab6ce7eb671b60d701244856425",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Any window from your Mac, on your iPhone and iPad",
-      "link": "https://github.com/Saffsanity/sill",
-      "published_at": "2026-10-16T01:43:17+00:00",
-      "summary": "HN story type: story HN points: 72 HN comments: 9 HN top comments: alin23: Brilliant! So much faster and seamless than VNC. Already helped me two times today. This is the first time I discover an app through a Youtube video recommendation. I was watching The Rest Is Science when this 1 minute video appeared on the right side with 230k views about a macOS app?? It got me curious for sure. Claude got really good at making demo videos with Hyperframes apparently. Just did my own this week f... gumby: Apple supports this already on the ipad by making the ipad another screen for your mac (I think it’s called sidecar?) and still use pencil, mouse, keyboard etc. Iphone is novel though, but does a pencil work? Surac: Is a windows support planed? Seeing a windows window on iPad and control it with touch\\pen",
-      "fetched_at": "2026-10-16T04:39:17.009243+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50112739",
-      "hn_story_type": "story",
-      "hn_points": "72",
-      "hn_comments_count": "9",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50112739",
-      "hn_item_text": "",
-      "hn_comment_preview": "alin23: Brilliant! So much faster and seamless than VNC. Already helped me two times today. This is the first time I discover an app through a Youtube video recommendation. I was watching The Rest Is Science when this 1 minute video appeared on the right side with 230k views about a macOS app?? It got me curious for sure. Claude got really good at making demo videos with Hyperframes apparently. Just did my own this week f...\ngumby: Apple supports this already on the ipad by making the ipad another screen for your mac (I think it’s called sidecar?) and still use pencil, mouse, keyboard etc. Iphone is novel though, but does a pencil work?\nSurac: Is a windows support planed? Seeing a windows window on iPad and control it with touch\\pen",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "34",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=10,practical_tech=7,tools_agents=10,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 10,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 10,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "github.com"
-      ],
-      "detail_slug": "1e10082e27a7bf8a669b3be679cbc7fb6eb70824",
-      "is_english_source": true,
-      "sent_at": "2026-10-16T04:41:36.120143+00:00"
     }
   ],
   "topic_digests": {
