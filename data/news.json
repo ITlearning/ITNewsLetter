@@ -1,6 +1,586 @@
 {
   "items": [
     {
+      "id": "b1d5d6c6f007bea27665c94238ffdb0850d6ea7f",
+      "title_hash": "30bd02bdaae2ec1cef0f3a9a3261124721b38b5a",
+      "source": "GeekNews",
+      "title": "S-Transistors, 그래핀 트랜지스터 파일럿 라인 웨이퍼 수율 99.86% 발표",
+      "link": "https://news.hada.io/topic?id=38924&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-13T19:40:21+00:00",
+      "summary": "S-Transistors가 150mm 웨이퍼에 제조한 그래핀 기반 조셉슨 전계효과 트랜지스터(JoFET) 2,178개 중 2,175개가 상온 전기 검사를 통과함 99.86% 수율 은 상온 웨이퍼 프로빙 결과로, 밀리켈빈 온도에서 초전도 특성을 검증한 결과는 아님 CMOS 호환 공정 으로 제조한 초전도 트랜지스터로, 표준 CMOS 수준의 게이트 전압으로 동작을 조절할 수 있도록 설계됨 희석냉동기 내부에서 저전력 스위칭, 다중화, 신호 라우팅을 수행해 큐비트 수 확장을 제한하는 동축 케이블 배선 병목 을 줄이는 것이 목표임 웨이퍼 전체에서 균일한 소자 특성 을 …",
+      "fetched_at": "2026-12-13T21:00:22.967158+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "58",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=13,practical_tech=0,tools_agents=4,strategy_insight=13,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 13,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 13,
+          "strong_hits": [
+            "신호",
+            "병목"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "신호",
+        "병목"
+      ],
+      "detail_slug": "b1d5d6c6f007bea27665c94238ffdb0850d6ea7f",
+      "is_english_source": false,
+      "sent_at": "2026-12-13T21:01:08.849251+00:00"
+    },
+    {
+      "id": "163fec3c24a70ed616353f18c25b6fa44602aa8c",
+      "title_hash": "54ad0b4c534a5e6606cacdc5c9dc1d1058eb58c4",
+      "source": "GeekNews",
+      "title": "realloc보다 나은 방법이 있다",
+      "link": "https://news.hada.io/topic?id=38926&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-13T20:02:12+00:00",
+      "summary": "realloc 처럼 메모리를 옮길 때 데이터까지 복사하는 대신, 제자리 크기 조절만 시도하는 API 를 두면 실패 시 처리 방식을 호출자가 선택할 수 있음 해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 realloc 의 불필요한 메모리 복사 를 피할 수 있음 제자리 확장에 성공하면 기존 포인터의 유효성 을 보장할 수 있어, 단순 복사로 옮길 수 없는 C++ 객체에도 이 최적화를 적용할 수 있음 Windows, mimalloc, jemalloc, Zig는 이미 비슷한 기능을 제공하지만 C 표준과 POSIX , Rust의 Allocator API에는 아 …",
+      "fetched_at": "2026-12-13T21:00:22.967158+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "55",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=10,practical_tech=10,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 10,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 10,
+          "strong_hits": [
+            "rust",
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust",
+        "api"
+      ],
+      "detail_slug": "163fec3c24a70ed616353f18c25b6fa44602aa8c",
+      "is_english_source": false,
+      "sent_at": "2026-12-13T21:01:08.849251+00:00"
+    },
+    {
+      "id": "3f3a34e17d3663e1816cab89aa2407cbcf4ebeec",
+      "title_hash": "d880415873e5bc6c28b151078be957ed9d0adf34",
+      "source": "GeekNews",
+      "title": "오래된 Echo Dot에 말을 걸어 고향을 144km² 규모의 오픈 월드로 만들었다",
+      "link": "https://news.hada.io/topic?id=38919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-13T18:43:08+00:00",
+      "summary": "게임이나 3D 모델을 만들어 본 적 없는 개발자가 폴란드의 고향 마을을 3주 만에 144km² 규모의 3D 게임 으로 구현해 체코 국경 너머까지 탐험할 수 있게 함 10년 된 Echo Dot과 Mac Studio를 연결한 음성 비서 Jarvis 로 게임 대부분을 제작했으며, OpenClaw가 대화를 관리하고 Codex가 구현을 맡음 OpenStreetMap과 라이다 데이터 를 결합하고 Blender와 Three.js로 3D 세계를 구현했으며, 지도에 없는 시설은 공공 조달 포털에서 설계도까지 찾아 반영함 GPT-6.2 Astra 가 Chrome에서 수 시간씩 자율적으로 게임을 테스트하고 건물을 수정 …",
+      "fetched_at": "2026-12-13T21:00:22.967158+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "codex"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "codex"
+      ],
+      "detail_slug": "3f3a34e17d3663e1816cab89aa2407cbcf4ebeec",
+      "is_english_source": false,
+      "sent_at": "2026-12-13T21:01:08.849251+00:00"
+    },
+    {
+      "id": "2bc8a332df8591765278e7af7cb3f3abeaeaa89f",
+      "title_hash": "b69dabad50fafe4556164f9c5a08019924b3ab2a",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "link": "https://news.ycombinator.com/item?id=50876124",
+      "published_at": "2026-12-13T13:22:22+00:00",
+      "summary": "HN story type: story HN points: 98 HN comments: 154 HN post text: For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint HN top comments: justAnotherHero: Signals and Threads from Jane Street. I listened to the episode they did with Will Wilson from Antithesis and this resulted in me doing a deep dive on FoundationDB, what antithesis is doing today property testing, deterministic simulation testing and all that fun stuff. I've had dreams of working on a team like fdb, today's antithesis and jane street due to that one episode alone. The rest of the episodes are usua... samhclark: I discovered and have really enjoyed Volts[1] this year. It's been really refreshing to hear about what's actually happening with the clean energy transition. A few that stand out to me from this last year are the episode about Greenlight America [2], the one about Zero Homes [3], and the interview with Jane Flegal about the IRA/national policy [4]. Found this podcast maybe halfway through the year? and it ended u... dmschulman: Maybe I'm late to the party but my favorite discovery this year was Darknet Diaries, great storytelling that reminds me of Search Engine but deeper on a technical/geek level. And the host is a security researcher so I feel I can trust the perspective. As someone who grew up with 80s/90s hacker culture it has been both nostalgic and informative. I'm also a long time listener of Panic World, which has grown and chan...",
+      "fetched_at": "2026-12-13T21:00:22.967158+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50876124",
+      "hn_story_type": "story",
+      "hn_points": "98",
+      "hn_comments_count": "154",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50876124",
+      "hn_item_text": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
+      "hn_comment_preview": "justAnotherHero: Signals and Threads from Jane Street. I listened to the episode they did with Will Wilson from Antithesis and this resulted in me doing a deep dive on FoundationDB, what antithesis is doing today property testing, deterministic simulation testing and all that fun stuff. I've had dreams of working on a team like fdb, today's antithesis and jane street due to that one episode alone. The rest of the episodes are usua...\nsamhclark: I discovered and have really enjoyed Volts[1] this year. It's been really refreshing to hear about what's actually happening with the clean energy transition. A few that stand out to me from this last year are the episode about Greenlight America [2], the one about Zero Homes [3], and the interview with Jane Flegal about the IRA/national policy [4]. Found this podcast maybe halfway through the year? and it ended u...\ndmschulman: Maybe I'm late to the party but my favorite discovery this year was Darknet Diaries, great storytelling that reminds me of Search Engine but deeper on a technical/geek level. And the host is a security researcher so I feel I can trust the perspective. As someone who grew up with 80s/90s hacker culture it has been...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "42",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=18,practical_tech=18,tools_agents=-2,strategy_insight=16,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 18,
+        "tools_agents": -2,
+        "strategy_insight": 16,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 18,
+          "strong_hits": [
+            "security",
+            "rust"
+          ],
+          "support_hits": [
+            "deep dive",
+            "testing"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": -2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 16,
+          "strong_hits": [
+            "signal",
+            "trust"
+          ],
+          "support_hits": [
+            "perspective",
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "market"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "security",
+        "rust",
+        "deep dive",
+        "testing"
+      ],
+      "detail_slug": "2bc8a332df8591765278e7af7cb3f3abeaeaa89f",
+      "is_english_source": true,
+      "sent_at": "2026-12-13T21:01:08.849251+00:00"
+    },
+    {
+      "id": "43e9f3229d133ec44f4b15e79bc3f24edfd3b7ff",
+      "title_hash": "36aff615a5611507ae169867dcbdac3cce44caa2",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50880426",
+      "published_at": "2026-12-13T19:58:37+00:00",
+      "summary": "HN story type: story HN points: 42 HN comments: 93 HN post text: What are you working on? What have you been curious about lately? HN top comments: 120bits: AI diagnosis for motorcycles. I ride motorcycles and I have been using this myself for guidance and diagnosis. I had my Ducati Panigale V2 battery issue for over 4 weeks. I had tried Claude and few other AI tools and it did narrow down the few things, but wasn't going anywhere. Even the dealer replaced the battery 3 times and it died within days. I spent some time on this and top 3 issues that agent reported was t... davecrob2: I've been playing around with on-device AI. I built a personal app to collect family medical history via voice prompts, build the family tree, and then flag conditions to share with your doctor. For example, if your parent or grand parent had heart disease at a young age, that is something worth sharing with your doctor. Some families aren't great at sharing this info with the rest of the family and I think it's a... Ghaith-Ayadi: MyDay ( https://trymyday.com/ ). it's like a step counter, but for your time. the entire 24 hours on one timeline (work by project, play, people, sleep, workouts, even your TV) from your Mac, iPhone and Apple Health, without you manually tracking time. No AI, no account, everything stays on your devices. Free and MIT. Inspired by the gamification work of headspace and my own personal journey with ADHD, I want to h...",
+      "fetched_at": "2026-12-13T21:00:22.967158+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50880426",
+      "hn_story_type": "story",
+      "hn_points": "42",
+      "hn_comments_count": "93",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50880426",
+      "hn_item_text": "What are you working on? What have you been curious about lately?",
+      "hn_comment_preview": "120bits: AI diagnosis for motorcycles. I ride motorcycles and I have been using this myself for guidance and diagnosis. I had my Ducati Panigale V2 battery issue for over 4 weeks. I had tried Claude and few other AI tools and it did narrow down the few things, but wasn't going anywhere. Even the dealer replaced the battery 3 times and it died within days. I spent some time on this and top 3 issues that agent reported was t...\ndavecrob2: I've been playing around with on-device AI. I built a personal app to collect family medical history via voice prompts, build the family tree, and then flag conditions to share with your doctor. For example, if your parent or grand parent had heart disease at a young age, that is something worth sharing with your doctor. Some families aren't great at sharing this info with the rest of the family and I think it's a...\nGhaith-Ayadi: MyDay ( https://trymyday.com/ ). it's like a step counter, but for your time. the entire 24 hours on one timeline (work by project, play, people, sleep, workouts, even your TV) from your Mac, iPhone and Apple Health, without you manually tracking time. No AI, no account, everything stays on your devices. Free and MIT. I...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "37",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=13,practical_tech=4,tools_agents=13,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 13,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 13,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [
+            "prompt",
+            "agent",
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "prompt",
+        "agent",
+        "tool"
+      ],
+      "detail_slug": "43e9f3229d133ec44f4b15e79bc3f24edfd3b7ff",
+      "is_english_source": true,
+      "sent_at": "2026-12-13T21:01:08.849251+00:00"
+    },
+    {
+      "id": "f5cfa22e7c18a07fd31781da8c13f7a026ce31ee",
+      "title_hash": "942481ba99971b75ff49f121879d91b53436ff3c",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "published_at": "2026-12-13T15:46:35+00:00",
+      "summary": "HN story type: story HN points: 92 HN comments: 51 HN top comments: Arch485: So I won't say that Rust couldn't improve. It certainly can. But is it really a big deal if it stagnates? It's a perfectly functional language. It does what it's supposed to. If Rust never gets any new features, it still works just as well. So why is it a big problem if it stagnates? Requiring languages to progress and add new features is how we got C++. We don't need another one. I think C is a great example of a... dboon: Rust's monoculture is its greatest strength! I won't make any claims about the leadership or stagnation at the top, because I don't know enough about it, but the unfortunate truth of what I think the author is proposing (another Rust compiler or ecosystem) is that as soon as this happens, you are no longer a monoculture, and you have lost a lot of what makes Rust special. I don't mean to say you should be satisfie... weinzierl: Guido van Rossum once was asked, when in his opinion Python had its breakthrough moment. He answered that it never had and that it just grew slowly but steadily. I always wished the same for Rust. End of the 90s I read Bjarne Stroustrup's \"The C++ Programming Language\" and I found it a book full of good and well-balanced ideas. In the two decades that followed everything went down the drain with C++ adding everyth...",
+      "fetched_at": "2026-12-13T21:00:22.967158+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50877748",
+      "hn_story_type": "story",
+      "hn_points": "92",
+      "hn_comments_count": "51",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50877748",
+      "hn_item_text": "",
+      "hn_comment_preview": "Arch485: So I won't say that Rust couldn't improve. It certainly can. But is it really a big deal if it stagnates? It's a perfectly functional language. It does what it's supposed to. If Rust never gets any new features, it still works just as well. So why is it a big problem if it stagnates? Requiring languages to progress and add new features is how we got C++. We don't need another one. I think C is a great example of a...\ndboon: Rust's monoculture is its greatest strength! I won't make any claims about the leadership or stagnation at the top, because I don't know enough about it, but the unfortunate truth of what I think the author is proposing (another Rust compiler or ecosystem) is that as soon as this happens, you are no longer a monoculture, and you have lost a lot of what makes Rust special. I don't mean to say you should be satisfie...\nweinzierl: Guido van Rossum once was asked, when in his opinion Python had its breakthrough moment. He answered that it never had and that it just grew slowly but steadily. I always wished the same for Rust. End of the 90s I read Bjarne Stroustrup's \"The C++ Programming Language\" and I found it a book full of good and well-balanced ideas...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=7,strategy_insight=4,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 7,
+        "strategy_insight": 4,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "compiler",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "compiler"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "compiler",
+        "rust"
+      ],
+      "detail_slug": "f5cfa22e7c18a07fd31781da8c13f7a026ce31ee",
+      "is_english_source": true,
+      "sent_at": "2026-12-13T21:01:08.849251+00:00"
+    },
+    {
+      "id": "e8231866d405e79bf03b7ef50b3481f1cd4146dd",
+      "title_hash": "a244f0ff9af4bb82fdbc844accebc9a53023bcc9",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
+      "published_at": "2026-12-13T19:39:58+00:00",
+      "summary": "HN story type: story HN points: 77 HN comments: 22 HN top comments: rafaelmn: > own engineering ability combined with modern LLMs have allowed us to thoroughly understand the GPU to remove performance bottlenecks, ultimately resulting in a driver that is well tailored to the exact hardware characteristics of Apple Silicon. This includes a fully rewritten GPU kernel driver that is substantially faster (we’ve seen over double the performance) of the one we originally shipped. In the past I wo... yewenjie: Nothing would make me happier than being able to run NixOS with full feature support on a latest generation macbook. OsrsNeedsf2P: Does anyone actually daily drive one of these vibe coded driver OSes on an M4/5? How is it?",
+      "fetched_at": "2026-12-13T21:00:22.967158+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50880229",
+      "hn_story_type": "story",
+      "hn_points": "77",
+      "hn_comments_count": "22",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50880229",
+      "hn_item_text": "",
+      "hn_comment_preview": "rafaelmn: > own engineering ability combined with modern LLMs have allowed us to thoroughly understand the GPU to remove performance bottlenecks, ultimately resulting in a driver that is well tailored to the exact hardware characteristics of Apple Silicon. This includes a fully rewritten GPU kernel driver that is substantially faster (we’ve seen over double the performance) of the one we originally shipped. In the past I wo...\nyewenjie: Nothing would make me happier than being able to run NixOS with full feature support on a latest generation macbook.\nOsrsNeedsf2P: Does anyone actually daily drive one of these vibe coded driver OSes on an M4/5? How is it?",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "34",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=10,practical_tech=9,tools_agents=7,strategy_insight=7,industry_business=10",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 7,
+        "industry_business": 10
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "performance"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "bottleneck"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 10,
+          "strong_hits": [
+            "release",
+            "launch"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "release",
+        "launch"
+      ],
+      "detail_slug": "e8231866d405e79bf03b7ef50b3481f1cd4146dd",
+      "is_english_source": true,
+      "sent_at": "2026-12-13T21:01:08.849251+00:00"
+    },
+    {
       "id": "5b8a6ddb37127887262c9ee0fb0eca138a43bf75",
       "title_hash": "a669b40cf25d45e3abcfc370a1f2b3cb253edb42",
       "source": "GeekNews",
@@ -165216,595 +165796,6 @@
       "detail_slug": "a0e5cc16f6d813f6de17b90c19a13e4514bcad89",
       "is_english_source": true,
       "sent_at": "2026-10-17T13:55:11.472305+00:00"
-    },
-    {
-      "id": "50d5aaf1308908c3ccfcf5939f1d468a3bd8a252",
-      "title_hash": "e367ba418f28634d4a6a31c65bddcc0a2897da64",
-      "source": "GeekNews",
-      "title": "메모리 벤치마크 점수 믿어도 되나",
-      "link": "https://news.hada.io/topic?id=35516",
-      "published_at": "2026-10-17T05:15:58+00:00",
-      "summary": "에이전트 기억 벤치마크(LoCoMo, LongMemEval 등)의 점수를 그대로 믿기 어려운 이유를 정리한 글 같은 제품의 LoCoMo 점수가 누가 쟀느냐에 따라 58.44~94.7로 변동이 큼 LoCoMo 정답지 1,540개를 대화 원문과 대조하니 약 7%가 틀렸거나 모호 같은 답이라도 채점 프롬프트만 바꾸...",
-      "fetched_at": "2026-10-17T09:44:09.703267+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "56",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=11,practical_tech=0,tools_agents=11,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 11,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 11,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [
-            "프롬프트"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트",
-        "프롬프트"
-      ],
-      "detail_slug": "50d5aaf1308908c3ccfcf5939f1d468a3bd8a252",
-      "is_english_source": false,
-      "sent_at": "2026-10-17T09:46:42.241838+00:00"
-    },
-    {
-      "id": "8a872f672be7cdb016ee348b54871ca5875d342b",
-      "title_hash": "a0145cb8119c0506662eed8a8312fd6731ebe485",
-      "source": "GeekNews",
-      "title": "Linus Torvalds “AI 사용을 금지하지 않겠다. 자신이 하는 일을 이해해야 한다”",
-      "link": "https://news.hada.io/topic?id=35504",
-      "published_at": "2026-10-17T00:05:43+00:00",
-      "summary": "Linus Torvalds가 Linux 커널 기여에서 특정 작업에 AI 사용을 금지하는 규칙을 만들지 않겠다고 밝힘 . 기여자의 역량을 도구 사용 여부로 판단하는 접근에 강하게 반발 기여자에게 기대하는 것은 최선을 다하고 자신이 하는 일을 이해하는 것 . 어떤 도구를 사용하...",
-      "fetched_at": "2026-10-17T09:44:09.703267+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "판단"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "판단"
-      ],
-      "detail_slug": "8a872f672be7cdb016ee348b54871ca5875d342b",
-      "is_english_source": false,
-      "sent_at": "2026-10-17T09:46:42.241838+00:00"
-    },
-    {
-      "id": "c751edafc40d8029fdc11dc38aeedd48fef7761d",
-      "title_hash": "ae195955f039ee8251f6f6f8730ef389a2de0f6e",
-      "source": "GeekNews",
-      "title": "iroh 1.0까지의 여정 - IPFS 구현에서 공개 키 기반 연결 라이브러리로",
-      "link": "https://news.hada.io/topic?id=35506",
-      "published_at": "2026-10-17T00:08:43+00:00",
-      "summary": "공개 키만으로 상대를 지정해 인증되고 암호화된 연결을 만드는 Rust 라이브러리 iroh 가 4년간의 개발 끝에 1.0 출시. 여러 차례 방향을 바꾸며 핵심 연결 기능에 집중 처음에는 모바일 기기를 위한 IPFS 구현 이었지만, Delta Chat의 채팅 기록 전송조차 성능과 의...",
-      "fetched_at": "2026-10-17T09:44:09.703267+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "52",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 4,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "rust"
-          ],
-          "support_hits": [
-            "성능"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "rust",
-        "성능"
-      ],
-      "detail_slug": "c751edafc40d8029fdc11dc38aeedd48fef7761d",
-      "is_english_source": false,
-      "sent_at": "2026-10-17T09:46:42.241838+00:00"
-    },
-    {
-      "id": "bd61953806e3917c1885a041283420e1e8d28e9c",
-      "title_hash": "b6063fa678a60a5edbb97168f6da502c63ce2e6a",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
-      "link": "https://llmspeed.dev/",
-      "published_at": "2026-10-17T04:36:53+00:00",
-      "summary": "HN story type: story HN points: 70 HN comments: 27 HN top comments: lopotubez: I feel like these types of benchmarks mostly test what the mainstream tells you is possible and or works. You rarely get to hear the different implementations of inference engines, different types of setups (e.g. hybrid ones or older hardware) and their pros and cons. Also it seems these were tested with very minimal token usage. Currently on my 9 year old laptop with a GTX 1070 Max-Q 8GB vram, 16 gb ddr4 ram and... hizlikovboy27: around this time, i was thinking about running a local LLM for the company i work for. i'm trying to figure out what kind of hardware i'd need and what level of performance i could expect. i tried a few things on your website but how much do the results reflect real world usage? in my use case, the model might need to analyze a given task first then generate and execute a database query and finally send the result... pinkpall: Cool idea but I'd like to also be able to set a custom value of tok/s, ignoring all the other options",
-      "fetched_at": "2026-10-17T09:44:09.703267+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50127979",
-      "hn_story_type": "story",
-      "hn_points": "70",
-      "hn_comments_count": "27",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50127979",
-      "hn_item_text": "",
-      "hn_comment_preview": "lopotubez: I feel like these types of benchmarks mostly test what the mainstream tells you is possible and or works. You rarely get to hear the different implementations of inference engines, different types of setups (e.g. hybrid ones or older hardware) and their pros and cons. Also it seems these were tested with very minimal token usage. Currently on my 9 year old laptop with a GTX 1070 Max-Q 8GB vram, 16 gb ddr4 ram and...\nhizlikovboy27: around this time, i was thinking about running a local LLM for the company i work for. i'm trying to figure out what kind of hardware i'd need and what level of performance i could expect. i tried a few things on your website but how much do the results reflect real world usage? in my use case, the model might need to analyze a given task first then generate and execute a database query and finally send the result...\npinkpall: Cool idea but I'd like to also be able to set a custom value of tok/s, ignoring all the other options",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "69",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=45,practical_tech=45,tools_agents=16,strategy_insight=2,industry_business=-2",
-      "slot_scores": {
-        "practical_tech": 45,
-        "tools_agents": 16,
-        "strategy_insight": 2,
-        "industry_business": -2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 45,
-          "strong_hits": [
-            "performance",
-            "benchmark",
-            "inference",
-            "database",
-            "show hn"
-          ],
-          "support_hits": [
-            "implementation",
-            "query"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "database + performance",
-            "local + run"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 16,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "setup",
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [
-            "company"
-          ],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "performance",
-        "benchmark",
-        "inference",
-        "database",
-        "show hn",
-        "implementation",
-        "query",
-        "database + performance",
-        "local + run"
-      ],
-      "detail_slug": "bd61953806e3917c1885a041283420e1e8d28e9c",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T09:46:42.241838+00:00"
-    },
-    {
-      "id": "6bbe3e0a3654832be9020df9cf053e43641c9528",
-      "title_hash": "02764556c1436eece89a395d70baf24515eaa02c",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "DeepSeek-v4.1-Flash-1017",
-      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "published_at": "2026-10-17T08:21:25+00:00",
-      "summary": "HN story type: story HN points: 116 HN comments: 42 HN top comments: risphere: It's better than GLM 5.3 and Kimi K3 and way cheaper. ytxm: It passed my threshold for not caring to try new models back with DS4, I use it for literally everything. Announcements of new models in the series always feel curious, because it doesn't really feel like there's much left to fix that would improve on what's already there for any task I know of. It's a bit like obsessing over patch releases of some software after a major upgrade already solved the original problem... pmxi: Hilarious sentence: \"DeepSeek-V4.1-Flash-1017 is a minor update to DeepSeek-V4.1-Flash, delivering substantial improvements across reasoning, coding, agentic tasks, and visual benchmarks.\" (emphasis mine)",
-      "fetched_at": "2026-10-17T09:44:09.703267+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50129045",
-      "hn_story_type": "story",
-      "hn_points": "116",
-      "hn_comments_count": "42",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50129045",
-      "hn_item_text": "",
-      "hn_comment_preview": "risphere: It's better than GLM 5.3 and Kimi K3 and way cheaper.\nytxm: It passed my threshold for not caring to try new models back with DS4, I use it for literally everything. Announcements of new models in the series always feel curious, because it doesn't really feel like there's much left to fix that would improve on what's already there for any task I know of. It's a bit like obsessing over patch releases of some software after a major upgrade already solved the original problem...\npmxi: Hilarious sentence: \"DeepSeek-V4.1-Flash-1017 is a minor update to DeepSeek-V4.1-Flash, delivering substantial improvements across reasoning, coding, agentic tasks, and visual benchmarks.\" (emphasis mine)",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "39",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=15,practical_tech=9,tools_agents=15,strategy_insight=2,industry_business=1",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 15,
-        "strategy_insight": 2,
-        "industry_business": 1
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "benchmark"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 15,
-          "strong_hits": [
-            "agentic"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 1,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "agentic",
-        "agent",
-        "ai + coding"
-      ],
-      "detail_slug": "6bbe3e0a3654832be9020df9cf053e43641c9528",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T09:46:42.241838+00:00"
-    },
-    {
-      "id": "17a59a36f65ccb228ac5dd65ea345ff07683e137",
-      "title_hash": "d348e2b68c056560b5189c2b821d1f82e92a4934",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Claude reveals ECDSA curve origins",
-      "link": "https://www.anthropic.com/research/ecdsa-curve-origins",
-      "published_at": "2026-10-16T18:55:59+00:00",
-      "summary": "HN story type: story HN points: 868 HN comments: 323 HN post text: https://words.filippo.io/seeds-solved/ HN top comments: fidotron: While this confirms the method of production it doesn't say anything about their selection, especially since they were, apparently, generated over a period of months. Specifically you cannot see those candidates that were generated and discarded. \"It is still conceivable that these curves were selected to have a specific property in principle by searching over timestamps to the random number generator.\" Yes. \"Howe... JumpCrisscross: “In under half an hour, Claude discovered the origins of the NIST P-192, P-224, P-256, P-384 and P-521 seeds. None of them were the results of any hash algorithm at all, but rather the output of the C library’s lrand48 random-number generator, seeded with a Unix timestamp!” Gorgeous. I wonder if the NSA employee who did this suffered a head injury or has been quietly giggling to themselves for the last quarter cen... tptacek: This is devastating news... for an entire generation of NIST cryptography conspiracy theories.",
-      "fetched_at": "2026-10-17T09:44:09.703267+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50122800",
-      "hn_story_type": "story",
-      "hn_points": "868",
-      "hn_comments_count": "323",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50122800",
-      "hn_item_text": "https://words.filippo.io/seeds-solved/",
-      "hn_comment_preview": "fidotron: While this confirms the method of production it doesn't say anything about their selection, especially since they were, apparently, generated over a period of months. Specifically you cannot see those candidates that were generated and discarded. \"It is still conceivable that these curves were selected to have a specific property in principle by searching over timestamps to the random number generator.\" Yes. \"Howe...\nJumpCrisscross: “In under half an hour, Claude discovered the origins of the NIST P-192, P-224, P-256, P-384 and P-521 seeds. None of them were the results of any hash algorithm at all, but rather the output of the C library’s lrand48 random-number generator, seeded with a Unix timestamp!” Gorgeous. I wonder if the NSA employee who did this suffered a head injury or has been quietly giggling to themselves for the last quarter cen...\ntptacek: This is devastating news... for an entire generation of NIST cryptography conspiracy theories.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "35",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=11,practical_tech=11,tools_agents=2,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 11,
-        "tools_agents": 2,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 11,
-          "strong_hits": [
-            "production"
-          ],
-          "support_hits": [
-            "library"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "production",
-        "library"
-      ],
-      "detail_slug": "17a59a36f65ccb228ac5dd65ea345ff07683e137",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T09:46:42.241838+00:00"
-    },
-    {
-      "id": "e21b4ef4fd205ace10122531e9119be03940dc94",
-      "title_hash": "5397eda3a6cb04f71ccdc2840742c05d52bafd4f",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "JPEG XL vs. AVIF for web use-cases",
-      "link": "https://jakearchibald.com/2026/jpeg-xl-vs-avif/",
-      "published_at": "2026-10-16T16:12:02+00:00",
-      "summary": "HN story type: story HN points: 257 HN comments: 182 HN top comments: yhjc2692: > libjxl's maximum effort is very slow. It produces files 2–7% smaller than its default for photos, and ~25% smaller for the screenshot and illustration, but takes 9–46 seconds, which is 50–180x as long as its default. jixel gets the same results in a couple of seconds. libjxl's slow speed at efforts >7 is primarily due to an iterative evaluation-optimization loop of a perceptual error metric called Butteraugli (b... ezst: Having lived through the MP3 era and experienced the many years/decades? that it took for experts across fields to come together and figure out LAME and the bag of parameters that ultimately made it better than most audio formats around it, I would lean towards waiting this one out, and not take any announcement of a \"winner\" as gospel. We've yet to see the codecs mature and refine for some time. I also remember t... linolevan: I think people are really forgetting that JXL's encoders are bad right now. For instance, in TFA Jake presents - The Firefox screenshot w/ lossless JXL at 66.9kB, when with a better encoder you get get it down to like 40.7kB (39% smaller) [1] (or 43kB if you need it to work with jxl-rs [2]) - The cat illustration w/ lossless JXL at 255.3kB, when with a better encoder you can get it down to 178kB (30% smaller) [3]...",
-      "fetched_at": "2026-10-17T09:44:09.703267+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50120224",
-      "hn_story_type": "story",
-      "hn_points": "257",
-      "hn_comments_count": "182",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50120224",
-      "hn_item_text": "",
-      "hn_comment_preview": "yhjc2692: > libjxl's maximum effort is very slow. It produces files 2–7% smaller than its default for photos, and ~25% smaller for the screenshot and illustration, but takes 9–46 seconds, which is 50–180x as long as its default. jixel gets the same results in a couple of seconds. libjxl's slow speed at efforts >7 is primarily due to an iterative evaluation-optimization loop of a perceptual error metric called Butteraugli (b...\nezst: Having lived through the MP3 era and experienced the many years/decades? that it took for experts across fields to come together and figure out LAME and the bag of parameters that ultimately made it better than most audio formats around it, I would lean towards waiting this one out, and not take any announcement of a \"winner\" as gospel. We've yet to see the codecs mature and refine for some time. I also remember t...\nlinolevan: I think people are really forgetting that JXL's encoders are bad right now. For instance, in TFA Jake presents - The Firefox screenshot w/ lossless JXL at 66.9kB, when with a better encoder you get get it down to like 40.7kB (39% smaller) [1] (or 43kB if you need it to work with jxl-rs [2]) - The cat illustration w/ lossless J...",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "29",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=5,practical_tech=0,tools_agents=2,strategy_insight=2,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "valuation"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "valuation"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "valuation"
-      ],
-      "detail_slug": "e21b4ef4fd205ace10122531e9119be03940dc94",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T09:46:42.241838+00:00"
     }
   ],
   "topic_digests": {
