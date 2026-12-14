@@ -1,6 +1,501 @@
 {
   "items": [
     {
+      "id": "c1f229bc24085d61fb11f98775bcfa1d2ad47af5",
+      "title_hash": "187e80cbb43d3d7982e0425b96b378d7e6e38a43",
+      "source": "GeekNews",
+      "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+      "link": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-14T01:10:02+00:00",
+      "summary": "에이전트 하네스의 모든 구성 요소를 플러그인 으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음 하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임 으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함 지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직 도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음 설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하고 …",
+      "fetched_at": "2026-12-14T09:12:43.570407+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "70",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=2,tools_agents=25,strategy_insight=3,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 25,
+        "strategy_insight": 3,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "아키텍처"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 25,
+          "strong_hits": [
+            "claude code",
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "아키텍처"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "codex",
+        "에이전트",
+        "claude + code"
+      ],
+      "detail_slug": "c1f229bc24085d61fb11f98775bcfa1d2ad47af5",
+      "is_english_source": false,
+      "sent_at": "2026-12-14T09:13:27.713308+00:00"
+    },
+    {
+      "id": "38cf659b120f1c332d850702cd5246ca4103184a",
+      "title_hash": "5832c5506aeb38eaed05279474858e2f92287353",
+      "source": "GeekNews",
+      "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+      "link": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-14T07:43:06+00:00",
+      "summary": "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다. 테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있는데 그 한개 때문에 키를 복사하고 UPDATE 문을 다시 쓰는 게 번거로웠습니다. 그래서 GridNib에서는 엑셀처럼 셀을 더블클릭해서 바로 고칠 수 있게 했습니다. 커밋하기 전에 어느 행의 어떤 값이 바뀌는지 한눈에 볼 수 있고, 마음이 바뀌면 롤백할 수 있습니다. PostgreSQL, MySQL, SQLite 등 17개 SQL 엔진에서 연결을 개수 제한 없이 …",
+      "fetched_at": "2026-12-14T09:12:43.570407+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "55",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=10,practical_tech=10,tools_agents=6,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 10,
+        "tools_agents": 6,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 10,
+          "strong_hits": [
+            "postgres",
+            "sql"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "툴"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "postgres",
+        "sql"
+      ],
+      "detail_slug": "38cf659b120f1c332d850702cd5246ca4103184a",
+      "is_english_source": false,
+      "sent_at": "2026-12-14T09:13:27.713308+00:00"
+    },
+    {
+      "id": "a65ccedcaee8427cbb64bd191e506f46de6578f6",
+      "title_hash": "84849a6d82d0b4078aae619ecff826c458082269",
+      "source": "GeekNews",
+      "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
+      "link": "https://news.hada.io/topic?id=38971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-14T05:24:59+00:00",
+      "summary": "Andreessen Horowitz(a16z)는 벤처캐피털 업계가 마케팅을 꺼리던 2009년부터 창업자를 대상으로 투자사 자체를 제품처럼 마케팅 하고, 15년에 걸쳐 사내 미디어 조직을 구축함 펀드 출범 전부터 PR 전문가와 함께 언론 노출을 설계 했으며, 두 공동 창업자가 이미 쌓아둔 명성과 사업 실적이 전략의 신뢰도를 뒷받침함 ‘ 소프트웨어가 세상을 집어삼키고 있다 ’ 같은 에세이는 a16z의 투자 철학을 창업자가 자기 사업의 존재 이유를 설명하는 데 쓸 수 있는 틀로 바꿔놓음 독립 매체 Future의 실패 이후에는 자체 브랜드와 파트너 중심으로 …",
+      "fetched_at": "2026-12-14T09:12:43.570407+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "55",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=10,practical_tech=-8,tools_agents=-4,strategy_insight=9,industry_business=10",
+      "slot_scores": {
+        "practical_tech": -8,
+        "tools_agents": -4,
+        "strategy_insight": 9,
+        "industry_business": 10
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -8,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자",
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자",
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 9,
+          "strong_hits": [
+            "future",
+            "신뢰"
+          ],
+          "support_hits": [
+            "future",
+            "전략"
+          ],
+          "negative_hits": [
+            "투자",
+            "실적"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 10,
+          "strong_hits": [
+            "투자",
+            "실적"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "투자",
+        "실적"
+      ],
+      "detail_slug": "a65ccedcaee8427cbb64bd191e506f46de6578f6",
+      "is_english_source": false,
+      "sent_at": "2026-12-14T09:13:27.713308+00:00"
+    },
+    {
+      "id": "f334b0c7f6771ac94db0b3530e0556a9e7b852c6",
+      "title_hash": "beb9fd39bc5b40f6d294fb30fc19f159f33f20e4",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "link": "https://vurt.org/articles/leaving-canonical/",
+      "published_at": "2026-12-13T23:31:19+00:00",
+      "summary": "HN story type: story HN points: 387 HN comments: 89 HN top comments: ChrisMarshallNY: I wish him luck. I would love to see Africa realize its potential. His story reminds me of Apple's old documentation crew. They were really sharp. Quite a few Ph.Ds. I used to love reading Apple documentation; something I can't say about other companies. lta: It's extremely refreshing to see a post like this about someone leaving not out of spite, but because he's found an even greater path or project. I wish you all the best in your cool new quest! circularfoyers: It's not clear to me if these documentation practices related more to internal docs or public docs (so that I could see them more in practice). But I'm also very curious about the authors views on LLMs writing docs. For example the team I'm in has historically been very bad at documentation, and when I joined (which was before the team's uptake of LLMs) my passion for good documentation drove me to want to change...",
+      "fetched_at": "2026-12-14T09:12:43.570407+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50882876",
+      "hn_story_type": "story",
+      "hn_points": "387",
+      "hn_comments_count": "89",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50882876",
+      "hn_item_text": "",
+      "hn_comment_preview": "ChrisMarshallNY: I wish him luck. I would love to see Africa realize its potential. His story reminds me of Apple's old documentation crew. They were really sharp. Quite a few Ph.Ds. I used to love reading Apple documentation; something I can't say about other companies.\nlta: It's extremely refreshing to see a post like this about someone leaving not out of spite, but because he's found an even greater path or project. I wish you all the best in your cool new quest!\ncircularfoyers: It's not clear to me if these documentation practices related more to internal docs or public docs (so that I could see them more in practice). But I'm also very curious about the authors views on LLMs writing docs. For example the team I'm in has historically been very bad at documentation, and when I joined (which was before the team's uptake of LLMs) my passion for good documentation drove me to want to change...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "open source"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source"
+      ],
+      "detail_slug": "f334b0c7f6771ac94db0b3530e0556a9e7b852c6",
+      "is_english_source": true,
+      "sent_at": "2026-12-14T09:13:27.713308+00:00"
+    },
+    {
+      "id": "eae11624aa84862be5e207b529c3a9f260191795",
+      "title_hash": "9459e1036afa642d35dd15aa2911c74593ed2150",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "link": "https://colo.to/vtv.html",
+      "published_at": "2026-12-14T00:45:48+00:00",
+      "summary": "HN story type: story HN points: 79 HN comments: 12 HN top comments: rob74: Just to clear up any misunderstanding: this is the kind of VR which records a 360° (or wide-angle) shot at a location and then allows you to look around that location on your monitor, similar to what StreetView does - not the meaning of VR more prevalent today where you use a headset to see a 3D image of your virtual environment. But still impressive and interesting from a historical perspective! michaelw: I ran the Surround Video project at Microsoft. I can say a few things. We didn't even start working on this until 1994 and I never heard of this project. The odds are good that they approached some part of Microsoft that didn't care about this. Right after Apple announced QTVR (June 1994) I was tasked by the head of the Multimedia Developer Relations Group (MMDRG) to create any kind of response. Apple had all kind... groby_b: Heh. Very cool to see somebody solved the arbitrary dewarping problem (in 94). I did work on it at the same time, but for perfect 360 fisheye images (since our use case had pre-rendered gfx). Not as cool a solution, though you could have unlimited fun setting up proper pipelining/access patterns for that. I do miss the bitfiddling days back then.",
+      "fetched_at": "2026-12-14T09:12:43.570407+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50883499",
+      "hn_story_type": "story",
+      "hn_points": "79",
+      "hn_comments_count": "12",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50883499",
+      "hn_item_text": "",
+      "hn_comment_preview": "rob74: Just to clear up any misunderstanding: this is the kind of VR which records a 360° (or wide-angle) shot at a location and then allows you to look around that location on your monitor, similar to what StreetView does - not the meaning of VR more prevalent today where you use a headset to see a 3D image of your virtual environment. But still impressive and interesting from a historical perspective!\nmichaelw: I ran the Surround Video project at Microsoft. I can say a few things. We didn't even start working on this until 1994 and I never heard of this project. The odds are good that they approached some part of Microsoft that didn't care about this. Right after Apple announced QTVR (June 1994) I was tasked by the head of the Multimedia Developer Relations Group (MMDRG) to create any kind of response. Apple had all kind...\ngroby_b: Heh. Very cool to see somebody solved the arbitrary dewarping problem (in 94). I did work on it at the same time, but for perfect 360 fisheye images (since our use case had pre-rendered gfx). Not as cool a solution, though you could have unlimited fun setting up proper pipelining/access patterns for that. I do miss the bitfiddling days back then.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "31",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=7,practical_tech=4,tools_agents=7,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 7,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "perspective"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide"
+      ],
+      "detail_slug": "eae11624aa84862be5e207b529c3a9f260191795",
+      "is_english_source": true,
+      "sent_at": "2026-12-14T09:13:27.713308+00:00"
+    },
+    {
+      "id": "dd450464d5d0465898cbd0280b60a160bb2dfcd4",
+      "title_hash": "43807549143654e2130113bcdd67050aec1052de",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "published_at": "2026-12-12T21:18:38+00:00",
+      "summary": "HN story type: story HN points: 587 HN comments: 187 HN top comments: neonihil: Good. HDCP needs to go anyways. It had ZERO effect on stopping piracy. The only thing it achieved is a lot of frustration for paying customers who wanted to play content legally. For example: Have you tried to use netflix in 4K on linux? It was impossible in 2021 when I tried. jsmith99: This is a third party news site, the original is https://news.ycombinator.com/item?id=50846306 maxrev17: This is quality. Their dilemma shows just how stupid this tech is imo.",
+      "fetched_at": "2026-12-14T09:12:43.570407+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50869724",
+      "hn_story_type": "story",
+      "hn_points": "587",
+      "hn_comments_count": "187",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50869724",
+      "hn_item_text": "",
+      "hn_comment_preview": "neonihil: Good. HDCP needs to go anyways. It had ZERO effect on stopping piracy. The only thing it achieved is a lot of frustration for paying customers who wanted to play content legally. For example: Have you tried to use netflix in 4K on linux? It was impossible in 2021 when I tried.\njsmith99: This is a third party news site, the original is https://news.ycombinator.com/item?id=50846306\nmaxrev17: This is quality. Their dilemma shows just how stupid this tech is imo.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=9,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 9,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "ai agent"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "customers"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust"
+      ],
+      "detail_slug": "dd450464d5d0465898cbd0280b60a160bb2dfcd4",
+      "is_english_source": true,
+      "sent_at": "2026-12-14T09:13:27.713308+00:00"
+    },
+    {
       "id": "50d53de4b52aabe7dc84956460e37aa31e77e24c",
       "title_hash": "9a9a2cf759bcb599857a1e6c720fb2a5341a066e",
       "source": "GeekNews",
@@ -165282,501 +165777,6 @@
       ],
       "detail_slug": "6a9679802d679e9fb48be3942a3f7bc951cce0d4",
       "is_english_source": false,
-      "sent_at": "2026-10-17T22:12:56.672488+00:00"
-    },
-    {
-      "id": "929f50c786b08bbd5ea4e19aae56beb2fc1011e5",
-      "title_hash": "ee19e6f03e8fbc3a8bc7e4f35a1a6ace8c5a69be",
-      "source": "GeekNews",
-      "title": "예전의 내 일은 이제 멀게 느껴진다",
-      "link": "https://news.hada.io/topic?id=35541",
-      "published_at": "2026-10-17T18:45:23+00:00",
-      "summary": "한 개발자의 업무가 검색과 코드 복사/붙여넣기 에서 에이전트에 작업을 맡기는 방식으로 바뀌었으며, 최근에는 코드 검토보다 QA와 결과의 제약 조건 을 먼저 생각하는 단계로 이동함 초기 ChatGPT는 익숙하지 않은 Ruby 코드 작성과 Python 컴퓨터 비전 프로젝트를...",
-      "fetched_at": "2026-10-17T22:10:42.215218+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=2,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "929f50c786b08bbd5ea4e19aae56beb2fc1011e5",
-      "is_english_source": false,
-      "sent_at": "2026-10-17T22:12:56.672488+00:00"
-    },
-    {
-      "id": "9a3b80153c340af9c3f2e97da5f26d096e6d8a67",
-      "title_hash": "262715ab2ffcbdd8e33250814df64581b4e0e4b7",
-      "source": "GeekNews",
-      "title": "Linux 7.2 커널 개발 통계",
-      "link": "https://news.hada.io/topic?id=35551",
-      "published_at": "2026-10-17T21:47:04+00:00",
-      "summary": "Linux 7.2에는 병합을 제외한 16,418개 커밋 과 약 60만 줄의 코드가 추가됐으며, 커밋 수 기준 커널 역사상 두 번째로 활발한 개발 주기였음 참여 개발자는 2,652명 , 첫 기여자는 613명 으로 모두 기록을 경신했으며, 소속을 확인할 수 없는 개발자...",
-      "fetched_at": "2026-10-17T22:10:42.215218+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=4,practical_tech=2,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [],
-      "detail_slug": "9a3b80153c340af9c3f2e97da5f26d096e6d8a67",
-      "is_english_source": false,
-      "sent_at": "2026-10-17T22:12:56.672488+00:00"
-    },
-    {
-      "id": "1c4fda55b02d11a776ca6329b0c4cc2a45d1d834",
-      "title_hash": "cf6c46f1321dca63e3f681aed83bb84185ec7d60",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Pele – Mermaid diagrams as themeable SVG",
-      "link": "https://pele.run/",
-      "published_at": "2026-10-17T15:55:09+00:00",
-      "summary": "HN story type: story HN points: 135 HN comments: 15 HN top comments: lukeify: Anytime I try mermaid for anything more complex than a toy diagram I always end up absolutely frustrated by the arcane and topologically poor layout that is produced. Styling seems like a trivial problem by comparison. Imustaskforhelp: Is pele open source? I tried to find the source code of it but I was unable in finding so Edit: found it, https://github.com/obsidianmd/pele Also folks, this is a good reminder to please have a github icon on the top of the page to easily show git/github links if the app is open source, also helps in the fact that I can star your projects and bookmark them more easily :-D nickmain: Does the official Mermaid library still require a full or headless browser environment in order to lay out the SVG? If so, Pele is great news for embedding Mermaid rendering in other places.",
-      "fetched_at": "2026-10-17T22:10:42.215218+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50132193",
-      "hn_story_type": "story",
-      "hn_points": "135",
-      "hn_comments_count": "15",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50132193",
-      "hn_item_text": "",
-      "hn_comment_preview": "lukeify: Anytime I try mermaid for anything more complex than a toy diagram I always end up absolutely frustrated by the arcane and topologically poor layout that is produced. Styling seems like a trivial problem by comparison.\nImustaskforhelp: Is pele open source? I tried to find the source code of it but I was unable in finding so Edit: found it, https://github.com/obsidianmd/pele Also folks, this is a good reminder to please have a github icon on the top of the page to easily show git/github links if the app is open source, also helps in the fact that I can star your projects and bookmark them more easily :-D\nnickmain: Does the official Mermaid library still require a full or headless browser environment in order to lay out the SVG? If so, Pele is great news for embedding Mermaid rendering in other places.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "45",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=21,practical_tech=21,tools_agents=2,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 21,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 21,
-          "strong_hits": [
-            "open source",
-            "embedding",
-            "rust"
-          ],
-          "support_hits": [
-            "library"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "embedding",
-        "rust",
-        "library"
-      ],
-      "detail_slug": "1c4fda55b02d11a776ca6329b0c4cc2a45d1d834",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T22:12:56.672488+00:00"
-    },
-    {
-      "id": "3b48905a388c692cf5093c445b465372807bba48",
-      "title_hash": "7a75994c5653525dbd0718dd6e19e5e8019cc0b6",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Codex is EATING my Mac's disk space",
-      "link": "https://github.com/openai/codex/issues/25921",
-      "published_at": "2026-10-17T17:45:08+00:00",
-      "summary": "HN story type: story HN points: 28 HN comments: 17 HN top comments: piskov: btw there is a storage section in Chatgpt app settings, showing used space on disk and other related stuff glenngillen: I'd been running into a lot of disk pressure on my system from agents running. I discovered two main causes: - my approach to using git worktrees for all work. Not entirely surprising, the duplicated build artifacts in each worktree being the main culprit here. There were some limited gains to be had by just being more efficient with how builds were managed but ultimately I just had to limit the number of concurre... aaronbrethorst: I've been making a lot of use of DaisyDisk over the past year: https://daisydiskapp.com",
-      "fetched_at": "2026-10-17T22:10:42.215218+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50133231",
-      "hn_story_type": "story",
-      "hn_points": "28",
-      "hn_comments_count": "17",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50133231",
-      "hn_item_text": "",
-      "hn_comment_preview": "piskov: btw there is a storage section in Chatgpt app settings, showing used space on disk and other related stuff\nglenngillen: I'd been running into a lot of disk pressure on my system from agents running. I discovered two main causes: - my approach to using git worktrees for all work. Not entirely surprising, the duplicated build artifacts in each worktree being the main culprit here. There were some limited gains to be had by just being more efficient with how builds were managed but ultimately I just had to limit the number of concurre...\naaronbrethorst: I've been making a lot of use of DaisyDisk over the past year: https://daisydiskapp.com",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "41",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=17,practical_tech=12,tools_agents=17,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 12,
-        "tools_agents": 17,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 12,
-          "strong_hits": [
-            "storage"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 17,
-          "strong_hits": [
-            "worktree",
-            "codex"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "worktree",
-        "codex",
-        "agent",
-        "github.com"
-      ],
-      "detail_slug": "3b48905a388c692cf5093c445b465372807bba48",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T22:12:56.672488+00:00"
-    },
-    {
-      "id": "2a32f3fc0e16b663e82a5407f013854cf046f437",
-      "title_hash": "1343c9aff40f10a8b5cca2f10995a9c97ead391f",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Source code of the Estonian online voting system",
-      "link": "https://github.com/valimised/ivxv",
-      "published_at": "2026-10-17T03:18:39+00:00",
-      "summary": "HN story type: story HN points: 114 HN comments: 99 HN top comments: cryptonector: Fully software, even a combo of software and hardware, cannot by itself make elections secure. Think of the Reflections On Trusting Trust problem, the need to verify firmware, etc. You can't ensure that machines _will_ work correctly, but you _can_ verify that they _did_ . To do verify the machines' functioning after the fact you have to do it very soon after closing of the polls, and you have to devise a manual,... kuratkull: I'm Estonian. E-voting is widely accepted and used here. We've been doing it since 2001, and extensivelly (first parliamentary e-voting) since 2007. The fact that it's open source is long known (at least in the IT community) and highly appreciated. There's no inherent doubt about its validity in the local expert and international community. AndroTux: Living in Estonia, I have a hard time deciding how I feel about this voting system. Currently, with people trusting the government, this system is great. I can just cast my vote online, like I do everything else here, and I can be reasonably sure that my vote is counted thanks to the aforementioned trust in the system. But I really fear the day that trust erodes. On the other hand, though, once the trust is gone,...",
-      "fetched_at": "2026-10-17T22:10:42.215218+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50127586",
-      "hn_story_type": "story",
-      "hn_points": "114",
-      "hn_comments_count": "99",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50127586",
-      "hn_item_text": "",
-      "hn_comment_preview": "cryptonector: Fully software, even a combo of software and hardware, cannot by itself make elections secure. Think of the Reflections On Trusting Trust problem, the need to verify firmware, etc. You can't ensure that machines _will_ work correctly, but you _can_ verify that they _did_ . To do verify the machines' functioning after the fact you have to do it very soon after closing of the polls, and you have to devise a manual,...\nkuratkull: I'm Estonian. E-voting is widely accepted and used here. We've been doing it since 2001, and extensivelly (first parliamentary e-voting) since 2007. The fact that it's open source is long known (at least in the IT community) and highly appreciated. There's no inherent doubt about its validity in the local expert and international community.\nAndroTux: Living in Estonia, I have a hard time deciding how I feel about this voting system. Currently, with people trusting the government, this system is great. I can just cast my vote online, like I do everything else here, and I can be reasonably sure that my vote is counted thanks to the aforementioned trust in the system. But I really fear the day that trust erodes. On the other hand, though, once t...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "41",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=17,practical_tech=17,tools_agents=12,strategy_insight=7,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 17,
-        "tools_agents": 12,
-        "strategy_insight": 7,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 17,
-          "strong_hits": [
-            "open source",
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 12,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "trust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "rust",
-        "github.com"
-      ],
-      "detail_slug": "2a32f3fc0e16b663e82a5407f013854cf046f437",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T22:12:56.672488+00:00"
-    },
-    {
-      "id": "3a4573beabe45b75ce9a7835aad9adb20be37c5f",
-      "title_hash": "b6c3eda8af3a14688fb6f9b4eed191f362788f86",
-      "source": "TechCrunch",
-      "title": "Replit makes OpenAI its default over Anthropic, CEO says",
-      "link": "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/",
-      "published_at": "2026-10-17T18:48:08+00:00",
-      "summary": "Over the weekend, Masad clarified that OpenAI would replace Anthropic as its default model provider. Claude will still be available to customers on the platform.",
-      "fetched_at": "2026-10-17T22:10:42.215218+00:00",
-      "source_priority_boost": "6",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "21",
-      "priority_signal": "slot=industry_business,boost=6,slot_score=15,practical_tech=0,tools_agents=5,strategy_insight=0,industry_business=15",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 5,
-        "strategy_insight": 0,
-        "industry_business": 15
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 5,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 15,
-          "strong_hits": [
-            "customers"
-          ],
-          "support_hits": [
-            "platform",
-            "ceo"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "techcrunch.com"
-          ]
-        }
-      },
-      "matched_terms": [
-        "customers",
-        "platform",
-        "ceo",
-        "techcrunch.com"
-      ],
-      "detail_slug": "3a4573beabe45b75ce9a7835aad9adb20be37c5f",
-      "is_english_source": true,
       "sent_at": "2026-10-17T22:12:56.672488+00:00"
     }
   ],
