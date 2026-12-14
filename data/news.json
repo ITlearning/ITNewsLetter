@@ -1,6 +1,507 @@
 {
   "items": [
     {
+      "id": "50d53de4b52aabe7dc84956460e37aa31e77e24c",
+      "title_hash": "9a9a2cf759bcb599857a1e6c720fb2a5341a066e",
+      "source": "GeekNews",
+      "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+      "link": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-14T03:04:16+00:00",
+      "summary": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다. WithHuman 팀에서 개발에 참여한 MLOps Engineer pxxguin 입니다. 데모: https://withhuman.org/try 공식 사이트: https://withhuman.org 문서: https://bobwithhuman.github.io/do …",
+      "fetched_at": "2026-12-14T05:08:34.964461+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "77",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=32,practical_tech=0,tools_agents=32,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 32,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 32,
+          "strong_hits": [
+            "claude code",
+            "cursor",
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "cursor",
+        "codex",
+        "에이전트",
+        "tool",
+        "claude + code"
+      ],
+      "detail_slug": "50d53de4b52aabe7dc84956460e37aa31e77e24c",
+      "is_english_source": false,
+      "sent_at": "2026-12-14T05:09:21.971125+00:00"
+    },
+    {
+      "id": "e581b5ecfa6c1bd818aecc579c86747764a9c88c",
+      "title_hash": "c3628407a393438f5f0c58fcd80c16d330fda198",
+      "source": "GeekNews",
+      "title": "bcachefs - 이제 파일시스템 전체가 Rust로",
+      "link": "https://news.hada.io/topic?id=38942&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-14T00:03:07+00:00",
+      "summary": "bcachefs가 외부에서 가져온 호환 코드(shim)를 제외하고 C 코드를 모두 Rust로 전환 했으며, 전환 후 코드 정리도 대부분 마침 전환과 집중 테스트 과정에서 여러 버그를 발견했으며, Rust의 타입 시스템 덕분에 일부 논리 오류는 코드로 표현하는 것 자체가 불가능해짐 제네릭으로 커널과 FUSE 계층의 중복 코드를 통합하고 있으며, 남은 C 의존성을 제거하면 UEFI, RedoxOS, Asterinas 로의 이식도 훨씬 쉬워질 전망 Rust 라이브러리로 커널 RAID 코드를 대체해 이레이저 코딩의 메모리 점유량 을 대폭 줄이고, 드라이브가 2개 넘게 고장 …",
+      "fetched_at": "2026-12-14T05:08:34.964461+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "57",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=12,practical_tech=12,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 12,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 12,
+          "strong_hits": [
+            "cache",
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "cache",
+        "rust",
+        "코드"
+      ],
+      "detail_slug": "e581b5ecfa6c1bd818aecc579c86747764a9c88c",
+      "is_english_source": false,
+      "sent_at": "2026-12-14T05:09:21.971125+00:00"
+    },
+    {
+      "id": "2f466d8326f0420d1129c337d019308cf3f1cd43",
+      "title_hash": "3c2ecb09737af6ba0f9a9265db9ce2851784c1d9",
+      "source": "GeekNews",
+      "title": "스콧 갤러웨이의 10년간 예측을 돌아보며 - 132개 예측 중 얼마나 맞혔을까?",
+      "link": "https://news.hada.io/topic?id=38948&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-14T00:40:02+00:00",
+      "summary": "스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 132개 예측을 다시 채점한 결과, 적중률은 52% 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73% 인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음 메타버스의 실패, WeWork의 몰락, Facebook의 암호화폐 Libra 실패 등을 예측했지만, 50% 하락을 예상했던 Tesla 주가는 오히려 743% 상승 최근 예측 24개 중 틀린 것은 단 하나였는데, 오히려 예측이 모호해지고 자체 채점이 관대해졌다는 신호 로 …",
+      "fetched_at": "2026-12-14T05:08:34.964461+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=-4,tools_agents=4,strategy_insight=8,industry_business=2",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "주가"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "신호"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "기업"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "신호"
+      ],
+      "detail_slug": "2f466d8326f0420d1129c337d019308cf3f1cd43",
+      "is_english_source": false,
+      "sent_at": "2026-12-14T05:09:21.971125+00:00"
+    },
+    {
+      "id": "019cdc0e9f78c29d359cdf82afa3d47b15334735",
+      "title_hash": "f33c77d4f9f11386e6391fbb04a305eb8a3f0422",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "published_at": "2026-12-13T03:53:26+00:00",
+      "summary": "HN story type: story HN points: 149 HN comments: 104 HN top comments: jasongi: Anything in AGENTS.md, skills, prompts is merely a suggestion. If it is important a rule is not broken, it needs to be enforced through sandbox permissions and deterministic gates in the loop. I don't envy people who work on models or model wrapper features that would be constantly receiving complaints and bug reports about how a non-deterministic thing is acting non-deterministic. guiraldelli: My experience with *Anthropic* models (differently from other companies models) is that they tend to ignore rules often. I would even say they go rogue. I have binding rules that are explicitly ignored, even though that is exactly part of the skill — such as trigger agents. And only Anthropic models output answers in other languages: I often get answers in German for some unknown reason, even though there isn't a... sixhobbits: You're right, that was written as an explicit rule and I ignored it. That's on me. I'll make sure to in future.",
+      "fetched_at": "2026-12-14T05:08:34.964461+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50872677",
+      "hn_story_type": "story",
+      "hn_points": "149",
+      "hn_comments_count": "104",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50872677",
+      "hn_item_text": "",
+      "hn_comment_preview": "jasongi: Anything in AGENTS.md, skills, prompts is merely a suggestion. If it is important a rule is not broken, it needs to be enforced through sandbox permissions and deterministic gates in the loop. I don't envy people who work on models or model wrapper features that would be constantly receiving complaints and bug reports about how a non-deterministic thing is acting non-deterministic.\nguiraldelli: My experience with *Anthropic* models (differently from other companies models) is that they tend to ignore rules often. I would even say they go rogue. I have binding rules that are explicitly ignored, even though that is exactly part of the skill — such as trigger agents. And only Anthropic models output answers in other languages: I often get answers in German for some unknown reason, even though there isn't a...\nsixhobbits: You're right, that was written as an explicit rule and I ignored it. That's on me. I'll make sure to in future.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "41",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=17,practical_tech=9,tools_agents=17,strategy_insight=10,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 17,
+        "strategy_insight": 10,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "sandbox"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 17,
+          "strong_hits": [
+            "sandbox"
+          ],
+          "support_hits": [
+            "prompt",
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "agent + sandbox"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 10,
+          "strong_hits": [],
+          "support_hits": [
+            "future"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "future + work"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "sandbox",
+        "prompt",
+        "agent",
+        "agent + sandbox"
+      ],
+      "detail_slug": "019cdc0e9f78c29d359cdf82afa3d47b15334735",
+      "is_english_source": true,
+      "sent_at": "2026-12-14T05:09:21.971125+00:00"
+    },
+    {
+      "id": "afd98cd5c22aed92b2f05716a470c77522f4221e",
+      "title_hash": "8c7c6777385d9435af98b5073702040443611712",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "link": "https://lasergrid.app/?from=rd-hn2",
+      "published_at": "2026-12-11T15:41:03+00:00",
+      "summary": "HN story type: story HN points: 13 HN comments: 8 HN post text: The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level. If the introduction levels are too slow for you, you can give the daily puzzles a try. The daily puzzles come with 3 modes: - Standard: a puzzle like the chapter levels, but with all mechanics allowed (excluding linked grids) - Speed: a challenge to see how fast you can solve the puzzle. Only a solution with every star stops the timer. See how you compare to other players that day - Hardcore: the laser device starts out disabled, but other pieces can still be rotated. The positions of the lasers are known, but you don’t know which of the four possible directions they're pointing. Only one direction is the correct one and will solve the puzzle with every star. Can you find it? Each chapter takes place in a different world, with its own artwork and music. As you play, you collect runes that will open a portal to the next world, with the goal of r... HN top comments: buildbot: Pretty fun! Mentally feels weirdly a bit like working out a set of steps in chess for a specific piece. jimmygrapes: I am reminded of Laser Light: https://www.playdosgames.com/online/laser-light/ Pixel Painters had a lot of bangers markstock: I think I played something similar in the 1990s: Laser Light. Fun times.",
+      "fetched_at": "2026-12-14T05:08:34.964461+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50854572",
+      "hn_story_type": "story",
+      "hn_points": "13",
+      "hn_comments_count": "8",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50854572",
+      "hn_item_text": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level. If the introduction levels are too slow for you, you can give the daily puzzles a try. The daily puzzles come with 3 modes: - Standard: a puzzle like the chapter levels, but with all mechanics allowed (excluding linked grids) - Speed: a challenge to see how fast you can solve the puzzle. Only a solution with every star stops the timer. See how you compare to other players that day - Hardcore: the laser device starts out disabled, but other pieces can still be rotated. The positions of the lasers are known, but you don’t know which of the four possible directions they're pointing. Only one direction is the correct one and will solve the puzzle with every star. Can you find it? Each chapter takes place in a different world, with its own artwork and music. As you play, you collect runes that will open a portal to the next world, with the goal of r...",
+      "hn_comment_preview": "buildbot: Pretty fun! Mentally feels weirdly a bit like working out a set of steps in chess for a specific piece.\njimmygrapes: I am reminded of Laser Light: https://www.playdosgames.com/online/laser-light/ Pixel Painters had a lot of bangers\nmarkstock: I think I played something similar in the 1990s: Laser Light. Fun times.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "37",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=13,practical_tech=13,tools_agents=7,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 13,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 13,
+          "strong_hits": [
+            "show hn"
+          ],
+          "support_hits": [
+            "how to",
+            "guide"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "show hn",
+        "how to",
+        "guide"
+      ],
+      "detail_slug": "afd98cd5c22aed92b2f05716a470c77522f4221e",
+      "is_english_source": true,
+      "sent_at": "2026-12-14T05:09:21.971125+00:00"
+    },
+    {
+      "id": "a8a6bff3c0546ad729133f92ad288f455377c526",
+      "title_hash": "a8974a62b88db9789003e59d1df892e33f8777dd",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Young viewers are losing interest in AI-made content",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "published_at": "2026-12-14T01:37:28+00:00",
+      "summary": "HN story type: story HN points: 239 HN comments: 249 HN top comments: jjcm: Whenever I see articles on public opinion of AI, the first thing I do is check the dates of research. > The report, surveying 2,000 people over age 13, shows an increase in the number of consumers uninterested in AI-made content from May 2025 to November 2025 . For reference, in May of 2025 this was the state of AI made video: https://x.com/blizaine/status/1912285540273025143 Direction wasn't quite a solved thing,... wiradikusuma: Young? Even I, 40+, can't stand AI-made content. Somehow, if I \"feel\" that the content (text, image, or video) is AI-generated, I'd skip or skim. I think it's cognitive overload, because the content is \"too rich in detail\"? E.g. text is wordy and video is too \"plasticy\" bad_haircut72: I actually dont care that much if the content is purely for entertainment. I think a small team of TV people could use AI to make something great. What I cant stand is how youtube is full of AI generated videos on every conceivable non-fiction topic (eg 3d printing) which are just rehashes of whatever Claude would tell you anyway, but with some AI generated or stock footage spliced in over an AI generated voiceove...",
+      "fetched_at": "2026-12-14T05:08:34.964461+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50883914",
+      "hn_story_type": "story",
+      "hn_points": "239",
+      "hn_comments_count": "249",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50883914",
+      "hn_item_text": "",
+      "hn_comment_preview": "jjcm: Whenever I see articles on public opinion of AI, the first thing I do is check the dates of research. > The report, surveying 2,000 people over age 13, shows an increase in the number of consumers uninterested in AI-made content from May 2025 to November 2025 . For reference, in May of 2025 this was the state of AI made video: https://x.com/blizaine/status/1912285540273025143 Direction wasn't quite a solved thing,...\nwiradikusuma: Young? Even I, 40+, can't stand AI-made content. Somehow, if I \"feel\" that the content (text, image, or video) is AI-generated, I'd skip or skim. I think it's cognitive overload, because the content is \"too rich in detail\"? E.g. text is wordy and video is too \"plasticy\"\nbad_haircut72: I actually dont care that much if the content is purely for entertainment. I think a small team of TV people could use AI to make something great. What I cant stand is how youtube is full of AI generated videos on every conceivable non-fiction topic (eg 3d printing) which are just rehashes of whatever Claude would tell you anyway, but with some AI generated or stock footage spliced in over an AI generated voiceove...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=4,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 4,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "ceo"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "api"
+      ],
+      "detail_slug": "a8a6bff3c0546ad729133f92ad288f455377c526",
+      "is_english_source": true,
+      "sent_at": "2026-12-14T05:09:21.971125+00:00"
+    },
+    {
       "id": "87972626c50e886dac85195fce5d3b01b95d1797",
       "title_hash": "fa519190f793f929bcc4d75617de5cc9114abebb",
       "source": "GeekNews",
@@ -165277,512 +165778,6 @@
       "detail_slug": "3a4573beabe45b75ce9a7835aad9adb20be37c5f",
       "is_english_source": true,
       "sent_at": "2026-10-17T22:12:56.672488+00:00"
-    },
-    {
-      "id": "1fcb389259198d37acb096736c23d3e069108954",
-      "title_hash": "1b53b92e9e8be80283f430d85329d0e9ede50d3f",
-      "source": "GeekNews",
-      "title": "Show GN: 수노(Suno)용 한국어 작사 Claude 스킬 – 부를 수 있는 가사와 Style 입력을 같이 설계",
-      "link": "https://news.hada.io/topic?id=35531",
-      "published_at": "2026-10-17T16:33:01+00:00",
-      "summary": "직접 Suno로 곡을 만들어 유튜브에 올리고 있고(수익도 나고 있습니다), 그 과정에서 이런 실패를 줄이려고 쓰던 작사 규칙을 Claude 에이전트 스킬로 정리해 공개했습니다. Suno로 노래를 만들면 가사는 멀쩡한데 이상하게 들리는 경우가 많습니다. 줄 끝이 랩처럼 몰아치거나, 한 글자를 길게 끌어 늘어지거",
-      "fetched_at": "2026-10-17T18:01:56.491889+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "1fcb389259198d37acb096736c23d3e069108954",
-      "is_english_source": false,
-      "sent_at": "2026-10-17T18:04:09.629859+00:00"
-    },
-    {
-      "id": "7756f937d8f89102cac21e5f699dfb4a6f4ec818",
-      "title_hash": "d8795a458ba5d83c3fbe25f601672518af2415d3",
-      "source": "GeekNews",
-      "title": "고마워요, Deno",
-      "link": "https://news.hada.io/topic?id=35533",
-      "published_at": "2026-10-17T16:43:03+00:00",
-      "summary": "Deno 팀이 Cloudflare에 합류 하며 향후 1년에 걸쳐 런타임 투자를 축소함. 독립 런타임으로서의 확산은 제한적이었지만, Deno가 추진한 기능과 설계는 JavaScript 생태계에 남음 런타임 간 경쟁 은 Node의 변화를 재촉함. 웹 표준 API, 권한 모델, 별도 빌드 없는 T...",
-      "fetched_at": "2026-10-17T18:01:56.491889+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=1,tools_agents=0,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 1,
-        "tools_agents": 0,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 1,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "투자"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "투자"
-      ],
-      "detail_slug": "7756f937d8f89102cac21e5f699dfb4a6f4ec818",
-      "is_english_source": false,
-      "sent_at": "2026-10-17T18:04:09.629859+00:00"
-    },
-    {
-      "id": "296b78ea03abd1581786e44154ce41ef1e53ee08",
-      "title_hash": "d39ecb87617c196138e4c5013eb1a3b53198b5a7",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Linux bugs fixed per release over time: >2× rise since 2026-04",
-      "link": "https://lwn.net/Articles/1088776/",
-      "published_at": "2026-10-17T17:14:12+00:00",
-      "summary": "HN story type: story HN points: 30 HN comments: 4 HN top comments: 05kqhg: The headline is \"Development statistics for the 7.2 kernel\", and the last paragraph is highly LLM critical in contrast with the editorialized headline \"Linux bugs fixed per release over time: >2× rise since 2026-04\", which seems to imply some sort of Mythos bug finding. From the last paragraph: \"The Linux kernel is aimed at production use, not research or experimentation. But there is currently a massive experimen... pelagicAustral: To the surprise of no one. Although, I must recognise that I did not envision a future where Linus embraced AI as frictionless has its been, then again after the inclusion of Rust in the kernel, I probably would've risked some money on it. Matl: While great in theory, the flip side is all the slop patches and PRs that both the kernel and open source in general now has to deal with, often with only agents as responders. It honestly doesn't want to make me open anything for outside contributions anymore.",
-      "fetched_at": "2026-10-17T18:01:56.491889+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50132950",
-      "hn_story_type": "story",
-      "hn_points": "30",
-      "hn_comments_count": "4",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50132950",
-      "hn_item_text": "",
-      "hn_comment_preview": "05kqhg: The headline is \"Development statistics for the 7.2 kernel\", and the last paragraph is highly LLM critical in contrast with the editorialized headline \"Linux bugs fixed per release over time: >2× rise since 2026-04\", which seems to imply some sort of Mythos bug finding. From the last paragraph: \"The Linux kernel is aimed at production use, not research or experimentation. But there is currently a massive experimen...\npelagicAustral: To the surprise of no one. Although, I must recognise that I did not envision a future where Linus embraced AI as frictionless has its been, then again after the inclusion of Rust in the kernel, I probably would've risked some money on it.\nMatl: While great in theory, the flip side is all the slop patches and PRs that both the kernel and open source in general now has to deal with, often with only agents as responders. It honestly doesn't want to make me open anything for outside contributions anymore.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "48",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=24,practical_tech=24,tools_agents=14,strategy_insight=6,industry_business=10",
-      "slot_scores": {
-        "practical_tech": 24,
-        "tools_agents": 14,
-        "strategy_insight": 6,
-        "industry_business": 10
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 24,
-          "strong_hits": [
-            "open source",
-            "production",
-            "rust",
-            "rag"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "research",
-            "future"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 10,
-          "strong_hits": [
-            "release",
-            "deal"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "production",
-        "rust",
-        "rag"
-      ],
-      "detail_slug": "296b78ea03abd1581786e44154ce41ef1e53ee08",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T18:04:09.629859+00:00"
-    },
-    {
-      "id": "6f049bffd1e28df3cc6e9683b2648249972febf3",
-      "title_hash": "ab2d0664b760d75f6442bb416612d8517be3252d",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The Commodore 64 hardware simulator: break chips and pins, see the results",
-      "link": "https://github.com/antirez/c64-hw-simulator",
-      "published_at": "2026-10-15T07:18:14+00:00",
-      "summary": "HN story type: story HN points: 11 HN comments: 1 HN top comments: NikolaNovak: This is awesome! I just got a commodore 64 ultimate last week to play with my son but also nerd out on - the more I use ai at work, the more I miss the pleasure of hand coding and fully owning / understanding a piece of hardware. I wrote my first BASIC program in 35 years last weekend, a version of wordle for his birthday with special birthday cake PETSCII art if his name is entered. I never really geeked put abou...",
-      "fetched_at": "2026-10-17T18:01:56.491889+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50100366",
-      "hn_story_type": "story",
-      "hn_points": "11",
-      "hn_comments_count": "1",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50100366",
-      "hn_item_text": "",
-      "hn_comment_preview": "NikolaNovak: This is awesome! I just got a commodore 64 ultimate last week to play with my son but also nerd out on - the more I use ai at work, the more I miss the pleasure of hand coding and fully owning / understanding a piece of hardware. I wrote my first BASIC program in 35 years last weekend, a version of wordle for his birthday with special birthday cake PETSCII art if his name is entered. I never really geeked put abou...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "35",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=11,practical_tech=7,tools_agents=11,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 11,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 11,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "ai + coding"
-          ],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ai + coding",
-        "github.com"
-      ],
-      "detail_slug": "6f049bffd1e28df3cc6e9683b2648249972febf3",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T18:04:09.629859+00:00"
-    },
-    {
-      "id": "7498f480fcc22a56abd34cc7710f2d8ed3ec9de6",
-      "title_hash": "4e1bae7f786a964de6ba65d687e67798a3244ce1",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Esp32sim – Run ESP32 firmware in the browser",
-      "link": "https://github.com/mikroverk/esp32sim",
-      "published_at": "2026-10-17T13:51:08+00:00",
-      "summary": "HN story type: story HN points: 48 HN comments: 9 HN post text: Hi HN, I’ve been working on esp32sim, an open-source ESP32 emulator that runs in the browser. The fun part of the demo is that there is no ESP32 involved — the firmware is executing in the emulator. The goal is to make ESP32 software easier to experiment with, test and simulate without always needing physical hardware connected. Source: https://github.com/mikroverk/esp32sim I made a short video showing it in action: https://youtu.be/waoWFilTWEc I’m particularly interested in feedback from embedded developers: what would an emulator like this need to support before you’d actually use it for development, testing or CI? HN top comments: raminf: Outstanding! Very cool. On a lot of IoT projects, it's easier to create a \"functional\" software simulator for the hardware part so the mobile and cloud people can get going without having to wait for test hardware. Those simulators work at the level of emulating BLE or WiFi/API commands. Once you have hardware, the simulators are only used in CI/CD testing. Where I can see this coming handy is instead of a \"functi... turbine401: How is this different from Wokwi.com? They’ve been doing for years, and have a large number of microcontrollers emulated. dofm: I actually want to have a play with this sometime. But honestly, these gigantic, poorly-formatted AI-slop paragraphs like the one below this heading… https://github.com/mikroverk/esp32sim#boards-esp32-s3 … are just too much with their dense mix of formatting, brackets, semantic punctuation, command line arguments and part numbers etc. (This one is particularly absurd but it's not the only one). I may be middle-age...",
-      "fetched_at": "2026-10-17T18:01:56.491889+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50131189",
-      "hn_story_type": "story",
-      "hn_points": "48",
-      "hn_comments_count": "9",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50131189",
-      "hn_item_text": "Hi HN, I’ve been working on esp32sim, an open-source ESP32 emulator that runs in the browser. The fun part of the demo is that there is no ESP32 involved — the firmware is executing in the emulator. The goal is to make ESP32 software easier to experiment with, test and simulate without always needing physical hardware connected. Source: https://github.com/mikroverk/esp32sim I made a short video showing it in action: https://youtu.be/waoWFilTWEc I’m particularly interested in feedback from embedded developers: what would an emulator like this need to support before you’d actually use it for development, testing or CI?",
-      "hn_comment_preview": "raminf: Outstanding! Very cool. On a lot of IoT projects, it's easier to create a \"functional\" software simulator for the hardware part so the mobile and cloud people can get going without having to wait for test hardware. Those simulators work at the level of emulating BLE or WiFi/API commands. Once you have hardware, the simulators are only used in CI/CD testing. Where I can see this coming handy is instead of a \"functi...\nturbine401: How is this different from Wokwi.com? They’ve been doing for years, and have a large number of microcontrollers emulated.\ndofm: I actually want to have a play with this sometime. But honestly, these gigantic, poorly-formatted AI-slop paragraphs like the one below this heading… https://github.com/mikroverk/esp32sim#boards-esp32-s3 … are just too much with their dense mix of formatting, brackets, semantic punctuation, command line arguments and part numbers etc. (This one is particularly absurd but it's not the only one). I may be middle-age...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "48",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=24,practical_tech=24,tools_agents=10,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 24,
-        "tools_agents": 10,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 24,
-          "strong_hits": [
-            "show hn",
-            "api",
-            "rag"
-          ],
-          "support_hits": [
-            "testing"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 10,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "show hn",
-        "api",
-        "rag",
-        "testing",
-        "github.com"
-      ],
-      "detail_slug": "7498f480fcc22a56abd34cc7710f2d8ed3ec9de6",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T18:04:09.629859+00:00"
-    },
-    {
-      "id": "db611ff82b6bacaf56371601690c20f0aa856f12",
-      "title_hash": "4db9a4b0b6adc8e9f8c3418fa1de74a30f233ea0",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Artie (YC S23) Is Hiring Enterprise AES and Senior Engineers",
-      "link": "https://www.artie.com/careers",
-      "published_at": "2026-10-17T17:02:50+00:00",
-      "summary": "HN story type: job HN points: 1 HN comments: 0",
-      "fetched_at": "2026-10-17T18:01:56.491889+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50132839",
-      "hn_story_type": "job",
-      "hn_points": "1",
-      "hn_comments_count": "0",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50132839",
-      "hn_item_text": "",
-      "hn_comment_preview": "",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "31",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 2,
-        "strategy_insight": 7,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "career"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "enterprise"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "career"
-      ],
-      "detail_slug": "db611ff82b6bacaf56371601690c20f0aa856f12",
-      "is_english_source": true,
-      "sent_at": "2026-10-17T18:04:09.629859+00:00"
     }
   ],
   "topic_digests": {
