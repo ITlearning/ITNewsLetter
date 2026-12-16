@@ -1,6 +1,518 @@
 {
   "items": [
     {
+      "id": "da25e9013ecb4d866ab5bf283fdbac2c1fd64051",
+      "title_hash": "1a9d4e278d4481f9700c7af2481bad3b33dffbf8",
+      "source": "GeekNews",
+      "title": "Show GN: spring-dev-mcp - Spring Boot의 N+1 쿼리와 설정 출처 조회를 위한 내장형 MCP 스타터",
+      "link": "https://news.hada.io/topic?id=39117&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T14:30:53+00:00",
+      "summary": "로컬에서 실행 중인 Spring Boot 애플리케이션 내부에 MCP 엔드포인트를 내장해, Claude Desktop이나 Gemini CLI 같은 로컬 AI 클라이언트가 API별 SQL 실행 내역과 프로퍼티 최종 적용 출처를 직접 조회할 수 있게 만든 개발 전용 스타터를 직접 개발해 Maven Central( 0.1.0 )에 배포했습니다. 깃을 클론해 포함된 예제 앱( ./gradlew :sample-app:bootRun )을 띄우거나, 기존 프로젝트의 build.gradle 에 developmentOnly 'io.github.wonseokchoi0709:spring-dev-mcp-starter:0.1.0' 을 추가하고 application-local.yml 에 dev.mcp.enabled: true 를 설정한 뒤 http://127.0.0.1:8080/dev-mcp/mcp 를 MCP 클라이언트에 연결해 바로 테스트할 수 있습니다. 만들게 된 배경과 기존 방식과의 차이 …",
+      "fetched_at": "2026-12-16T18:06:07.746628+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "61",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=16,practical_tech=16,tools_agents=14,strategy_insight=3,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 16,
+        "tools_agents": 14,
+        "strategy_insight": 3,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 16,
+          "strong_hits": [
+            "api",
+            "sql"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "mcp",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "api",
+        "sql",
+        "local + run"
+      ],
+      "detail_slug": "da25e9013ecb4d866ab5bf283fdbac2c1fd64051",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T18:06:46.893710+00:00"
+    },
+    {
+      "id": "f8e5a7c297d60b9ffb0b23092feaf63daa4f83be",
+      "title_hash": "a602850d59fe70685fb460e7c27a305098725800",
+      "source": "GeekNews",
+      "title": "Fly.io Sprites 2 - 한 번 설정한 Linux 환경을 AI 에이전트의 작업마다 복제해 사용",
+      "link": "https://news.hada.io/topic?id=39115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T13:38:18+00:00",
+      "summary": "Fly.io가 미리 구성한 Linux 환경을 복제해 AI 에이전트마다 독립적인 작업 공간을 제공할 수 있는 Sprites 2 를 정식 출시 개발 도구와 의존성을 설치한 뒤 체크포인트 하나에서 최대 1만 개의 독립 환경 을 만들어 유지할 수 있으며, 디스크 상태만 복제함 특정 물리 서버에 종속됐던 기존 구조를 개선하기 위해 오케스트레이터와 네트워크 스토리지를 새로 개발함 사용자 지정 컨테이너 이미지, 서비스별 URL, 사설 네트워크 를 지원하며, 별도 CLI 설치 없이 SSH로 관리 가능 사용하지 않을 때는 자동으로 절전 상태에 들어가 저장 비용 …",
+      "fetched_at": "2026-12-16T18:06:07.746628+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "59",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=2,tools_agents=14,strategy_insight=-1,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 14,
+        "strategy_insight": -1,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "컨테이너"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "에이전트",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "컨테이너"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트",
+        "cli"
+      ],
+      "detail_slug": "f8e5a7c297d60b9ffb0b23092feaf63daa4f83be",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T18:06:46.893710+00:00"
+    },
+    {
+      "id": "c4e969fd48d375f073dd1bbd590ad536ff294f77",
+      "title_hash": "b3fa8afbf4664707a94d718a71fe1a2375a3d5f5",
+      "source": "GeekNews",
+      "title": "TRM Labs 보고서: 북한이 2026년 전 세계 암호화폐 탈취액의 83% 차지",
+      "link": "https://news.hada.io/topic?id=39120&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T14:47:31+00:00",
+      "summary": "블록체인 분석 기업 TRM Labs에 따르면 2026년 북한 해커들의 암호화폐 탈취액은 전년의 4배를 넘어 사상 최대인 74억 달러 를 기록함 피해 급증의 주원인은 10월 Binance에서 발생한 63억 6,000만 달러 탈취 사건 으로, FBI는 북한 정부가 지원하는 해커들의 소행으로 판단했으나 북한은 부인함 해커들은 Binance의 온라인 지갑 송금 승인 시스템 을 침해한 것으로 보이며, 탈취 대부분이 20분 만에 이뤄짐 Binance 사건을 제외해도 북한 해커들의 탈취액은 약 10억 5,000만 달러 로, 나머지 전 세계 피해액의 40%를 차지함 해커들이 탈취 자 …",
+      "fetched_at": "2026-12-16T18:06:07.746628+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "기업"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단"
+      ],
+      "detail_slug": "c4e969fd48d375f073dd1bbd590ad536ff294f77",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T18:06:46.893710+00:00"
+    },
+    {
+      "id": "55ebc6e956e715b53b48bdc2bfa8f6d2ad579bc0",
+      "title_hash": "416da948d7e6fd431dd55e3dbeeeb0e139af5666",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "link": "https://github.com/saadkamal/opensky",
+      "published_at": "2026-12-16T15:19:06+00:00",
+      "summary": "HN story type: story HN points: 187 HN comments: 57 HN top comments: jjice: The most interesting part of this to me is the fact it's got 356 commits in like two days that aren't just super small nonsense commits. This is a notable amount of code, from multiple people. I'm not going to read enough of this code to know if it's of good quality, but it's pretty wild we're at the point you can make _something_ at this level this quick with multiple contributors. I'm very curious how projects l... FloatArtifact: As somebody that works with accessibility and leverages speech recognition in their day-to-day workflow through voice commands, this looks very interesting. However, I'm not willing to sell my soul to openAI or any other provider. There needs to be local inference. I'm floored by how fast the open source community is moving. I think we'll have a reasonable competitor in about a year, and it's because we're going t... ricardobeat: Does this have any chance of competing against a model that directly consumes streams of audio and video? They measure \"latency\" in the millisecond range, but that's for transcription, the steps are still sequential. The demos are sped up which doesn't look great.",
+      "fetched_at": "2026-12-16T18:06:07.746628+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50920909",
+      "hn_story_type": "story",
+      "hn_points": "187",
+      "hn_comments_count": "57",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50920909",
+      "hn_item_text": "",
+      "hn_comment_preview": "jjice: The most interesting part of this to me is the fact it's got 356 commits in like two days that aren't just super small nonsense commits. This is a notable amount of code, from multiple people. I'm not going to read enough of this code to know if it's of good quality, but it's pretty wild we're at the point you can make _something_ at this level this quick with multiple contributors. I'm very curious how projects l...\nFloatArtifact: As somebody that works with accessibility and leverages speech recognition in their day-to-day workflow through voice commands, this looks very interesting. However, I'm not willing to sell my soul to openAI or any other provider. There needs to be local inference. I'm floored by how fast the open source community is moving. I think we'll have a reasonable competitor in about a year, and it's because we're going t...\nricardobeat: Does this have any chance of competing against a model that directly consumes streams of audio and video? They measure \"latency\" in the millisecond range, but that's for transcription, the steps are still sequential. The demos are sped up which doesn't look great.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "51",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=27,practical_tech=27,tools_agents=19,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 27,
+        "tools_agents": 19,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 27,
+          "strong_hits": [
+            "open source",
+            "inference",
+            "latency",
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 19,
+          "strong_hits": [
+            "workflow",
+            "ide"
+          ],
+          "support_hits": [
+            "workflow",
+            "local"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "inference",
+        "latency",
+        "rag",
+        "github.com"
+      ],
+      "detail_slug": "55ebc6e956e715b53b48bdc2bfa8f6d2ad579bc0",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T18:06:46.893710+00:00"
+    },
+    {
+      "id": "bb89cee3f25058c0bc9fe600dbcd65ff4d150038",
+      "title_hash": "7c1b222199dc847cda6789634dcdb53f20794075",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "published_at": "2026-12-16T16:23:17+00:00",
+      "summary": "HN story type: story HN points: 48 HN comments: 16 HN top comments: iainmerrick: If you start from the assumption that the AI should be able to do everything completely on its own, then no, right now it won't do a good job at identifying the correct problems to solve. It still needs guidance on that. But if you accept that \"identifying the right problem\" is still something that you need to do, and you're prepared to put in the work, AI is a fantastic tool for doing that . Frontier models have... brushfoot: This aligns with my experience in consulting lately. Discovery, research, is now the biggest part of the job. It used to be closer to even with design and development for me. Now the former has ballooned while the latter have shrunk. Requirements gathering, poking around in different systems, filling in LLMs' knowledge gaps with tests and experiments and proofs of concept, evaluating the list of viable solutions,... kt01: This is more an indictment of how people use AI rather than what AI is capable of.",
+      "fetched_at": "2026-12-16T18:06:07.746628+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50921804",
+      "hn_story_type": "story",
+      "hn_points": "48",
+      "hn_comments_count": "16",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50921804",
+      "hn_item_text": "",
+      "hn_comment_preview": "iainmerrick: If you start from the assumption that the AI should be able to do everything completely on its own, then no, right now it won't do a good job at identifying the correct problems to solve. It still needs guidance on that. But if you accept that \"identifying the right problem\" is still something that you need to do, and you're prepared to put in the work, AI is a fantastic tool for doing that . Frontier models have...\nbrushfoot: This aligns with my experience in consulting lately. Discovery, research, is now the biggest part of the job. It used to be closer to even with design and development for me. Now the former has ballooned while the latter have shrunk. Requirements gathering, poking around in different systems, filling in LLMs' knowledge gaps with tests and experiments and proofs of concept, evaluating the list of viable solutions,...\nkt01: This is more an indictment of how people use AI rather than what AI is capable of.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=4,tools_agents=14,strategy_insight=12,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 14,
+        "strategy_insight": 12,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 12,
+          "strong_hits": [],
+          "support_hits": [
+            "research",
+            "prepare"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "how + prepare"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm",
+        "tool"
+      ],
+      "detail_slug": "bb89cee3f25058c0bc9fe600dbcd65ff4d150038",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T18:06:46.893710+00:00"
+    },
+    {
+      "id": "85ff2c35c1186b737c77cf704517c0839a9bc9a5",
+      "title_hash": "6c244c3ddc37f516aa95ad83790af31a94a101c7",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "published_at": "2026-12-16T16:53:55+00:00",
+      "summary": "HN story type: story HN points: 50 HN comments: 16 HN top comments: ggreer: Before clicking on the article, I assumed the benchmark was cost, and that was somewhat true. Their benchmarks aren't public, but it's strange to me that bigger and newer models don't necessarily do better. Sonnet 5.5 beats Astra 6, which beats Astra 6.2. And all but one Anthropic or OpenAI model has a 100% cache hit rate. The exception is Sonnet 5.5, which is 99%. That seems very suspicious. Also Pangram says the... jrflo: It looks like DeepSeek is really focusing on coding capabilities with this model. On Artificial Analysis it's nowhere near the frontier set by OpenAI's models. Meanwhile, it's only 1 point behind Sol on their blended coding benchmark. Another interesting note is Muse Ember scores the same as DeepSeek on the intelligence index while being 10x cheaper. https://artificialanalysis.ai/#intelligence-efficiency-tabs qwerpy: I’d love for this to be generally true but I tried it yesterday on a graphical issue in my hobby project. Context window got up to 800K, spent $1 usd on the task, still had issues that Sol caught. Had Sol redo it, cost way less on the monthly subscription than $1. Maybe it’s better on pure coding work.",
+      "fetched_at": "2026-12-16T18:06:07.746628+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50922254",
+      "hn_story_type": "story",
+      "hn_points": "50",
+      "hn_comments_count": "16",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50922254",
+      "hn_item_text": "",
+      "hn_comment_preview": "ggreer: Before clicking on the article, I assumed the benchmark was cost, and that was somewhat true. Their benchmarks aren't public, but it's strange to me that bigger and newer models don't necessarily do better. Sonnet 5.5 beats Astra 6, which beats Astra 6.2. And all but one Anthropic or OpenAI model has a 100% cache hit rate. The exception is Sonnet 5.5, which is 99%. That seems very suspicious. Also Pangram says the...\njrflo: It looks like DeepSeek is really focusing on coding capabilities with this model. On Artificial Analysis it's nowhere near the frontier set by OpenAI's models. Meanwhile, it's only 1 point behind Sol on their blended coding benchmark. Another interesting note is Muse Ember scores the same as DeepSeek on the intelligence index while being 10x cheaper. https://artificialanalysis.ai/#intelligence-efficiency-tabs\nqwerpy: I’d love for this to be generally true but I tried it yesterday on a graphical issue in my hobby project. Context window got up to 800K, spent $1 usd on the task, still had issues that Sol caught. Had Sol redo it, cost way less on the monthly subscription than $1. Maybe it’s better on pure coding work.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "43",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=13,strategy_insight=2,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 19,
+        "tools_agents": 13,
+        "strategy_insight": 2,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 19,
+          "strong_hits": [
+            "benchmark",
+            "cache",
+            "index"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 13,
+          "strong_hits": [
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + coding"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "benchmark"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "benchmark",
+        "cache",
+        "index"
+      ],
+      "detail_slug": "85ff2c35c1186b737c77cf704517c0839a9bc9a5",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T18:06:46.893710+00:00"
+    },
+    {
       "id": "8e82c8a9473fa03f4520d9d6273bb384b82a2943",
       "title_hash": "b9fc57470c28dfcf5ff79a97424ecfa4506e3f16",
       "source": "GeekNews",
@@ -165390,509 +165902,6 @@
       "detail_slug": "630b1bf7fe8582495bfade13ebcc06542c69b333",
       "is_english_source": true,
       "sent_at": "2026-10-20T08:17:41.530242+00:00"
-    },
-    {
-      "id": "ade0e895c219be4d9fbb231c2d70bcb17203fd33",
-      "title_hash": "199c78bcb53c492c90ca206ff203c1f513290830",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "How abliterated models can get you pwned",
-      "link": "https://projectdiscovery.io/research/how-abliterated-models-can-get-you-pwned",
-      "published_at": "2026-10-19T23:08:52+00:00",
-      "summary": "HN story type: story HN points: 110 HN comments: 65 HN top comments: hypfer: True, and cool that someone actually put in the work to prove it, but the takeaway is still kinda wrong? Because it's not the abliteration that does this. It's the \"untrusted artifact\" that does. Even a \"clean\" model of a lab could be doing this. Which is the whole point of sovereignty there, and why the US is a bit concerned about CN models (and vice-versa, probably). That seems like a pretty obvious thing to men... slopnt: It just clicked to me that any first-party open or closed model of any origin could already have trigger words/unaligned behavior baked-in like this intentionally or otherwise. Since LLM weights are opaque, there is no way to tell other than triggering AND noticing the behavior in the wild. This surely points to a necessity to have appropiate tools to detect this in trained models. Better benchmarks, better transp... Schlagbohrer: We really need digitally verifiable chains of custody for things like this. For example, Unsloth gets a Qwen model directly from Alibaba, quantizes it, and then we can trust those quantized / reduced size models. Then someone else who is known/verified/has a good reputation wants to abliterate it can also show a chain of custody. This would still be dependent on the trust of a user's reputation (and their account...",
-      "fetched_at": "2026-10-20T08:15:10.752673+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50159245",
-      "hn_story_type": "story",
-      "hn_points": "110",
-      "hn_comments_count": "65",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50159245",
-      "hn_item_text": "",
-      "hn_comment_preview": "hypfer: True, and cool that someone actually put in the work to prove it, but the takeaway is still kinda wrong? Because it's not the abliteration that does this. It's the \"untrusted artifact\" that does. Even a \"clean\" model of a lab could be doing this. Which is the whole point of sovereignty there, and why the US is a bit concerned about CN models (and vice-versa, probably). That seems like a pretty obvious thing to men...\nslopnt: It just clicked to me that any first-party open or closed model of any origin could already have trigger words/unaligned behavior baked-in like this intentionally or otherwise. Since LLM weights are opaque, there is no way to tell other than triggering AND noticing the behavior in the wild. This surely points to a necessity to have appropiate tools to detect this in trained models. Better benchmarks, better transp...\nSchlagbohrer: We really need digitally verifiable chains of custody for things like this. For example, Unsloth gets a Qwen model directly from Alibaba, quantizes it, and then we can trust those quantized / reduced size models. Then someone else who is known/verified/has a good reputation wants to abliterate it can also show a chain of cu...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=14,strategy_insight=11,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 14,
-        "strategy_insight": 11,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "benchmark",
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "cli",
-            "llm"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 11,
-          "strong_hits": [
-            "trust"
-          ],
-          "support_hits": [
-            "research",
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "benchmark",
-        "rust"
-      ],
-      "detail_slug": "ade0e895c219be4d9fbb231c2d70bcb17203fd33",
-      "is_english_source": true,
-      "sent_at": "2026-10-20T08:17:41.530242+00:00"
-    },
-    {
-      "id": "fdc7153eefb577aa0bcfa0f335d40b47ef049627",
-      "title_hash": "9a1753582cdb4b95c6830c6cdf402f7377a89032",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "RuneScape Bench: MMOs for Agents [video]",
-      "link": "https://www.youtube.com/watch?v=cNm4zyUtWj0",
-      "published_at": "2026-10-17T23:24:05+00:00",
-      "summary": "HN story type: story HN points: 189 HN comments: 68 HN post text: Related: https://github.com/LostCityRS/Server HN top comments: pokpokpok: Thanks HN Author here to answer questions if helpful! If this inspired you, would encourage people to try it out by pointing their agents to this repo and giving a goal: https://github.com/MaxBittker/rs-sdk You can also view the realtime activity of the server here: https://maxbittker.github.io/rs-world/ Confiks: What a great talk. My introduction to programming as a kid was also writing Runescape bots, using some Delphi tool called SCAR [1] (together with writing plugins for my Counter Strike 1.6 server using AMX Mod X). Start at Varrock bank, wizard hut, dialogue picker, teleport, find out where you are, mine, mine, mine, teleport back, back to bank, deposit, and again. My great essence mining bot contraption horribly br... jparishy: I've wondered if these types of casual open world, resource collection games-- which are basically a series of mini-games-- would make good model training envs. Each mini-game has a pretty simple mechanic that needs to be learned, as well as the navigation and interactions to begin it. Those could be pretty useful generic skills I think. One of my side projects is a game, and I've made it so agents can spawn off t...",
-      "fetched_at": "2026-10-20T08:15:10.752673+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50136126",
-      "hn_story_type": "story",
-      "hn_points": "189",
-      "hn_comments_count": "68",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50136126",
-      "hn_item_text": "Related: https://github.com/LostCityRS/Server",
-      "hn_comment_preview": "pokpokpok: Thanks HN Author here to answer questions if helpful! If this inspired you, would encourage people to try it out by pointing their agents to this repo and giving a goal: https://github.com/MaxBittker/rs-sdk You can also view the realtime activity of the server here: https://maxbittker.github.io/rs-world/\nConfiks: What a great talk. My introduction to programming as a kid was also writing Runescape bots, using some Delphi tool called SCAR [1] (together with writing plugins for my Counter Strike 1.6 server using AMX Mod X). Start at Varrock bank, wizard hut, dialogue picker, teleport, find out where you are, mine, mine, mine, teleport back, back to bank, deposit, and again. My great essence mining bot contraption horribly br...\njparishy: I've wondered if these types of casual open world, resource collection games-- which are basically a series of mini-games-- would make good model training envs. Each mini-game has a pretty simple mechanic that needs to be learned, as well as the navigation and interactions to begin it. Those could be pretty useful generic skills I think. One of my side projects is a game, and I've made it so agents can spawn off t...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=13,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 13,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "sdk",
-            "rag"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 13,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "plugin",
-            "agent",
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "sdk",
-        "rag"
-      ],
-      "detail_slug": "fdc7153eefb577aa0bcfa0f335d40b47ef049627",
-      "is_english_source": true,
-      "sent_at": "2026-10-20T08:17:41.530242+00:00"
-    },
-    {
-      "id": "ac73347f5563908510e4f6a1c7ffb4cfcbd1e61d",
-      "title_hash": "0d9e807f1084eb97dd054b39e471f86b5ac47a18",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "France's supermarket fridges were vulnerable online for months",
-      "link": "https://ipinfo.io/blog/france-fridges-hack",
-      "published_at": "2026-10-20T00:00:49+00:00",
-      "summary": "HN story type: story HN points: 154 HN comments: 123 HN post text: Related: Hackers activate automatic defrosting in supermarket fridges across Europe - https://news.ycombinator.com/item?id=50055304 - Oct 2026 (1007 comments) HN top comments: Confiks: So the author charitably calls the 2025 vulnerability a \"login bypass\", but it's much worse than that. The firmware included a \"datetime-based password\" mechanism: a built-in backdoor password, like it's the 90s again. The original researcher published about this in August of this year [1], a year after reporting it, titling the report \"Defrost the Food\", which the attackers apparently took to be a good suggestion... MiroslavPokorny: The real problem is devices like this should NOT be connected to the internet and at worst air gapped. Theres no reason including cost that a separate computer just for the fridges etc is not sitting in the office of the supermarket. Pretty sure the destoyed goods and close time cost far more than the extra cheapo computer. SOLAR_FIELDS: Through my work I deal with grocery software and I can tell you that grocery software is ages behind the times. For most small retailers (small being a business owner with less than 10 stores in their retail chain, mostly local grocers) you are dealing with processes that would have been considered antique for the year 2000",
-      "fetched_at": "2026-10-20T08:15:10.752673+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50159616",
-      "hn_story_type": "story",
-      "hn_points": "154",
-      "hn_comments_count": "123",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50159616",
-      "hn_item_text": "Related: Hackers activate automatic defrosting in supermarket fridges across Europe - https://news.ycombinator.com/item?id=50055304 - Oct 2026 (1007 comments)",
-      "hn_comment_preview": "Confiks: So the author charitably calls the 2025 vulnerability a \"login bypass\", but it's much worse than that. The firmware included a \"datetime-based password\" mechanism: a built-in backdoor password, like it's the 90s again. The original researcher published about this in August of this year [1], a year after reporting it, titling the report \"Defrost the Food\", which the attackers apparently took to be a good suggestion...\nMiroslavPokorny: The real problem is devices like this should NOT be connected to the internet and at worst air gapped. Theres no reason including cost that a separate computer just for the fridges etc is not sitting in the office of the supermarket. Pretty sure the destoyed goods and close time cost far more than the extra cheapo computer.\nSOLAR_FIELDS: Through my work I deal with grocery software and I can tell you that grocery software is ages behind the times. For most small retailers (small being a business owner with less than 10 stores in their retail chain, mostly local grocers) you are dealing with processes that would have been considered antique for the year 2000",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "33",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=9,practical_tech=4,tools_agents=5,strategy_insight=4,industry_business=9",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 5,
-        "strategy_insight": 4,
-        "industry_business": 9
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 5,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "local"
-          ],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 9,
-          "strong_hits": [
-            "deal"
-          ],
-          "support_hits": [
-            "business",
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "deal",
-        "business",
-        "market"
-      ],
-      "detail_slug": "ac73347f5563908510e4f6a1c7ffb4cfcbd1e61d",
-      "is_english_source": true,
-      "sent_at": "2026-10-20T08:17:41.530242+00:00"
-    },
-    {
-      "id": "f115778732db1705e5f9b8acb7062fd21123eab7",
-      "title_hash": "a4f6a7d9f26180d7b394061119975ae447af4c59",
-      "source": "GeekNews",
-      "title": "Show GN: Review Inbox - 리뷰 기다리는 PR을 Claude Code 입력창 위에 띄워 주는 mod",
-      "link": "https://news.hada.io/topic?id=35676",
-      "published_at": "2026-10-20T01:28:32+00:00",
-      "summary": "2주전부터 제 Claude Code 입력창 위에는 노란 줄이 하나 떠 있습니다. 동료의 PR이 사흘째 제 리뷰를 기다리고 있다는 뜻입니다. Claude Code를 쓰고부터 하루 대부분을 터미널에서 보내다 보니, PR을 올리는 속도는 빨라졌는데 리뷰 요청은 오히려 놓치게 되었습니다. GitHub 알림 탭을 열 일이 없어졌거든요",
-      "fetched_at": "2026-10-20T04:04:29.505817+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "60",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=15,practical_tech=0,tools_agents=15,strategy_insight=9,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 15,
-        "strategy_insight": 9,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 15,
-          "strong_hits": [
-            "claude code"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 9,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + review"
-          ],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "claude + code"
-      ],
-      "detail_slug": "f115778732db1705e5f9b8acb7062fd21123eab7",
-      "is_english_source": false,
-      "sent_at": "2026-10-20T04:06:51.872468+00:00"
-    },
-    {
-      "id": "9435498f14e0062417e368f9dfab3e1e62dcc5de",
-      "title_hash": "ff175985a5ae0663272b79db50028a6d921c8109",
-      "source": "GeekNews",
-      "title": "Ask GN: 회사에서 계속해서 늘어나는 에이전트, 어떻게 관리하나요?",
-      "link": "https://news.hada.io/topic?id=35673",
-      "published_at": "2026-10-20T00:49:14+00:00",
-      "summary": "데브옵스로 일하고 있는데, 여러 팀들이 클로드나 코덱스로 팀 에이전트를 만들고 배포하고 슬랙으로 연동하고 있습니다. 자동화하는 것은 문제가 아닌데, 운영 팀 입장에선 중복과 보안이 문제가 되는 것 같습니다. 대부분의 에이전트가 코딩, Q&A이다 보니 기능적으로 겹치는 부분이 많습니다. 또",
-      "fetched_at": "2026-10-20T04:04:29.505817+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "59",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=0,tools_agents=14,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 14,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "에이전트",
-            "자동화"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트",
-        "자동화"
-      ],
-      "detail_slug": "9435498f14e0062417e368f9dfab3e1e62dcc5de",
-      "is_english_source": false,
-      "sent_at": "2026-10-20T04:06:51.872468+00:00"
-    },
-    {
-      "id": "e9626ef80d3adde68aee9d39d6620bd351b07c03",
-      "title_hash": "7eed66ef764c511fb6bca63f10871473c28919f0",
-      "source": "GeekNews",
-      "title": "MiniMax M3.1 Flash - 에이전트 성능을 높이고 사용 비용을 70% 낮춘 모델",
-      "link": "https://news.hada.io/topic?id=35657",
-      "published_at": "2026-10-19T19:33:43+00:00",
-      "summary": "MiniMax가 업무 자동화와 코딩, 컴퓨터 사용, 사이버보안 역량을 강화한 M3.1 Flash 출시. 익명으로 200조 토큰 이상을 처리한 Space Bunny 가 이 모델의 초기 버전 MiniMax 기준 전작보다 온라인 추론 속도는 약 3배, 에이전트 작업의 전체 사용 비용은 70...",
-      "fetched_at": "2026-10-20T04:04:29.505817+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "59",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=2,tools_agents=14,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 14,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "성능"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "에이전트",
-            "자동화"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트",
-        "자동화"
-      ],
-      "detail_slug": "e9626ef80d3adde68aee9d39d6620bd351b07c03",
-      "is_english_source": false,
-      "sent_at": "2026-10-20T04:06:51.872468+00:00"
     }
   ],
   "topic_digests": {
