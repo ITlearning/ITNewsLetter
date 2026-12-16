@@ -1,6 +1,610 @@
 {
   "items": [
     {
+      "id": "0562898d89f268cfb78ae56050a0e799cc0bab4c",
+      "title_hash": "0dc8bb8a6580503ccb37531f386ea95b1b5f7839",
+      "source": "GeekNews",
+      "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
+      "link": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T00:30:02+00:00",
+      "summary": "화면을 녹화하면서 문제를 말로 설명하면 AI 에이전트가 분석할 수 있는 형태로 자동 변환 하는 오픈소스 화면 녹화 도구 음성을 텍스트로 변환하고 마우스 클릭, 화면 강조, 그림 등을 바탕으로 주요 장면과 스크린샷 추출 녹화 링크나 파일을 Claude Code, Codex, Cursor 등에 전달해 버그 분석이나 UI 수정 요청 가능 음성 전사와 주요 장면 추출을 로컬에서 처리하며 Apple 음성 인식, Parakeet, Whisper 활용 회원가입 없이 시청할 수 있는 공유 링크와 대화 내용, 요약, 주요 장면 제공 MCP 서버 를 통해 다양한 AI 클라이언트와 연동 …",
+      "fetched_at": "2026-12-16T01:53:46.671083+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "85",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=40,practical_tech=0,tools_agents=40,strategy_insight=3,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 40,
+        "strategy_insight": 3,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 40,
+          "strong_hits": [
+            "claude code",
+            "cursor",
+            "codex",
+            "에이전트",
+            "mcp",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "cursor",
+        "codex",
+        "에이전트",
+        "mcp",
+        "cli",
+        "claude + code"
+      ],
+      "detail_slug": "0562898d89f268cfb78ae56050a0e799cc0bab4c",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T01:54:28.070209+00:00"
+    },
+    {
+      "id": "a15d0dcfa63ed4a0781c48dbaba6ae4c2533e2d8",
+      "title_hash": "c80c0cfc689f448c8a07532a0f29b22798231b4d",
+      "source": "GeekNews",
+      "title": "Anthropic과 OpenAI SDK 때문에 내 Go 바이너리 크기가 75MB나 늘어났다",
+      "link": "https://news.hada.io/topic?id=39072&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-15T23:17:34+00:00",
+      "summary": "기본적인 LLM API만 호출하는 소규모 Go 프로젝트에서 컴파일한 바이너리가 100MB를 넘었고 , 이 중 75MB가 두 SDK에서 비롯됨 Go 표준 라이브러리 html/template 의 런타임 리플렉션 이 미사용 코드 제거를 방해해, 실제로 호출한 서비스 메서드는 하나뿐인데 바이너리에는 약 500개 가 포함됨 OpenAI SDK는 유니온 타입 의 직렬화와 역직렬화를 위해 패키지 초기화 시점에 타입을 등록하므로, 사용하지 않는 타입도 런타임에 참조됨 Go 링커와 API 코드 생성기에 한계가 있더라도, 두 회사는 알려진 제약을 우회하고 기본 기능만 사용할 때의 …",
+      "fetched_at": "2026-12-16T01:53:46.671083+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "57",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=12,practical_tech=12,tools_agents=6,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 12,
+        "tools_agents": 6,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 12,
+          "strong_hits": [
+            "sdk",
+            "api"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "template"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "sdk",
+        "api",
+        "코드"
+      ],
+      "detail_slug": "a15d0dcfa63ed4a0781c48dbaba6ae4c2533e2d8",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T01:54:28.070209+00:00"
+    },
+    {
+      "id": "c6ad48c3a6645fc884a84569268d9cc6934be53c",
+      "title_hash": "e4bf3815801ee5ae4bb74f5aa9dde4fdba307c2b",
+      "source": "GeekNews",
+      "title": "MNT Research의 AI 정책",
+      "link": "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T00:08:23+00:00",
+      "summary": "MNT Research는 오픈소스 소프트웨어와 하드웨어 기여물에 생성형 AI나 대규모 언어 모델 (LLM)이 만든 내용을 일부라도 넣지 말 것을 요청함 무리하게 생산성을 높이기보다 커뮤니티와 함께 기술의 작동 원리를 이해하는 일 과 사람 간의 신뢰 를 더 중요하게 여김 배포하는 소프트웨어에는 이미 LLM이 생성한 코드와 주석이 들어 있지만, MNT 저장소 에서는 LLM으로 생성한 것으로 의심되는 코드를 거부함 MNT 웹사이트와 MNT Community에서는 글이나 이미지로 소통할 때 생성형 AI 사용을 금지 하며, 위반 게시물은 삭제하고 반복 위반자는 …",
+      "fetched_at": "2026-12-16T01:53:46.671083+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=2,tools_agents=4,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "신뢰"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "신뢰"
+      ],
+      "detail_slug": "c6ad48c3a6645fc884a84569268d9cc6934be53c",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T01:54:28.070209+00:00"
+    },
+    {
+      "id": "f270f80fd890708b7fc84ffc2a5dfe167a6ff591",
+      "title_hash": "0514c64f7c735b78402218af4b3e694e3ad40aad",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "link": "https://github.com/tenderlove/zruby",
+      "published_at": "2026-12-15T15:31:05+00:00",
+      "summary": "HN story type: story HN points: 203 HN comments: 37 HN top comments: tenderlove: Hello! Happy to answer any questions here. I posted kind of a roadmap on the Zig forum: https://ziggit.dev/t/zruby-aaron-patterson-tenderlove-is-wri... I'll write in more depth over the holiday break (this project is a hobby project). iagooar: I can see the following strategy working out: * 1. A new Ruby implementation that supports something like 95-99% of Ruby features, leaving out the slowest offenders * 2. Have a faster alternative for most of these left out slow features, with a clear map and explanation of how to port existing code * 3. Offer something analogous to patch-package in the JavaScript ecosystem, specifically for ZRuby. * 4. Run an AI a... dahrkael: so its a Zig implementation but the parser is C and the garbage collector is in Rust? what a mix! I myself have been recently contributing to the pure-Rust mruby/edge VM ( https://github.com/mrubyedge/mrubyedge ) and vibecoded a pure-Rust ruby compiler to accompany it ( https://github.com/Dahrkael/carnelian-compiler ) to use them in a WASM targeted game engine I'm making (so I don't have to deal with emscripten)....",
+      "fetched_at": "2026-12-16T01:53:46.671083+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50906148",
+      "hn_story_type": "story",
+      "hn_points": "203",
+      "hn_comments_count": "37",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50906148",
+      "hn_item_text": "",
+      "hn_comment_preview": "tenderlove: Hello! Happy to answer any questions here. I posted kind of a roadmap on the Zig forum: https://ziggit.dev/t/zruby-aaron-patterson-tenderlove-is-wri... I'll write in more depth over the holiday break (this project is a hobby project).\niagooar: I can see the following strategy working out: * 1. A new Ruby implementation that supports something like 95-99% of Ruby features, leaving out the slowest offenders * 2. Have a faster alternative for most of these left out slow features, with a clear map and explanation of how to port existing code * 3. Offer something analogous to patch-package in the JavaScript ecosystem, specifically for ZRuby. * 4. Run an AI a...\ndahrkael: so its a Zig implementation but the parser is C and the garbage collector is in Rust? what a mix! I myself have been recently contributing to the pure-Rust mruby/edge VM ( https://github.com/mrubyedge/mrubyedge ) and vibecoded a pure-Rust ruby compiler to accompany it ( https://github.com/Dahrkael/carnelian-compiler ) to use them in a WASM targeted game engine I'm making (so I don't have to deal with emscripten)....",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "45",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=21,practical_tech=21,tools_agents=5,strategy_insight=2,industry_business=3",
+      "slot_scores": {
+        "practical_tech": 21,
+        "tools_agents": 5,
+        "strategy_insight": 2,
+        "industry_business": 3
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 21,
+          "strong_hits": [
+            "compiler",
+            "rust"
+          ],
+          "support_hits": [
+            "implementation",
+            "how to"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 3,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [
+            "company"
+          ],
+          "negative_hits": [
+            "compiler"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "compiler",
+        "rust",
+        "implementation",
+        "how to",
+        "github.com"
+      ],
+      "detail_slug": "f270f80fd890708b7fc84ffc2a5dfe167a6ff591",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T01:54:28.070209+00:00"
+    },
+    {
+      "id": "8f53adee059f91395c56ce5514bb69209f7ed602",
+      "title_hash": "440ebaac7090754d8672086e2ade2933511fe22b",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "published_at": "2026-12-16T01:02:34+00:00",
+      "summary": "HN story type: story HN points: 16 HN comments: 7 HN top comments: ceroxylon: I know it takes a long time to publish a study / paper, but when it goes into \"Claude Opus 4.7 and OpenAI’s GPT-5.5\", I have to stop reading. Essentially irrelevant after the past 6 months of advancements. bbor: Well, they invented a new branch of mathematics, which seems like the platonic ideal of a test of creativity: https://raw.githubusercontent.com/openai/math/main/preprints... Regardless, it's nice to see researchers taking the time to continue vindicating Turing. In this case, his rebuttal to Lady Lovelace's objection: https://www.hec.edu/sites/default/files/documents/Computing%... nl: Not really sure this tests creativity - seems more like principled reasoning to me. But anyway, the TL;DR is: > The strongest agents pass fewer than three-quarters of the worlds and consistently fail on those where latent structure must be uncovered. Predictive accuracy and conceptual understanding decouple: several models reach a low trajectory MSE without a correspondingly high explanation score. (To me 73% on a...",
+      "fetched_at": "2026-12-16T01:53:46.671083+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50913292",
+      "hn_story_type": "story",
+      "hn_points": "16",
+      "hn_comments_count": "7",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50913292",
+      "hn_item_text": "",
+      "hn_comment_preview": "ceroxylon: I know it takes a long time to publish a study / paper, but when it goes into \"Claude Opus 4.7 and OpenAI’s GPT-5.5\", I have to stop reading. Essentially irrelevant after the past 6 months of advancements.\nbbor: Well, they invented a new branch of mathematics, which seems like the platonic ideal of a test of creativity: https://raw.githubusercontent.com/openai/math/main/preprints... Regardless, it's nice to see researchers taking the time to continue vindicating Turing. In this case, his rebuttal to Lady Lovelace's objection: https://www.hec.edu/sites/default/files/documents/Computing%...\nnl: Not really sure this tests creativity - seems more like principled reasoning to me. But anyway, the TL;DR is: > The strongest agents pass fewer than three-quarters of the worlds and consistently fail on those where latent structure must be uncovered. Predictive accuracy and conceptual understanding decouple: several models reach a low trajectory MSE without a correspondingly high explanation score. (To me 73% on a...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=9,practical_tech=4,tools_agents=9,strategy_insight=4,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 9,
+        "strategy_insight": 4,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "agent"
+      ],
+      "detail_slug": "8f53adee059f91395c56ce5514bb69209f7ed602",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T01:54:28.070209+00:00"
+    },
+    {
+      "id": "093df6c6c50b7c982b28e4b701cd1fb083565d6a",
+      "title_hash": "95c89f7fd1e6f9a124eb427cfdc90fb0f06847de",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "link": "https://github.com/rfgplk/fibmalloc",
+      "published_at": "2026-12-15T17:26:23+00:00",
+      "summary": "HN story type: story HN points: 144 HN comments: 43 HN top comments: gopalv: \"fast\" always comes at the cost of fragmentation, when you split a block you found quickly instead of looking for a better sized block elsewhere. But on the other hand, fragmentation is not an issue for short-lived alloc/free cycles, which is where you need a fast alloc. For the author, what would be great would be to publish a wastage % at a block size and run it past a distribution of alloc sizes you're optimize... herf: TCMalloc benchmark is faster 13/18 times - explain what you mean by 50-90% faster? mahboi: \"for game engines, servers and compute workers with predictable memory demand\" This reminds me of the time we had some research project's C code with such bad malloc patterns that I wrote a custom malloc specifically optimized for that use case. But this one is way more general.",
+      "fetched_at": "2026-12-16T01:53:46.671083+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50907779",
+      "hn_story_type": "story",
+      "hn_points": "144",
+      "hn_comments_count": "43",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50907779",
+      "hn_item_text": "",
+      "hn_comment_preview": "gopalv: \"fast\" always comes at the cost of fragmentation, when you split a block you found quickly instead of looking for a better sized block elsewhere. But on the other hand, fragmentation is not an issue for short-lived alloc/free cycles, which is where you need a fast alloc. For the author, what would be great would be to publish a wastage % at a block size and run it past a distribution of alloc sizes you're optimize...\nherf: TCMalloc benchmark is faster 13/18 times - explain what you mean by 50-90% faster?\nmahboi: \"for game engines, servers and compute workers with predictable memory demand\" This reminds me of the time we had some research project's C code with such bad malloc patterns that I wrote a custom malloc specifically optimized for that use case. But this one is way more general.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "41",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=17,practical_tech=17,tools_agents=5,strategy_insight=4,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 17,
+        "tools_agents": 5,
+        "strategy_insight": 4,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 17,
+          "strong_hits": [
+            "benchmark",
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "benchmark"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "benchmark",
+        "rag",
+        "github.com"
+      ],
+      "detail_slug": "093df6c6c50b7c982b28e4b701cd1fb083565d6a",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T01:54:28.070209+00:00"
+    },
+    {
+      "id": "0c0e8d074652533effe455980d0e5de9672b2dfc",
+      "title_hash": "0cd18d7a93bbded11dac1a24bb44cc46173d8248",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "published_at": "2026-12-15T16:03:32+00:00",
+      "summary": "HN story type: story HN points: 1791 HN comments: 916 HN top comments: lostfnm: Hi there, person who found and released it here. I did not nag them with follow ups, I honestly don't think its my obligation to do that. In my opinion Apple has definitely had enough time to allocate more resources to their bug bounty program. I understand they are probably getting flooded by reports, but they have more than enough resources to ensure things keep moving as they should blueperry: >I will also get no recognition if I am not first to release it. Untrue. They could have published a cryptographic commitment proving they had the exploit before others. For example write up the details in a text file, then hash that file with sha-256 or sha-512, and publish only the hash online e.g. on X or Hacker News. If someone else goes public with the exploit, you can prove you were first by releasing the te... dusanstanojevic: This sucks all around. The researcher couldn't get them to fix it, the customers will be impacted and the worst part is that it's so easy to just acknowledge the issue and then address it (as a company). I don't understand why they don't just do better...",
+      "fetched_at": "2026-12-16T01:53:46.671083+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50906571",
+      "hn_story_type": "story",
+      "hn_points": "1791",
+      "hn_comments_count": "916",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50906571",
+      "hn_item_text": "",
+      "hn_comment_preview": "lostfnm: Hi there, person who found and released it here. I did not nag them with follow ups, I honestly don't think its my obligation to do that. In my opinion Apple has definitely had enough time to allocate more resources to their bug bounty program. I understand they are probably getting flooded by reports, but they have more than enough resources to ensure things keep moving as they should\nblueperry: >I will also get no recognition if I am not first to release it. Untrue. They could have published a cryptographic commitment proving they had the exploit before others. For example write up the details in a text file, then hash that file with sha-256 or sha-512, and publish only the hash online e.g. on X or Hacker News. If someone else goes public with the exploit, you can prove you were first by releasing the te...\ndusanstanojevic: This sucks all around. The researcher couldn't get them to fix it, the customers will be impacted and the worst part is that it's so easy to just acknowledge the issue and then address it (as a company). I don't understand why they don't just do better...",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "36",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=12,practical_tech=7,tools_agents=5,strategy_insight=6,industry_business=12",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 5,
+        "strategy_insight": 6,
+        "industry_business": 12
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "research",
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 12,
+          "strong_hits": [
+            "customers",
+            "release"
+          ],
+          "support_hits": [
+            "company"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "customers",
+        "release",
+        "company"
+      ],
+      "detail_slug": "0c0e8d074652533effe455980d0e5de9672b2dfc",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T01:54:28.070209+00:00"
+    },
+    {
       "id": "220fedca2f6124f312178dd5d2f59304e6e8aa8b",
       "title_hash": "a2c9bf4db5fbf598d7ab949eca1f59b29e41de96",
       "source": "GeekNews",
@@ -165321,602 +165925,6 @@
       "detail_slug": "41d031e6ce52429fd3eb9dbf0d184bd5530d541f",
       "is_english_source": false,
       "sent_at": "2026-10-19T15:41:12.628067+00:00"
-    },
-    {
-      "id": "1596240509b4d3d254e1ce18d3510e0f1c75f72a",
-      "title_hash": "dab84a5272037cf64266649cb0c7044b34381945",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: KiviDB, a faster Redis-compatible memory database and vector cache",
-      "link": "https://github.com/kividbio/kividb",
-      "published_at": "2026-10-19T13:53:52+00:00",
-      "summary": "HN story type: story HN points: 27 HN comments: 2 HN post text: Hi all, So I have been working on this project KiviDB from February 2026. It started as a project for me to understand rust, having a product with no GC pauses, memory blow up after snapshots and getting OOM on running pods, and that was actually an issue I faced with Dragonfly. I wanted to have something picking the best of Rust, but also picking the best parts of other alternatives like Garnet and Dragonfly. I used AI a lot, but I was the one making the design decisions based on the tests that claude picked from my history of troubleshooting sessions as part of my job. KiviDB supports both RESP2 and RESP3 protocol. I had some founders credits on my AWS account which helped me with the infra, and running instances I could perform benchmark on. Its keyspace is sharded across threads, it is multi-threaded in nature, and performs best on Linux due to io_uring, I used the tokio_uring crate for this. It also has tokio fallback for other OS's. I hadn't open sourced it until recently as I felt it was not ready yet, the best way to learn it was to build a cloud managed service for it across all three widely used cloud providers i.e AWS, GCP and azure. Since I used to mainly work with c... HN top comments: murtazayusuf: Just adding my benchmarking repo, that contains terraform code and scripts using which I performed the benchmarks, helpful for re-evaluating and verifying the numbers published on our website. And possibly to learn where we might have gone wrong. https://github.com/kividbio/kivi-benchmark saurilabs: Has there been heavy usage of AI in building this?",
-      "fetched_at": "2026-10-19T15:38:56.265129+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50152541",
-      "hn_story_type": "story",
-      "hn_points": "27",
-      "hn_comments_count": "2",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50152541",
-      "hn_item_text": "Hi all, So I have been working on this project KiviDB from February 2026. It started as a project for me to understand rust, having a product with no GC pauses, memory blow up after snapshots and getting OOM on running pods, and that was actually an issue I faced with Dragonfly. I wanted to have something picking the best of Rust, but also picking the best parts of other alternatives like Garnet and Dragonfly. I used AI a lot, but I was the one making the design decisions based on the tests that claude picked from my history of troubleshooting sessions as part of my job. KiviDB supports both RESP2 and RESP3 protocol. I had some founders credits on my AWS account which helped me with the infra, and running instances I could perform benchmark on. Its keyspace is sharded across threads, it is multi-threaded in nature, and performs best on Linux due to io_uring, I used the tokio_uring crate for this. It also has tokio fallback for other OS's. I hadn't open sourced it until recently as I felt it was not ready yet, the best way to learn it was to build a cloud managed service for it across all three widely used cloud providers i.e AWS, GCP and azure. Since I used to mainly work with c...",
-      "hn_comment_preview": "murtazayusuf: Just adding my benchmarking repo, that contains terraform code and scripts using which I performed the benchmarks, helpful for re-evaluating and verifying the numbers published on our website. And possibly to learn where we might have gone wrong. https://github.com/kividbio/kivi-benchmark\nsaurilabs: Has there been heavy usage of AI in building this?",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "68",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=44,practical_tech=44,tools_agents=16,strategy_insight=7,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 44,
-        "tools_agents": 16,
-        "strategy_insight": 7,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 44,
-          "strong_hits": [
-            "open source",
-            "benchmark",
-            "database",
-            "show hn",
-            "cache",
-            "rust",
-            "rag"
-          ],
-          "support_hits": [
-            "vector"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 16,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "decision"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "benchmark",
-        "database",
-        "show hn",
-        "cache",
-        "rust",
-        "rag",
-        "vector",
-        "github.com"
-      ],
-      "detail_slug": "1596240509b4d3d254e1ce18d3510e0f1c75f72a",
-      "is_english_source": true,
-      "sent_at": "2026-10-19T15:41:12.628067+00:00"
-    },
-    {
-      "id": "489d8f8a80c2733caa8ba567a9908a69d6b3adf8",
-      "title_hash": "f58b95bbbc1712e0509b5285bb4fe4361383f2cf",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Qwen3-4B with the AI writing tics trained out",
-      "link": "https://100toolkit.com/blog/deslop-model/",
-      "published_at": "2026-10-19T13:00:47+00:00",
-      "summary": "HN story type: story HN points: 93 HN comments: 71 HN top comments: chmod775: Models have proclivities, and many people use the same model. Imagine all books on earth were written by just 5 people - and worse, they could not remember what they had written yesterday. You would quickly get tired of reading the same flourishes and patterns over and over. Whatever style models currently in use have, that's what people are going to be tired of, and it's what they're going to recognize as \"AI\". BoredomIsFun: This is not the first deslop. The true pioneer is this dude: https://huggingface.co/sam-paech/gemma-3-27b-it-antislop . This model is a perfectly usable, full size not-toyish model. anilgulecha: What's with the very distracting cursors of others?",
-      "fetched_at": "2026-10-19T15:38:56.265129+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50151928",
-      "hn_story_type": "story",
-      "hn_points": "93",
-      "hn_comments_count": "71",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50151928",
-      "hn_item_text": "",
-      "hn_comment_preview": "chmod775: Models have proclivities, and many people use the same model. Imagine all books on earth were written by just 5 people - and worse, they could not remember what they had written yesterday. You would quickly get tired of reading the same flourishes and patterns over and over. Whatever style models currently in use have, that's what people are going to be tired of, and it's what they're going to recognize as \"AI\".\nBoredomIsFun: This is not the first deslop. The true pioneer is this dude: https://huggingface.co/sam-paech/gemma-3-27b-it-antislop . This model is a perfectly usable, full size not-toyish model.\nanilgulecha: What's with the very distracting cursors of others?",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=9,tools_agents=14,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 14,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "cursor",
-            "cli"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "cursor",
-        "cli",
-        "tool"
-      ],
-      "detail_slug": "489d8f8a80c2733caa8ba567a9908a69d6b3adf8",
-      "is_english_source": true,
-      "sent_at": "2026-10-19T15:41:12.628067+00:00"
-    },
-    {
-      "id": "37f32c3d5cf4e6e97d5d918dd2f6cd9882e45048",
-      "title_hash": "2ef427b96d1f218bf99734f400ede3d690f74ad0",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Timestral: Mistral release time-series foundation models",
-      "link": "https://mistral.ai/news/timestral/",
-      "published_at": "2026-10-19T09:59:32+00:00",
-      "summary": "HN story type: story HN points: 296 HN comments: 45 HN top comments: joefourier: My field is primarily audio/vision ML so I don't have any particular domain expertise, but I don't get how you can lump all \"time-series\" together in one big bucket. My naive understanding is that the way to improve the accuracy is to gain as much joint information as possible. Like: > Known-future covariates. Some drivers of sensor behaviour are known in advance, such as production schedules, planned shutdowns, w... rubenfiszel: It's quite impressive that they get performance so close to the leader t0-gamma but unfortunate about the restrictive license ritzaco: Any 'vibe check' on these; I don't have benchmarks but I tried out Le Chonk for general coding work that they claim it works really well at and I was very disappointed, it seemed to make all kinds of obvious errors of the kind that I haven't seen from opus, sol, deepseek flash etc in over a year",
-      "fetched_at": "2026-10-19T15:38:56.265129+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50150434",
-      "hn_story_type": "story",
-      "hn_points": "296",
-      "hn_comments_count": "45",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50150434",
-      "hn_item_text": "",
-      "hn_comment_preview": "joefourier: My field is primarily audio/vision ML so I don't have any particular domain expertise, but I don't get how you can lump all \"time-series\" together in one big bucket. My naive understanding is that the way to improve the accuracy is to gain as much joint information as possible. Like: > Known-future covariates. Some drivers of sensor behaviour are known in advance, such as production schedules, planned shutdowns, w...\nrubenfiszel: It's quite impressive that they get performance so close to the leader t0-gamma but unfortunate about the restrictive license\nritzaco: Any 'vibe check' on these; I don't have benchmarks but I tried out Le Chonk for general coding work that they claim it works really well at and I was very disappointed, it seemed to make all kinds of obvious errors of the kind that I haven't seen from opus, sol, deepseek flash etc in over a year",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=8,strategy_insight=10,industry_business=1",
-      "slot_scores": {
-        "practical_tech": 19,
-        "tools_agents": 8,
-        "strategy_insight": 10,
-        "industry_business": 1
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 19,
-          "strong_hits": [
-            "performance",
-            "production",
-            "benchmark"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 10,
-          "strong_hits": [],
-          "support_hits": [
-            "future"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "future + work"
-          ],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 1,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "performance",
-        "production",
-        "benchmark"
-      ],
-      "detail_slug": "37f32c3d5cf4e6e97d5d918dd2f6cd9882e45048",
-      "is_english_source": true,
-      "sent_at": "2026-10-19T15:41:12.628067+00:00"
-    },
-    {
-      "id": "a9241a5007f5c0660ac1f2e60c1d6b69ca74800d",
-      "title_hash": "7a0b0de33812ccb160f8eecd3bb08ed5752c1bca",
-      "source": "TechCrunch",
-      "title": "Nvidia launches new open models to run agents in the enterprise and on PCs",
-      "link": "https://techcrunch.com/2026/10/19/nvidia-launches-new-open-models-to-run-agents-in-the-enterprise-and-on-pcs/",
-      "published_at": "2026-10-19T15:37:09+00:00",
-      "summary": "Nvidia is leaning hard into the trend of enterprise companies wanting to run their own open models in their own data centers and also trying to make on-device, private AI agents a thing.",
-      "fetched_at": "2026-10-19T15:38:56.265129+00:00",
-      "source_priority_boost": "6",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "22",
-      "priority_signal": "slot=industry_business,boost=6,slot_score=16,practical_tech=0,tools_agents=7,strategy_insight=-4,industry_business=16",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 7,
-        "strategy_insight": -4,
-        "industry_business": 16
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ai agent"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "launches"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 16,
-          "strong_hits": [
-            "enterprise",
-            "launches"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "techcrunch.com"
-          ]
-        }
-      },
-      "matched_terms": [
-        "enterprise",
-        "launches",
-        "techcrunch.com"
-      ],
-      "detail_slug": "a9241a5007f5c0660ac1f2e60c1d6b69ca74800d",
-      "is_english_source": true,
-      "sent_at": "2026-10-19T15:41:12.628067+00:00"
-    },
-    {
-      "id": "e54effa173b40be58b300c4dffa92b6aa144b781",
-      "title_hash": "998efb7eaac62efc186742a586d63b0658e54727",
-      "source": "GeekNews",
-      "title": "Show GN: GlazeBar (GlazeWM 번들) - Windows에서 돌리는 Omarchy 같은 경험",
-      "link": "https://news.hada.io/topic?id=35630",
-      "published_at": "2026-10-19T07:03:38+00:00",
-      "summary": "Omarchy 같은 타일링 기능은 GlazeWM이 수행합니다. 그런데 이 친구는 Zebar라는 Topbar와 함께 실행되는데, 무겁고, 기능도 별로 없어서 Rust 기반으로 만들었습니다. Aether 색상 추출 알고리즘을 통해 사진에서 테마 색상을 추출하고 자동으로 Terminal, VS code, Codex CLI 등등 적용합니다. 실시간",
-      "fetched_at": "2026-10-19T11:29:32.668282+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "59",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=5,tools_agents=14,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 14,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "codex",
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "codex",
-        "cli"
-      ],
-      "detail_slug": "e54effa173b40be58b300c4dffa92b6aa144b781",
-      "is_english_source": false,
-      "sent_at": "2026-10-19T11:31:58.369216+00:00"
-    },
-    {
-      "id": "1cd93ef8224b6ed0942ae17f9798d7e8abfad759",
-      "title_hash": "01c03d5da1e3793e68b23e6ec0e857c640fc20d8",
-      "source": "GeekNews",
-      "title": "Show GN: mermaid-editor-sdk: 코드뿐만 아니라 UI로도 mermaid 다이어그램을 편집 가능한 무료 에디터 SDK",
-      "link": "https://news.hada.io/topic?id=35634",
-      "published_at": "2026-10-19T09:12:07+00:00",
-      "summary": "요즘 AI랑 설계하거나 결과 보고받을 때 mermaid 다이어그램을 자주 사용하는데요, 근데 직접 코드로 편집하고 보기엔 불편하기도 해서 UI로도 편집 가능한 걸 원했어요. 근데 다 유료더군요. 게다가 제 개인 에디터에 적용하고 싶은데, 딱히 적용할만한 오픈소스 패키지도 없었고요. 그래서 패키지 두개",
-      "fetched_at": "2026-10-19T11:29:32.668282+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "52",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "sdk"
-          ],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "sdk",
-        "코드"
-      ],
-      "detail_slug": "1cd93ef8224b6ed0942ae17f9798d7e8abfad759",
-      "is_english_source": false,
-      "sent_at": "2026-10-19T11:31:58.369216+00:00"
-    },
-    {
-      "id": "bde7fe36d88c5782f0eda614597f63e24ecadea0",
-      "title_hash": "d7eeaf6560bdd97fb2a8521b599b8d658ce13fc7",
-      "source": "GeekNews",
-      "title": "Linux 7.3 출시",
-      "link": "https://news.hada.io/topic?id=35635",
-      "published_at": "2026-10-19T09:31:52+00:00",
-      "summary": "Linux 7.3 정식 버전 이 예정대로 출시됐으며, 다음 날 7.4 병합 기간이 시작됨 병합 커밋을 제외한 18,765개 커밋 에 개발자 3,021명이 참여했고, 이 중 807명은 커널 개발에 처음 기여함 대규모 시스템 성능 개선 을 목표로 그룹 스케줄링...",
-      "fetched_at": "2026-10-19T11:29:32.668282+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=2,tools_agents=4,strategy_insight=-1,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 4,
-        "strategy_insight": -1,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "성능"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "출시"
-      ],
-      "detail_slug": "bde7fe36d88c5782f0eda614597f63e24ecadea0",
-      "is_english_source": false,
-      "sent_at": "2026-10-19T11:31:58.369216+00:00"
     }
   ],
   "topic_digests": {
