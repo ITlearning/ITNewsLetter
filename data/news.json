@@ -1,6 +1,602 @@
 {
   "items": [
     {
+      "id": "73c9fddc2a5db11c1b0c79fa8c04a221520cc0c1",
+      "title_hash": "6fb5fa7d7a2146fce7e9e162d69c98c495656eb0",
+      "source": "GeekNews",
+      "title": "AI는 효과적인 문제 해결에 관한 수십 년간의 연구 결과를 거스른다",
+      "link": "https://news.hada.io/topic?id=39132&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T19:51:56+00:00",
+      "summary": "50년 넘게 이어진 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 풀어야 할 문제를 찾고 정의하는 일 이지만, 현재 AI 모델은 이미 명확히 정의된 문제를 풀도록 훈련됨 미술과 분자생물학 연구에서는 주어진 문제를 곧바로 풀기보다 문제를 새롭게 구성하거나 가설 자체를 탐색 한 참가자들이 더 나은 결과를 얻음 복잡한 과제에서는 문제 공간과 해법 공간이 함께 진화 하며, 처음 설정한 목표에만 맞춰 최적화하면 정작 필요한 해법이 탐색 범위에서 벗어날 수 있음 의도를 미리 명시할 수 있는 작업에는 자동화 에이전트 가 유용하 …",
+      "fetched_at": "2026-12-16T22:09:13.714830+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "59",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=0,tools_agents=14,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 14,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "에이전트",
+            "자동화"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트",
+        "자동화"
+      ],
+      "detail_slug": "73c9fddc2a5db11c1b0c79fa8c04a221520cc0c1",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T22:09:53.965885+00:00"
+    },
+    {
+      "id": "4992ac3e225c89d9fe580b1697666ab5acaae714",
+      "title_hash": "39683c778e39c05dfc71ed1e113ec2db4d0d4e77",
+      "source": "GeekNews",
+      "title": "유닉스 동적 링커를 C 라이브러리에서 분리하기",
+      "link": "https://news.hada.io/topic?id=39131&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T19:48:56+00:00",
+      "summary": "애플리케이션이 자체 로더를 사용하면서도 시스템의 C 라이브러리(libc)를 그대로 쓸 수 있도록 16개 공통 함수로 구성된 공개 인터페이스 를 설계함 로더가 라이브러리 로딩, 심볼 해석, 스레드 로컬 저장소(TLS) 관리 를 맡고, libc가 나머지를 담당해 코드 중복과 내부 자료구조 공유를 줄임 glibc, musl, FreeBSD libc 를 기존 ABI 변경 없이 재구성했으며, 각 libc의 자체 테스트 결과는 FreeBSD에서 의도적으로 제거한 기능을 검사하는 한 건을 제외하면 기존과 동일함 Rust로 처음부터 개발한 로더 lode 로 재구성한 세 libc를 구동하 …",
+      "fetched_at": "2026-12-16T22:09:13.714830+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust",
+        "코드"
+      ],
+      "detail_slug": "4992ac3e225c89d9fe580b1697666ab5acaae714",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T22:09:53.965885+00:00"
+    },
+    {
+      "id": "4468523bd2af9c238d00bda9628511496188a01a",
+      "title_hash": "3772c1dfdb15a1f0a4fd4610a8b1587866dd9bd0",
+      "source": "GeekNews",
+      "title": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
+      "link": "https://news.hada.io/topic?id=39127&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-16T17:44:54+00:00",
+      "summary": "Micron과 Apple이 약 85억 달러($8.5b) 의 자금을 직접 약정하고, Apple이 자체 설계한 5G 셀룰러 모뎀 에 들어갈 메모리를 공동 개발하기로 함 약정액에는 Micron의 버지니아주 매너서스 공장 에서 생산하는 메모리 구매 비용이 포함됨 Micron은 1α 공정 을 활용해 2028년부터 미국 최초로 LPDDR5X 를 생산하고, 2030년 이후까지 생산을 이어갈 예정 매너서스 공장의 생산 능력을 확대하기 위해 Micron은 10억 달러 이상 을 추가 투자할 계획임 Micron이 Apple의 미국 제조 프로그램(AMP) 에 합류해 웨이퍼부터 첨단 패키징까지 미국 내에 반 …",
+      "fetched_at": "2026-12-16T22:09:13.714830+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 0,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "투자"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "투자"
+      ],
+      "detail_slug": "4468523bd2af9c238d00bda9628511496188a01a",
+      "is_english_source": false,
+      "sent_at": "2026-12-16T22:09:53.965885+00:00"
+    },
+    {
+      "id": "6ec7d0c7e3120786e23b2e2b43fc612693231001",
+      "title_hash": "e70c47e7bb5ff389f69d98f5df48af8ae3c66900",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published_at": "2026-12-16T20:07:25+00:00",
+      "summary": "HN story type: story HN points: 133 HN comments: 45 HN top comments: multiplegeorges: This, plus Gemini Titanium and Neon, is the Google sleeping giant waking up? htrp: >Try and build with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding. >Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the Gemini API (gemini-live-1... aiiotnoodle: Just tried it here. https://aistudio.google.com/live?model=gemini-live-1 Seems good.",
+      "fetched_at": "2026-12-16T22:09:13.714830+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50925298",
+      "hn_story_type": "story",
+      "hn_points": "133",
+      "hn_comments_count": "45",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50925298",
+      "hn_item_text": "",
+      "hn_comment_preview": "multiplegeorges: This, plus Gemini Titanium and Neon, is the Google sleeping giant waking up?\nhtrp: >Try and build with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding. >Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the Gemini API (gemini-live-1...\naiiotnoodle: Just tried it here. https://aistudio.google.com/live?model=gemini-live-1 Seems good.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "46",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=22,practical_tech=14,tools_agents=22,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 22,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "production",
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 22,
+          "strong_hits": [
+            "tool calling",
+            "ide"
+          ],
+          "support_hits": [
+            "agent",
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "tool + calling"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "tool calling",
+        "ide",
+        "agent",
+        "tool",
+        "tool + calling"
+      ],
+      "detail_slug": "6ec7d0c7e3120786e23b2e2b43fc612693231001",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T22:09:53.965885+00:00"
+    },
+    {
+      "id": "e8465bc2acd10494c72addb3626d3050cb87624c",
+      "title_hash": "71ed92b35d2c139e0d79e19f10152a3b30cb18a9",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "link": "https://arxiv.org/abs/2612.23815",
+      "published_at": "2026-12-16T14:01:47+00:00",
+      "summary": "HN story type: story HN points: 196 HN comments: 70 HN top comments: JdeBP: My immediate thought, which persisted all of the way through reading the paper, is that one cannot really write a paper like this and not acknowledge NTDLL as prior work in the field. Yet this paper only goes back to 1999 in its timeline. The way that Win32 layers over the Rtl and Ldr functions in the Native API is directly analogous, and one can see the same concerns about low coupling and dividing up the ownersh... ahartmetz: Innovations in the loader? Let me just dump an idea here that I'm too lazy to implement myself... Finding a symbol in a shared library is highly optimized already with gnu_hash and surprisingly fast. Finding a symbol in all shared libraries is much slower because it requires linear scanning of all loaded shared libraries. My modest proposal is to encode the library index with each required symbol to avoid that lin... zX41ZdbW: This is a good idea, and it relates to this work https://github.com/ClickHouse/ClickHouse/pull/110125 to support dlopen from statically built binaries. However, the only goal for now is to open the CUDA library to work with GPU - not proven to work yet.",
+      "fetched_at": "2026-12-16T22:09:13.714830+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50919789",
+      "hn_story_type": "story",
+      "hn_points": "196",
+      "hn_comments_count": "70",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50919789",
+      "hn_item_text": "",
+      "hn_comment_preview": "JdeBP: My immediate thought, which persisted all of the way through reading the paper, is that one cannot really write a paper like this and not acknowledge NTDLL as prior work in the field. Yet this paper only goes back to 1999 in its timeline. The way that Win32 layers over the Rtl and Ldr functions in the Native API is directly analogous, and one can see the same concerns about low coupling and dividing up the ownersh...\nahartmetz: Innovations in the loader? Let me just dump an idea here that I'm too lazy to implement myself... Finding a symbol in a shared library is highly optimized already with gnu_hash and surprisingly fast. Finding a symbol in all shared libraries is much slower because it requires linear scanning of all loaded shared libraries. My modest proposal is to encode the library index with each required symbol to avoid that lin...\nzX41ZdbW: This is a good idea, and it relates to this work https://github.com/ClickHouse/ClickHouse/pull/110125 to support dlopen from statically built binaries. However, the only goal for now is to open the CUDA library to work with GPU - not proven to work yet.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "40",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=16,practical_tech=16,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 16,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 16,
+          "strong_hits": [
+            "index",
+            "api"
+          ],
+          "support_hits": [
+            "library"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "index",
+        "api",
+        "library"
+      ],
+      "detail_slug": "e8465bc2acd10494c72addb3626d3050cb87624c",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T22:09:53.965885+00:00"
+    },
+    {
+      "id": "a1c34bac8592793847fc021604621961594a0225",
+      "title_hash": "9727c2726c96ee9b6da482fb0a8906f9dbc5e293",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "published_at": "2026-12-16T18:45:47+00:00",
+      "summary": "HN story type: story HN points: 156 HN comments: 45 HN top comments: koolba: The 8.4 MiB size of the exfiltration has me wondering if there’s a new dimension of permissions we need for need for access keys: quantity Just like we split out read vs write, restrict tokens to hours or minutes, or even more fine grained, many access patterns already know approximately how much data they will be reading. There’s no reason a temporary access token to be able to download all of history if the inte... Lucasoato: This should be the level of clarity and transparency when dealing with security incidents. Hashicorp (or better, IBM) take note. rvz: Attackers will find any tiny mistake or bug or misconfiguration in your tech stack to exploit to breach your systems. Also the attack of the abliterated AI models is not a joke. [0] Many businesses do not have access to these cyber models and access is very expensive. Each online business will eventually need an army of security engineers using AI to defend themselves against these constant attacks. [0] https://ne...",
+      "fetched_at": "2026-12-16T22:09:13.714830+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50923985",
+      "hn_story_type": "story",
+      "hn_points": "156",
+      "hn_comments_count": "45",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50923985",
+      "hn_item_text": "",
+      "hn_comment_preview": "koolba: The 8.4 MiB size of the exfiltration has me wondering if there’s a new dimension of permissions we need for need for access keys: quantity Just like we split out read vs write, restrict tokens to hours or minutes, or even more fine grained, many access patterns already know approximately how much data they will be reading. There’s no reason a temporary access token to be able to download all of history if the inte...\nLucasoato: This should be the level of clarity and transparency when dealing with security incidents. Hashicorp (or better, IBM) take note.\nrvz: Attackers will find any tiny mistake or bug or misconfiguration in your tech stack to exploit to breach your systems. Also the attack of the abliterated AI models is not a joke. [0] Many businesses do not have access to these cyber models and access is very expensive. Each online business will eventually need an army of security engineers using AI to defend themselves against these constant attacks. [0] https://ne...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=7,strategy_insight=2,industry_business=7",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 7
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "database",
+            "security"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 7,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [
+            "business"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "database",
+        "security"
+      ],
+      "detail_slug": "a1c34bac8592793847fc021604621961594a0225",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T22:09:53.965885+00:00"
+    },
+    {
+      "id": "64b02da556f557d6fc1a9f0a5160e0b86c6331db",
+      "title_hash": "e11c6cf0f41b171fd95be114b329c0cf180ffa68",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "link": "https://www.allstate.com/serviceupdate",
+      "published_at": "2026-12-16T16:22:03+00:00",
+      "summary": "HN story type: story HN points: 349 HN comments: 280 HN top comments: cmiles8: All major companies are seeing the same thing. Allstate is just being more honest and transparent than others. Credit to them for that. neom: \"We reversed late fees and reinstated policies that expired so customers would not be financially harmed or unprotected, even if not related to operational disruptions. If any customers were further impacted by this attack, Allstate will remediate those losses.\" Many countries have regulations on the airline industry that require them to uphold a bunch of obligations when you're travel is impacted due to an issue... ok_major_9889: Literally every single company is dealing with this right now. My company works with both small retailers and large enterprises, and the story is the same: 1. Bots are persistent and getting smarter. They've already figured out how to get past Cloudflare's enterprise edge firewalls in many cases. 2. Vulnerabilities are being discovered dynamically (thanks Artex) and exploited. I predict every company in the world...",
+      "fetched_at": "2026-12-16T22:09:13.714830+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50921788",
+      "hn_story_type": "story",
+      "hn_points": "349",
+      "hn_comments_count": "280",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50921788",
+      "hn_item_text": "",
+      "hn_comment_preview": "cmiles8: All major companies are seeing the same thing. Allstate is just being more honest and transparent than others. Credit to them for that.\nneom: \"We reversed late fees and reinstated policies that expired so customers would not be financially harmed or unprotected, even if not related to operational disruptions. If any customers were further impacted by this attack, Allstate will remediate those losses.\" Many countries have regulations on the airline industry that require them to uphold a bunch of obligations when you're travel is impacted due to an issue...\nok_major_9889: Literally every single company is dealing with this right now. My company works with both small retailers and large enterprises, and the story is the same: 1. Bots are persistent and getting smarter. They've already figured out how to get past Cloudflare's enterprise edge firewalls in many cases. 2. Vulnerabilities are being discovered dynamically (thanks Artex) and exploited. I predict every company in the world...",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "54",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=30,practical_tech=2,tools_agents=0,strategy_insight=2,industry_business=30",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 0,
+        "strategy_insight": 2,
+        "industry_business": 30
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "how to"
+          ],
+          "negative_hits": [
+            "regulation"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [
+            "regulation"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 30,
+          "strong_hits": [
+            "regulation",
+            "enterprise",
+            "customers",
+            "deal"
+          ],
+          "support_hits": [
+            "industry",
+            "company"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + regulation"
+          ],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "regulation",
+        "enterprise",
+        "customers",
+        "deal",
+        "industry",
+        "company",
+        "ai + regulation"
+      ],
+      "detail_slug": "64b02da556f557d6fc1a9f0a5160e0b86c6331db",
+      "is_english_source": true,
+      "sent_at": "2026-12-16T22:09:53.965885+00:00"
+    },
+    {
       "id": "da25e9013ecb4d866ab5bf283fdbac2c1fd64051",
       "title_hash": "1a9d4e278d4481f9700c7af2481bad3b33dffbf8",
       "source": "GeekNews",
@@ -165318,590 +165914,6 @@
       "detail_slug": "fe305dc4ff697abc9b59964906b29bdb75300035",
       "is_english_source": true,
       "sent_at": "2026-10-20T12:26:56.396025+00:00"
-    },
-    {
-      "id": "e4f7f77a8707a163c85a759ecae198649c68c72b",
-      "title_hash": "e4ffe7ddba3aab5f7daade712a00786ef3f44173",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "DeepSeek just open-sourced its inference engine",
-      "link": "https://github.com/deepseek-ai/DeepInfer",
-      "published_at": "2026-10-20T09:08:54+00:00",
-      "summary": "HN story type: story HN points: 685 HN comments: 238 HN top comments: schneehertz: A nuclear bomb \"Based on this framework, we have achieved high-throughput, low-latency large-scale inference services for DeepSeek V4.1 Flash. Currently, the service throughput of a single cluster is 155 trillion tokens/day, and the overall revenue is $38 per card per hour (at off-peak pricing)\" Source: https://zhuanlan.zhihu.com/p/2095560295930508953 wg0: That's Kami Kaze for US frontier labs. There's no way from here for them towards trillion dollar valuations. That's strategic sabotage to say the least. Ban all open weight models! Cried the VCs. yaoke259: Supporting Huawei Ascend 950 NPUs with open source inference code has huge implications in the global AI hardware market. Imagine if all smaller labs now can build on top of this stack and add increasing support for more compatible hardware , software and models. This could seriously challenge NVidias death grip. Although inference is still only a part of all AI workloads and open sourcing training on Huawei chips...",
-      "fetched_at": "2026-10-20T12:24:20.357829+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50163277",
-      "hn_story_type": "story",
-      "hn_points": "685",
-      "hn_comments_count": "238",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50163277",
-      "hn_item_text": "",
-      "hn_comment_preview": "schneehertz: A nuclear bomb \"Based on this framework, we have achieved high-throughput, low-latency large-scale inference services for DeepSeek V4.1 Flash. Currently, the service throughput of a single cluster is 155 trillion tokens/day, and the overall revenue is $38 per card per hour (at off-peak pricing)\" Source: https://zhuanlan.zhihu.com/p/2095560295930508953\nwg0: That's Kami Kaze for US frontier labs. There's no way from here for them towards trillion dollar valuations. That's strategic sabotage to say the least. Ban all open weight models! Cried the VCs.\nyaoke259: Supporting Huawei Ascend 950 NPUs with open source inference code has huge implications in the global AI hardware market. Imagine if all smaller labs now can build on top of this stack and add increasing support for more compatible hardware , software and models. This could seriously challenge NVidias death grip. Although inference is still only a part of all AI workloads and open sourcing training on Huawei chips...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "47",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=23,practical_tech=23,tools_agents=1,strategy_insight=2,industry_business=7",
-      "slot_scores": {
-        "practical_tech": 23,
-        "tools_agents": 1,
-        "strategy_insight": 2,
-        "industry_business": 7
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 23,
-          "strong_hits": [
-            "open source",
-            "framework",
-            "inference",
-            "latency"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "valuation"
-          ],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 7,
-          "strong_hits": [
-            "valuation"
-          ],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "framework",
-        "inference",
-        "latency",
-        "github.com"
-      ],
-      "detail_slug": "e4f7f77a8707a163c85a759ecae198649c68c72b",
-      "is_english_source": true,
-      "sent_at": "2026-10-20T12:26:56.396025+00:00"
-    },
-    {
-      "id": "400360a820cef1113bf201d1ae471849361fd287",
-      "title_hash": "ae7b7a7f2c0736fdc73b987cfff2855eebb75299",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "There is no official XScreenSaver GitHub repository",
-      "link": "https://github.com/xscreensaver-official/xscreensaver",
-      "published_at": "2026-10-20T08:51:31+00:00",
-      "summary": "HN story type: story HN points: 61 HN comments: 39 HN top comments: metropolis_pt2: This fork is great: https://github.com/cowmix/xscreensaver bcvvvy: GitHub is not authoritative and never should be considered as authoritative. Anyone can publish your stuff on there as your name. It’s a huge problem. Glad to see he’s at least put a placeholder on there. throwfaraway135: pros of having a Github repo: * people can find your project easily * stars are a pretty good indicator of authenticity * you can browse, search code right away * a place for people to contact you cons: * some maintenance * people have a place to contact you",
-      "fetched_at": "2026-10-20T12:24:20.357829+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50163142",
-      "hn_story_type": "story",
-      "hn_points": "61",
-      "hn_comments_count": "39",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50163142",
-      "hn_item_text": "",
-      "hn_comment_preview": "metropolis_pt2: This fork is great: https://github.com/cowmix/xscreensaver\nbcvvvy: GitHub is not authoritative and never should be considered as authoritative. Anyone can publish your stuff on there as your name. It’s a huge problem. Glad to see he’s at least put a placeholder on there.\nthrowfaraway135: pros of having a Github repo: * people can find your project easily * stars are a pretty good indicator of authenticity * you can browse, search code right away * a place for people to contact you cons: * some maintenance * people have a place to contact you",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "34",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=10,practical_tech=7,tools_agents=10,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 10,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 10,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "github.com"
-      ],
-      "detail_slug": "400360a820cef1113bf201d1ae471849361fd287",
-      "is_english_source": true,
-      "sent_at": "2026-10-20T12:26:56.396025+00:00"
-    },
-    {
-      "id": "3aa3345b28638eaa47fe39268b49588bc58c6305",
-      "title_hash": "ca9a3fface0e1610424da6daf5de2bb8968ea294",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "An ad-free Android TV",
-      "link": "https://cretezy.com/2026/ad-free-android-tv",
-      "published_at": "2026-10-19T22:32:37+00:00",
-      "summary": "HN story type: story HN points: 272 HN comments: 91 HN top comments: nticompass: When I moved into my apartment, I went to BestBuy and I was actually able to find a \"dumb TV\"! They had ONE in stock, it was Insignia (their house brand) and it was sold as \"open box\". I love it and have had no issues with it. That being said, I use an Nvidia Shield TV Pro connected to it, and I had to do similar steps on that to replace the launcher and install my own apps. I use \"ATV Launcher Pro\" ( https://play... cube00: It was very underhanded of Google to add advertising after the fact. When I have to factory reset the TV I'm reminded of how it used to be before it upgrades. Years later they still haven't [1] updated the screenshots in their Play store page to show the giant 1/3 full screen ads you get now. Replacing the Google launcher (I used ATV Launcher Pro) was one of the best quality of life upgrades I've ever done, if you... Lerc: Seems like we need a good aftermarket OS for our TVs now. What with all of this snazzy AI reverse engineering that people have been doing, how far are we from getting a mostly automated system that can build a clean Android for each TV model? A lot of the difficulties in making 3rd party ROMs for phones are in details like battery life, or weird sensors. It seems like much of that would not be an issue for a TV Ho...",
-      "fetched_at": "2026-10-20T12:24:20.357829+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50158942",
-      "hn_story_type": "story",
-      "hn_points": "272",
-      "hn_comments_count": "91",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50158942",
-      "hn_item_text": "",
-      "hn_comment_preview": "nticompass: When I moved into my apartment, I went to BestBuy and I was actually able to find a \"dumb TV\"! They had ONE in stock, it was Insignia (their house brand) and it was sold as \"open box\". I love it and have had no issues with it. That being said, I use an Nvidia Shield TV Pro connected to it, and I had to do similar steps on that to replace the launcher and install my own apps. I use \"ATV Launcher Pro\" ( https://play...\ncube00: It was very underhanded of Google to add advertising after the fact. When I have to factory reset the TV I'm reminded of how it used to be before it upgrades. Years later they still haven't [1] updated the screenshots in their Play store page to show the giant 1/3 full screen ads you get now. Replacing the Google launcher (I used ATV Launcher Pro) was one of the best quality of life upgrades I've ever done, if you...\nLerc: Seems like we need a good aftermarket OS for our TVs now. What with all of this snazzy AI reverse engineering that people have been doing, how far are we from getting a mostly automated system that can build a clean Android for each TV model? A lot of the difficulties in making 3rd party ROMs for phones are in details like batt...",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "31",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=7,practical_tech=4,tools_agents=-2,strategy_insight=2,industry_business=7",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": -2,
-        "strategy_insight": 2,
-        "industry_business": 7
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 7,
-          "strong_hits": [
-            "launch"
-          ],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "launch",
-        "market"
-      ],
-      "detail_slug": "3aa3345b28638eaa47fe39268b49588bc58c6305",
-      "is_english_source": true,
-      "sent_at": "2026-10-20T12:26:56.396025+00:00"
-    },
-    {
-      "id": "33120c2db7a7a144d9da003b3afaa9f03e342181",
-      "title_hash": "d5fd0bbde79e3b462c4bc068aadc59ceea408661",
-      "source": "GeekNews",
-      "title": "Show GN: YugiTokenBar - AI 코딩 토큰사용량으로 유희왕 카드깡을 하는 macOS 메뉴바 앱",
-      "link": "https://news.hada.io/topic?id=35689",
-      "published_at": "2026-10-20T05:07:51+00:00",
-      "summary": "안녕하세요. AI 코딩 에이전트 토큰사용량만큼 유희왕 카드깡 을 즐길 수 있는 macOS 메뉴바 앱 YugiTokenBar 를 만들었습니다. Claude Code나 Codex를 사용하다 보면 토큰 사용량이 계속 쌓이게 되는데, 이 숫자를 가챠의 설렘과 수집하는 재미로 활용해보면 어떨까 하...",
-      "fetched_at": "2026-10-20T08:15:10.752673+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "70",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=0,tools_agents=25,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 25,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "claude code",
-            "codex",
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "codex",
-        "에이전트",
-        "claude + code"
-      ],
-      "detail_slug": "33120c2db7a7a144d9da003b3afaa9f03e342181",
-      "is_english_source": false,
-      "sent_at": "2026-10-20T08:17:41.530242+00:00"
-    },
-    {
-      "id": "f470fa6aa366f5e9ef8d92d0fd09ee8fc1ccf7d8",
-      "title_hash": "f943426f7003c67c81aef3391d7f2992997caff9",
-      "source": "GeekNews",
-      "title": "Ende의 시작: 커뮤니티 Deno 포크",
-      "link": "https://news.hada.io/topic?id=35688",
-      "published_at": "2026-10-20T05:01:27+00:00",
-      "summary": "Deno 팀이 Cloudflare로 이동 하고 1년 뒤 런타임 개발을 중단하기로 하면서, Deno에 의존해 온 개발자가 커뮤니티 포크 Ende 를 시작함 Ryan Dahl은 Deno가 Node 호환성 에 묶여 큰 문제를 해결하지 못하고 있다고 판단함. 앞으로 1년간 월별 릴리스...",
-      "fetched_at": "2026-10-20T08:15:10.752673+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "판단"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "판단"
-      ],
-      "detail_slug": "f470fa6aa366f5e9ef8d92d0fd09ee8fc1ccf7d8",
-      "is_english_source": false,
-      "sent_at": "2026-10-20T08:17:41.530242+00:00"
-    },
-    {
-      "id": "bf7dc411933a16ee66bf53ab0d0d8913d9778ea2",
-      "title_hash": "58a36c925628e2a753130aa45ee8647c6014db5b",
-      "source": "GeekNews",
-      "title": "광고 없는 Android TV",
-      "link": "https://news.hada.io/topic?id=35697",
-      "published_at": "2026-10-20T07:38:41+00:00",
-      "summary": "Projectivy Launcher 로 홈 화면을, SmartTube 로 YouTube 앱을 교체해 배너와 광고를 없애는 Android TV 구성임 기본 Google TV 인터페이스는 앱 전용 모드(Apps only mode) 에서도 상단 홍보 배너가 남으며, 런처를 변경하는 설정도 없음",
-      "fetched_at": "2026-10-20T08:15:10.752673+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=3,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "launch"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "launch"
-      ],
-      "detail_slug": "bf7dc411933a16ee66bf53ab0d0d8913d9778ea2",
-      "is_english_source": false,
-      "sent_at": "2026-10-20T08:17:41.530242+00:00"
-    },
-    {
-      "id": "630b1bf7fe8582495bfade13ebcc06542c69b333",
-      "title_hash": "16e4afc9f9923de9ce64b57b974fe134545421e8",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Maxwell: A new kind of model that sits between code and hardware",
-      "link": "https://heymaxwell.ai/",
-      "published_at": "2026-10-19T13:47:56+00:00",
-      "summary": "HN story type: story HN points: 56 HN comments: 31 HN post text: Hi HN, I'm Gal from doubleAI. We've built Maxwell, a new kind of frontier model we call a Code Execution Model. It sits between your code and the hardware. No humans in the loop! Maxwell makes the code run faster as it runs, without ever changing a single line. Maxwell sees programs from the inside: traces, profiling information, and the data flowing through them. It adapts dynamically to the environment, including the hardware, what else is running, and what the inputs look like. Code execution models change the way we approach coding. Today, Claude/Codex (and humans) keep re-optimising code for every different use-case hardware and data flow (think of LLM inference engines, like vLLM!). Our bet is that this is unnecessary, suboptimal, and that it does not scale. Instead, we think the right answer is to make code a living, thinking, thing. Early access is open at heymaxwell.ai. Happy to answer questions here. HN top comments: epsylon: There's a lot of claim and so little technical details on that page. How was the formalization of Python accomplished? What formal proof framework do you use? How do you reproduce the optimizations across several instances / runs of the program? (since the source code doesn't change... assuming you don't redo the same work over and over?) What visibility, tracking and logging is there into the actual code running?... mccoyb: Let me say that I like the idea: - verification - superoptimization specialized to a particular piece of hardware - patching binaries while they are running all great That being said, I'm getting some weird vibes from the prose on this site. Little phrases and claims that seem intended for the purposes of marketing, but conflate things with clear technical meaning in confusing ways. For instance: I watched the vid... krmmalik: I read the entire manifesto thinking the discourse about a code execution model would lead to a revelation that this is a model that can reduce bugs in code in realtime and make sure the code runs to the original spec or blueprint. Instead it turned out to be about a model that keeps on optimising code that can go faster and faster over time. That's very exciting in its own right, don't get me wrong, but I was rea...",
-      "fetched_at": "2026-10-20T08:15:10.752673+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50152466",
-      "hn_story_type": "story",
-      "hn_points": "56",
-      "hn_comments_count": "31",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50152466",
-      "hn_item_text": "Hi HN, I'm Gal from doubleAI. We've built Maxwell, a new kind of frontier model we call a Code Execution Model. It sits between your code and the hardware. No humans in the loop! Maxwell makes the code run faster as it runs, without ever changing a single line. Maxwell sees programs from the inside: traces, profiling information, and the data flowing through them. It adapts dynamically to the environment, including the hardware, what else is running, and what the inputs look like. Code execution models change the way we approach coding. Today, Claude/Codex (and humans) keep re-optimising code for every different use-case hardware and data flow (think of LLM inference engines, like vLLM!). Our bet is that this is unnecessary, suboptimal, and that it does not scale. Instead, we think the right answer is to make code a living, thinking, thing. Early access is open at heymaxwell.ai. Happy to answer questions here.",
-      "hn_comment_preview": "epsylon: There's a lot of claim and so little technical details on that page. How was the formalization of Python accomplished? What formal proof framework do you use? How do you reproduce the optimizations across several instances / runs of the program? (since the source code doesn't change... assuming you don't redo the same work over and over?) What visibility, tracking and logging is there into the actual code running?...\nmccoyb: Let me say that I like the idea: - verification - superoptimization specialized to a particular piece of hardware - patching binaries while they are running all great That being said, I'm getting some weird vibes from the prose on this site. Little phrases and claims that seem intended for the purposes of marketing, but conflate things with clear technical meaning in confusing ways. For instance: I watched the vid...\nkrmmalik: I read the entire manifesto thinking the discourse about a code execution model would lead to a revelation that this is a model that can reduce bugs in code in realtime and make sure the code runs to the original spec or blueprint. Instead it turned out to be about a model that keeps on optimising code that can go faster and f...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=25,practical_tech=14,tools_agents=25,strategy_insight=2,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 25,
-        "strategy_insight": 2,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "framework",
-            "inference"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "codex",
-            "ide",
-            "llm"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [
-            "claude + code",
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "codex",
-        "ide",
-        "llm",
-        "claude + code",
-        "ai + coding"
-      ],
-      "detail_slug": "630b1bf7fe8582495bfade13ebcc06542c69b333",
-      "is_english_source": true,
-      "sent_at": "2026-10-20T08:17:41.530242+00:00"
     }
   ],
   "topic_digests": {
