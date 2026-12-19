@@ -1,6 +1,599 @@
 {
   "items": [
     {
+      "id": "12017bb97b722ec6b58b6432f2be5ab6a8b4c0db",
+      "title_hash": "761aec46607298996ad762aa6b0c49f794dd4b61",
+      "source": "GeekNews",
+      "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
+      "link": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-19T02:06:23+00:00",
+      "summary": "Claude에서 네이버 메일을 찾아 읽고, 네이버 캘린더 일정을 조회·등록하고, 일정 장소까지 몇 시에 나서야 하는지 물어볼 수 있게 해 주는 MCP 서버입니다. Claude 데스크톱에서는 Releases의 설치 파일(.mcpb)을 더블클릭한 뒤 네이버 아이디와 애플리케이션 비밀번호만 넣으면 메일과 캘린더를 바로 쓸 수 있습니다. 다른 MCP 클라이언트는 npx naver-mcp setup 으로 설정합니다. 제가 개인 메일과 일정을 네이버에서 관리하는데, 검색 API나 NAVER WORKS용 MCP는 있어도 개인 네이버 메일·캘린더를 다루는 것은 찾지 못해 직접 만들었습니다. 네이버가 공식으로 열어 둔 IMAP, SMTP, CalDAV, 네이버 클라우드 Maps만 사용하고, 메일 발송과 일정 삭제는 기본으로 꺼 두었습니다. 만들면서 확인한 네이버 쪽 동작 중 같은 서비스를 다루는 분께 도움이 될 만한 것만 적습니다. …",
+      "fetched_at": "2026-12-19T11:03:06.141694+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "56",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=11,practical_tech=5,tools_agents=11,strategy_insight=3,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 11,
+        "strategy_insight": 3,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 11,
+          "strong_hits": [
+            "mcp"
+          ],
+          "support_hits": [
+            "setup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "mcp",
+        "setup"
+      ],
+      "detail_slug": "12017bb97b722ec6b58b6432f2be5ab6a8b4c0db",
+      "is_english_source": false,
+      "sent_at": "2026-12-19T11:03:48.629542+00:00"
+    },
+    {
+      "id": "b61b56680994a1aec4b3b7e909a3f82a1085eaab",
+      "title_hash": "ce744d96fb00d04515226f3e63229bb331cf3f3b",
+      "source": "GeekNews",
+      "title": "CockroachDB, 새 버전부터 소스 코드 비공개로 전환",
+      "link": "https://news.hada.io/topic?id=39281&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-19T01:47:38+00:00",
+      "summary": "Cockroach Labs가 CockroachDB 와 고성능 스토리지 엔진 Pebble 의 개발을 비공개 저장소로 옮기고, 새 버전의 소스 코드 공개를 중단함 AI로 공개 코드의 취약점을 발견하고 악용하는 속도 가 보안 패치 배포 속도를 앞지를 수 있다고 판단함 AI를 활용한 소프트웨어 기능 복제 가 쉬워지는 가운데 저작권 등 기존 법적 보호 장치의 불확실성도 커진 점이 결정에 영향을 미침 기존 공개 저장소는 계속 열람할 수 있지만 더 이상 업데이트되지 않으며, CockroachDB 핵심 코드에 대한 외부 코드 기여 도 받지 않음 CockroachDB Software Licens …",
+      "fetched_at": "2026-12-19T11:03:06.141694+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=4,tools_agents=4,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "코드",
+            "성능"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단"
+      ],
+      "detail_slug": "b61b56680994a1aec4b3b7e909a3f82a1085eaab",
+      "is_english_source": false,
+      "sent_at": "2026-12-19T11:03:48.629542+00:00"
+    },
+    {
+      "id": "d0253818d792cf85d54fed393be77842f119fdcc",
+      "title_hash": "18656c92c948f184ec6746d9b377f7bcbdab1447",
+      "source": "GeekNews",
+      "title": "Swarmholler - Anna’s Archive와 다른 도서 및 논문 카탈로그를 오프라인으로 검색",
+      "link": "https://news.hada.io/topic?id=39284&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-19T01:53:38+00:00",
+      "summary": "Anna’s Archive 데이터베이스 덤프와 다른 카탈로그로 SQLite 인덱스 를 구축해 브라우저나 터미널에서 네트워크 연결 없이 검색할 수 있음 파일을 선택하면 해당 파일이 담긴 토렌트 를 찾아 필요한 조각을 내려받고 카탈로그의 해시와 대조해 검증함 DOI가 있는 논문은 로컬 인덱스를 구축하기 전에도 OpenAlex 를 통해 오픈 액세스 PDF를 찾을 수 있음 기본 카탈로그의 첫 빌드에서는 1,186만 건 의 레코드를 1.71 GiB SQLite 파일에 저장했으며, 빌드 중에는 약 11 GiB의 여유 공간이 필요함 자료 보관 방식에 따라 200 kB 논문 한 편에 …",
+      "fetched_at": "2026-12-19T11:03:06.141694+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "sql"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "sql",
+        "코드"
+      ],
+      "detail_slug": "d0253818d792cf85d54fed393be77842f119fdcc",
+      "is_english_source": false,
+      "sent_at": "2026-12-19T11:03:48.629542+00:00"
+    },
+    {
+      "id": "148946b5fda8fb32827a4f2c6544172709a01829",
+      "title_hash": "2ceb76bd600c56497131fd2ad028c0efa9c19b40",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "published_at": "2026-12-18T20:56:56+00:00",
+      "summary": "HN story type: story HN points: 280 HN comments: 111 HN top comments: wilkystyle: It's always the secrets in CI/CD. Curious what the new pattern will be for our industry, going forward. It seems like a second factor for secrets will need to become a standard practice, at least for anything with sensitive read/write (and especially for things like publishing packages, or deploying infrastructure). raphinou: I'm working on an open source multisig solution that would help in these cases. Here's a short overview of the solution: https://asfaload.com/blog/asfaload-intro/ Current state requires to trust the backend, but I'm working on a solution to reach theupdateframework.io level of security. From an earlier comment I wrote on hn: Asfaload takes different technical decisions than sigstore.io: - multisig approach: you ca... gnabgib: Discussion (428 points, 2 days ago, 104 comments) https://news.ycombinator.com/item?id=50923985",
+      "fetched_at": "2026-12-19T11:03:06.141694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50957204",
+      "hn_story_type": "story",
+      "hn_points": "280",
+      "hn_comments_count": "111",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50957204",
+      "hn_item_text": "",
+      "hn_comment_preview": "wilkystyle: It's always the secrets in CI/CD. Curious what the new pattern will be for our industry, going forward. It seems like a second factor for secrets will need to become a standard practice, at least for anything with sensitive read/write (and especially for things like publishing packages, or deploying infrastructure).\nraphinou: I'm working on an open source multisig solution that would help in these cases. Here's a short overview of the solution: https://asfaload.com/blog/asfaload-intro/ Current state requires to trust the backend, but I'm working on a solution to reach theupdateframework.io level of security. From an earlier comment I wrote on hn: Asfaload takes different technical decisions than sigstore.io: - multisig approach: you ca...\ngnabgib: Discussion (428 points, 2 days ago, 104 comments) https://news.ycombinator.com/item?id=50923985",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=26,practical_tech=26,tools_agents=2,strategy_insight=12,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 26,
+        "tools_agents": 2,
+        "strategy_insight": 12,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 26,
+          "strong_hits": [
+            "open source",
+            "framework",
+            "security",
+            "rust"
+          ],
+          "support_hits": [
+            "deploy"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 12,
+          "strong_hits": [
+            "decision",
+            "trust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "industry"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "framework",
+        "security",
+        "rust",
+        "deploy"
+      ],
+      "detail_slug": "148946b5fda8fb32827a4f2c6544172709a01829",
+      "is_english_source": true,
+      "sent_at": "2026-12-19T11:03:48.629542+00:00"
+    },
+    {
+      "id": "d933cbbac30e0de36b673df6d9a6fa8ce0215ce3",
+      "title_hash": "b1c71a0f857522683109bc66fa82e73dcbd5c238",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "published_at": "2026-12-18T21:47:17+00:00",
+      "summary": "HN story type: story HN points: 454 HN comments: 414 HN top comments: aucisson_masque: Incredible. There is no other word for it. If I was rockstar I’d be extremely worry, and I’d try to release it on pc as fast as possible because at the speed it’s going, in a month or two gta 6 will be fully playable on pc and polished. Remember it’s only been 25 days since the executable was released. Fr0styMatt88: Fantastic to finally see this covered again here! I've been watching the GTA 6 pots for some time and honestly, it's one of the most interesting things to happen in the new world of collaborative AI-assisted large scale software development. I honestly think any professional software dev that dismisses this is doing themselves a disservice. This is an amazing technical achievement; follow the whole thing, from the... doboprobodyne: Anyone care to estimate ?how long 'til we have GTBike VI ( https://www.gtbikev.com/ allows a turbo-trainer/exercise bike to function as a game-controller for cycling in GTA V, providing a sandbox experience not available in other cycling trainer games)",
+      "fetched_at": "2026-12-19T11:03:06.141694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50957790",
+      "hn_story_type": "story",
+      "hn_points": "454",
+      "hn_comments_count": "414",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50957790",
+      "hn_item_text": "",
+      "hn_comment_preview": "aucisson_masque: Incredible. There is no other word for it. If I was rockstar I’d be extremely worry, and I’d try to release it on pc as fast as possible because at the speed it’s going, in a month or two gta 6 will be fully playable on pc and polished. Remember it’s only been 25 days since the executable was released.\nFr0styMatt88: Fantastic to finally see this covered again here! I've been watching the GTA 6 pots for some time and honestly, it's one of the most interesting things to happen in the new world of collaborative AI-assisted large scale software development. I honestly think any professional software dev that dismisses this is doing themselves a disservice. This is an amazing technical achievement; follow the whole thing, from the...\ndoboprobodyne: Anyone care to estimate ?how long 'til we have GTBike VI ( https://www.gtbikev.com/ allows a turbo-trainer/exercise bike to function as a game-controller for cycling in GTA V, providing a sandbox experience not available in other cycling trainer games)",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "41",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=17,practical_tech=9,tools_agents=17,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 17,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "sandbox"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 17,
+          "strong_hits": [
+            "ai-assisted",
+            "sandbox",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ai-assisted",
+        "sandbox",
+        "cli"
+      ],
+      "detail_slug": "d933cbbac30e0de36b673df6d9a6fa8ce0215ce3",
+      "is_english_source": true,
+      "sent_at": "2026-12-19T11:03:48.629542+00:00"
+    },
+    {
+      "id": "3acf25862be7d1ed8e5202ebb5e8ba0063426364",
+      "title_hash": "32d7d9d81edfa7b1273694d2207803f89bf515fe",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "published_at": "2026-12-18T16:15:01+00:00",
+      "summary": "HN story type: story HN points: 680 HN comments: 393 HN top comments: markhermeling: Exciting times! Formal methods is a proven path forward for software. Ada SPARK has been using formal methods for over 3 decades. The latest version of SPARK (available in open source from https://alire.ada.dev ) very powerful, flexible and easy to use. It combines the GNAT Ada compiler with gnatprove to prove a) absence of runtime errors and b) functional correctness statically. SPARK has shown a > 20x reduction... iand675: Ok, I hadn't planned on announcing this in competition with a language variant announced by Anthropic, but I just announced Cinch as a prerelease language/compiler. I think it aims to solve a number of the same problems, although with a much heavier functional programming leaning, and without the benefit of ~unlimited tokens. Anyhow, shooting my shot: https://www.iankduncan.com/engineering/2026-11-24-introducin... sujayakar: hey all! ben driscoll ( https://benjamindriscoll.com/ ), rohan yadav ( https://rohany.github.io/ ), and I created rattle, and we're happy to answer questions here. we're sharing this early as a research artifact to share the ideas and seek feedback on the language. and, of course, if you're interested in working with our team, please email me at @anthropic.com :)",
+      "fetched_at": "2026-12-19T11:03:06.141694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50953345",
+      "hn_story_type": "story",
+      "hn_points": "680",
+      "hn_comments_count": "393",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50953345",
+      "hn_item_text": "",
+      "hn_comment_preview": "markhermeling: Exciting times! Formal methods is a proven path forward for software. Ada SPARK has been using formal methods for over 3 decades. The latest version of SPARK (available in open source from https://alire.ada.dev ) very powerful, flexible and easy to use. It combines the GNAT Ada compiler with gnatprove to prove a) absence of runtime errors and b) functional correctness statically. SPARK has shown a > 20x reduction...\niand675: Ok, I hadn't planned on announcing this in competition with a language variant announced by Anthropic, but I just announced Cinch as a prerelease language/compiler. I think it aims to solve a number of the same problems, although with a much heavier functional programming leaning, and without the benefit of ~unlimited tokens. Anyhow, shooting my shot: https://www.iankduncan.com/engineering/2026-11-24-introducin...\nsujayakar: hey all! ben driscoll ( https://benjamindriscoll.com/ ), rohan yadav ( https://rohany.github.io/ ), and I created rattle, and we're happy to answer questions here. we're sharing this early as a research artifact to share the ideas and seek feedback on the language. and, of course, if you're interested in working with our t...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "46",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=22,practical_tech=22,tools_agents=10,strategy_insight=4,industry_business=-3",
+      "slot_scores": {
+        "practical_tech": 22,
+        "tools_agents": 10,
+        "strategy_insight": 4,
+        "industry_business": -3
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 22,
+          "strong_hits": [
+            "open source",
+            "compiler",
+            "runtime"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 10,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -3,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "compiler",
+            "runtime"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "compiler",
+        "runtime",
+        "github.com"
+      ],
+      "detail_slug": "3acf25862be7d1ed8e5202ebb5e8ba0063426364",
+      "is_english_source": true,
+      "sent_at": "2026-12-19T11:03:48.629542+00:00"
+    },
+    {
+      "id": "8416c5df7a89fb5c8d9a5d57b27fcb5113de135c",
+      "title_hash": "139f6230794f792584545b8b04729d8f40a58081",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Making Firecracker Deterministic",
+      "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
+      "published_at": "2026-12-16T19:22:23+00:00",
+      "summary": "HN story type: story HN points: 46 HN comments: 5 HN top comments: arcza: Good write up albeit a bit long. We love Firecracker at my startup ( https://corelatency.com ) and use it heavily for our Flash VM cloud. mmnfrdmcx: We are using smolVM [1] for our project [2]. I am not afiliated with smolVM apart from using it, but I can very highly recommend it, incredibly stable and deterministic and incredibly fast moving. I reported 2 bugs upstream and both times they got fixed within 48 hours with a release. 1: https://github.com/smol-machines/smolvm 2: https://github.com/causalens-labs/computronium cors-fls: It reminded me of RewindVM [1] which is a similar project. If I understand correctly, the difference is that RewindVM patches KVM directly instead of Firecracker. I am not knowledgeable enough to compare them but RewindVM seems simpler to use. 1: https://rewindvm.dev/",
+      "fetched_at": "2026-12-19T11:03:06.141694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50924597",
+      "hn_story_type": "story",
+      "hn_points": "46",
+      "hn_comments_count": "5",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50924597",
+      "hn_item_text": "",
+      "hn_comment_preview": "arcza: Good write up albeit a bit long. We love Firecracker at my startup ( https://corelatency.com ) and use it heavily for our Flash VM cloud.\nmmnfrdmcx: We are using smolVM [1] for our project [2]. I am not afiliated with smolVM apart from using it, but I can very highly recommend it, incredibly stable and deterministic and incredibly fast moving. I reported 2 bugs upstream and both times they got fixed within 48 hours with a release. 1: https://github.com/smol-machines/smolvm 2: https://github.com/causalens-labs/computronium\ncors-fls: It reminded me of RewindVM [1] which is a similar project. If I understand correctly, the difference is that RewindVM patches KVM directly instead of Firecracker. I am not knowledgeable enough to compare them but RewindVM seems simpler to use. 1: https://rewindvm.dev/",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "36",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=12,practical_tech=9,tools_agents=2,strategy_insight=2,industry_business=12",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": 12
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "latency"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 12,
+          "strong_hits": [
+            "release",
+            "startup"
+          ],
+          "support_hits": [
+            "startup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "release",
+        "startup"
+      ],
+      "detail_slug": "8416c5df7a89fb5c8d9a5d57b27fcb5113de135c",
+      "is_english_source": true,
+      "sent_at": "2026-12-19T11:03:48.629542+00:00"
+    },
+    {
       "id": "e83747ec50c30ff7dcf8762894283431c04060ce",
       "title_hash": "432106ce55184836228eeba8b8a8f8ddaddc39ea",
       "source": "GeekNews",
@@ -165319,570 +165912,6 @@
       "detail_slug": "e1751ea9fc2ada5be2361b2022bab7e57e05eb59",
       "is_english_source": true,
       "sent_at": "2026-10-23T02:44:51.584829+00:00"
-    },
-    {
-      "id": "0980cd48b82865c147a056cad7c0f0f903744657",
-      "title_hash": "02be79b2b25ecabd46cd5a93274a9c67aca5fc51",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The foolishness of \"natural language programming\" (1978)",
-      "link": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html",
-      "published_at": "2026-10-23T00:52:01+00:00",
-      "summary": "HN story type: story HN points: 38 HN comments: 36 HN top comments: nickm12: I send this article to everyone who tells me how English is now a high-level programming language, the next step up the chain from machine language to . This analogy tends to be followed by \"Just like most programmers never look at assembly code, looking at higher-level source code is going to become rare\". Dijkstra's arguments tend not to change their minds. I think the analogy takes hold because there is a kerne... hintymad: What Dijkstra said still holds true, and the essence is consistent with Brooks' discussion on essential complexity vs accidental complexity. I do think one thing has changed, though: when someone asks AI to implement XXX with very vague English, the implicit ask is picking the best[1] ever solution that someone else has done to solve XXX. For instance, if I ask AI to extract the Japanese subtitle of Shirojima show... riknos314: > I suspect that machines to be programmed in our native tongues —be it Dutch, English, American, French, German, or Swahili— are as damned difficult to make as they would be to use. He's still quite correct. I generally see a machine as being \"programmed in\" whatever is tracked in source control. So as long as your git repo is tracking changes in Java, that's still programmed in Java, even if the Java was generat...",
-      "fetched_at": "2026-10-23T02:42:21.996579+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50203161",
-      "hn_story_type": "story",
-      "hn_points": "38",
-      "hn_comments_count": "36",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50203161",
-      "hn_item_text": "",
-      "hn_comment_preview": "nickm12: I send this article to everyone who tells me how English is now a high-level programming language, the next step up the chain from machine language to . This analogy tends to be followed by \"Just like most programmers never look at assembly code, looking at higher-level source code is going to become rare\". Dijkstra's arguments tend not to change their minds. I think the analogy takes hold because there is a kerne...\nhintymad: What Dijkstra said still holds true, and the essence is consistent with Brooks' discussion on essential complexity vs accidental complexity. I do think one thing has changed, though: when someone asks AI to implement XXX with very vague English, the implicit ask is picking the best[1] ever solution that someone else has done to solve XXX. For instance, if I ask AI to extract the Japanese subtitle of Shirojima show...\nriknos314: > I suspect that machines to be programmed in our native tongues —be it Dutch, English, American, French, German, or Swahili— are as damned difficult to make as they would be to use. He's still quite correct. I generally see a machine as being \"programmed in\" whatever is tracked in source control. So as long as your git rep...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "31",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=7,practical_tech=4,tools_agents=7,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 7,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide"
-      ],
-      "detail_slug": "0980cd48b82865c147a056cad7c0f0f903744657",
-      "is_english_source": true,
-      "sent_at": "2026-10-23T02:44:51.584829+00:00"
-    },
-    {
-      "id": "f36b794a0783874bf8f92cc3f896c8477f8652f5",
-      "title_hash": "727ad406100c993b31f5e6b05355061a5292a22b",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Docker is weird",
-      "link": "https://codeandcake.dev/posts/2026-10-22-docker-is-weird",
-      "published_at": "2026-10-22T23:45:56+00:00",
-      "summary": "HN story type: story HN points: 162 HN comments: 70 HN top comments: shykes: Hi, I'm the creator of Docker and came across this post. It's always fun to see other engineers think about how you designed a system. I haven't been involved in developing Docker in many years, but it's a fun trip down memory lane. I'm happy to answer any questions you may have. adrianlee_dev: This is a better way to understand it: we can think of a container as an isolated process. When deploying containers, having a clear understanding of the boundaries between containers and the host machine in terms of permissions, resources, and data is extremely helpful for troubleshooting issues. slowin: I prefer Podman most of the time, but Docker is/was amazing and a great DX put on top of the so called \"5 different linux kernel features in trenchcoat\". That's the selling point, it's super lightweight and takes full advantage of the OS features that were already there (or being developed) but were awkward to use and required tons of specialized knowledge.",
-      "fetched_at": "2026-10-23T02:42:21.996579+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50202681",
-      "hn_story_type": "story",
-      "hn_points": "162",
-      "hn_comments_count": "70",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50202681",
-      "hn_item_text": "",
-      "hn_comment_preview": "shykes: Hi, I'm the creator of Docker and came across this post. It's always fun to see other engineers think about how you designed a system. I haven't been involved in developing Docker in many years, but it's a fun trip down memory lane. I'm happy to answer any questions you may have.\nadrianlee_dev: This is a better way to understand it: we can think of a container as an isolated process. When deploying containers, having a clear understanding of the boundaries between containers and the host machine in terms of permissions, resources, and data is extremely helpful for troubleshooting issues.\nslowin: I prefer Podman most of the time, but Docker is/was amazing and a great DX put on top of the so called \"5 different linux kernel features in trenchcoat\". That's the selling point, it's super lightweight and takes full advantage of the OS features that were already there (or being developed) but were awkward to use and required tons of specialized knowledge.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "46",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=22,practical_tech=22,tools_agents=2,strategy_insight=2,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 22,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 22,
-          "strong_hits": [
-            "container",
-            "docker"
-          ],
-          "support_hits": [
-            "deploy"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "docker + container"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "docker"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "container",
-        "docker",
-        "deploy",
-        "docker + container"
-      ],
-      "detail_slug": "f36b794a0783874bf8f92cc3f896c8477f8652f5",
-      "is_english_source": true,
-      "sent_at": "2026-10-23T02:44:51.584829+00:00"
-    },
-    {
-      "id": "fe39436ffd920b1975bab31cd4aa8062cdf91f8f",
-      "title_hash": "e8134f871250f0f4205ef7deb2595eb284269a5c",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Woman faces six years in prison over Cash App account she never opened",
-      "link": "https://www.techspot.com/news/114296-woman-spends-three-nights-jail-faces-six-years.html",
-      "published_at": "2026-10-22T13:11:00+00:00",
-      "summary": "HN story type: story HN points: 532 HN comments: 544 HN top comments: benjiro29: * authorities have offered Smith a plea deal including a $1,000 fine, $1,000 in restitution and three years' probation.* This is the goal ... They know they are at fault but admitting they made a mistake is damaging to careers. In a lot of cases a carrot is dangled in front of people ... You can wast a lot of time (and money) fighting for your innocent, and take the risk your still going to get convicted. Or you c... squidbeak: > Meanwhile, authorities have offered Smith a plea deal including a $1,000 fine, $1,000 in restitution and three years' probation. She has refused, saying she is innocent. This is nuts. Is it possible US prosecutors give so few shits about justice? Roark66: It will never stop until prosecutors/police become liable for gross negligence.",
-      "fetched_at": "2026-10-23T02:42:21.996579+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50194833",
-      "hn_story_type": "story",
-      "hn_points": "532",
-      "hn_comments_count": "544",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50194833",
-      "hn_item_text": "",
-      "hn_comment_preview": "benjiro29: * authorities have offered Smith a plea deal including a $1,000 fine, $1,000 in restitution and three years' probation.* This is the goal ... They know they are at fault but admitting they made a mistake is damaging to careers. In a lot of cases a carrot is dangled in front of people ... You can wast a lot of time (and money) fighting for your innocent, and take the risk your still going to get convicted. Or you c...\nsquidbeak: > Meanwhile, authorities have offered Smith a plea deal including a $1,000 fine, $1,000 in restitution and three years' probation. She has refused, saying she is innocent. This is nuts. Is it possible US prosecutors give so few shits about justice?\nRoark66: It will never stop until prosecutors/police become liable for gross negligence.",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "31",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 2,
-        "strategy_insight": 7,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "career"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "deal"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "career"
-      ],
-      "detail_slug": "fe39436ffd920b1975bab31cd4aa8062cdf91f8f",
-      "is_english_source": true,
-      "sent_at": "2026-10-23T02:44:51.584829+00:00"
-    },
-    {
-      "id": "e406b559e36e83c511c555370fb8024c7fb24c15",
-      "title_hash": "12dde3c9f3803abe042b1acdc2a50df956797732",
-      "source": "GeekNews",
-      "title": "OpenShell - AI 에이전트의 파일과 네트워크 접근을 제어하는 NVIDIA 런타임",
-      "link": "https://news.hada.io/topic?id=35833",
-      "published_at": "2026-10-22T21:40:00+00:00",
-      "summary": "AI 에이전트에게 작업 권한을 주면서도 파일과 비밀정보, 네트워크 접근 범위를 제한 하는 NVIDIA의 오픈소스 런타임. 에이전트별 정책을 선언하고 실행 중 강제 적용 각 에이전트를 격리된 샌드박스에서 실행 하며, 커널 수준에서 파일 접근과 시스템 호출을 제한. ...",
-      "fetched_at": "2026-10-22T22:33:58.168834+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "e406b559e36e83c511c555370fb8024c7fb24c15",
-      "is_english_source": false,
-      "sent_at": "2026-10-22T22:36:10.490803+00:00"
-    },
-    {
-      "id": "037b0d0f2b8015fed11f99b2b877faa24dcb9947",
-      "title_hash": "b50c7f2cb0b30308e3753e4e5558c5d887046fa5",
-      "source": "GeekNews",
-      "title": "eMudhra, 인증기관 개인 키 사고 후 글로벌 SSL/TLS 인증서 사업 철수",
-      "link": "https://news.hada.io/topic?id=35817",
-      "published_at": "2026-10-22T15:42:53+00:00",
-      "summary": "eMudhra가 글로벌 SSL/TLS 인증서 사업에서 자발적으로 철수하기로 결정 . 최근 인증기관 개인 키 사고를 겪은 가운데, 기업용 솔루션과 다른 디지털 신뢰 서비스에 집중할 계획 해당 사업은 전체 글로벌 매출의 약 1% . 데이터 주권과 규정 준수에 드는 비용이 늘고...",
-      "fetched_at": "2026-10-22T22:33:58.168834+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "신뢰"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "기업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "신뢰"
-      ],
-      "detail_slug": "037b0d0f2b8015fed11f99b2b877faa24dcb9947",
-      "is_english_source": false,
-      "sent_at": "2026-10-22T22:36:10.490803+00:00"
-    },
-    {
-      "id": "8684815c94c04d37310b912f9f7663d38ba61fab",
-      "title_hash": "437d776ab1ef0e0ff8576d4ae04467e378c30178",
-      "source": "GeekNews",
-      "title": "캐나다 하원의원들, 도박 광고 제한 추진",
-      "link": "https://news.hada.io/topic?id=35831",
-      "published_at": "2026-10-22T20:34:18+00:00",
-      "summary": "캐나다 연방 하원이 스포츠 베팅 광고의 전국적 규제 체계 를 마련하는 법안 S-211 을 추진 중이며, 캐나다 문화유산 상임위원회가 다음 주 표결할 예정임 2026년 NHL 플레이오프 7경기 분석에서 도박 홍보 메시지 약 3,000건 이 확인됐으며, 이 중 ...",
-      "fetched_at": "2026-10-22T22:33:58.168834+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=3,industry_business=5",
-      "slot_scores": {
-        "practical_tech": -4,
-        "tools_agents": 0,
-        "strategy_insight": 3,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "규제"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "규제"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "규제"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "규제"
-      ],
-      "detail_slug": "8684815c94c04d37310b912f9f7663d38ba61fab",
-      "is_english_source": false,
-      "sent_at": "2026-10-22T22:36:10.490803+00:00"
-    },
-    {
-      "id": "27a838f26cdedbe507ec55fb2ff15f6cf54646d3",
-      "title_hash": "2ea4e8794ab04a1606f7baabf42f96b7038ee823",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Uberblok – an interactive museum of ZFS internals",
-      "link": "https://uberblok.storagebits.workers.dev/",
-      "published_at": "2026-10-21T13:04:25+00:00",
-      "summary": "HN story type: story HN points: 63 HN comments: 20 HN post text: I've worked for a long time in the storage field during my career and ZFS is the piece of engineering I admire most in that space. I wanted a way to pay homage to it and to explore and better understand its internals. So I built Uberblok: a museum of ZFS. A deep dive into copy-on-write, txgs, vdevs, RAID-Z, snapshots, the ARC, metaslabs, the ZIL, send/receive with explanations and animated diagrams. I'm sure people here know these internals better than I do, so corrections are very welcome. I built it with my agent swarm organization, Algotitan. I hope you'll enjoy the deep dive into Uberblok as much as I do. Museum: https://uberblok.storagebits.workers.dev Repo: https://github.com/algotitanhq/uberblok HN top comments: QuantumNomad_: I absolutely love ZFS. I use it on FreeBSD for all disks on the whole system, including the ones that FreeBSD itself is installed on, and I use it with some disks on Linux and with most of my external disks with macOS. In an alternative universe, Mac OS X would have gotten ZFS shipped with the base install back in 2007, and presumably we’d then still have that to this day. In our universe that ended up not happeni... drewg123: I'd love ZFS a lot more if it weren't for the ARC. Using ARC means that ZFS caches stuff outside the kernel page cache. That in turn means that sendfile is no longer zero-copy when data originates on ZFS, making it a non-starter for content drives for our CDN workload. cbarrick: Genuinely cool, but the LLM-speak started to wear on me. An editing pass to make the prose less \"punchy\" would be great.",
-      "fetched_at": "2026-10-22T22:33:58.168834+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50180257",
-      "hn_story_type": "story",
-      "hn_points": "63",
-      "hn_comments_count": "20",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50180257",
-      "hn_item_text": "I've worked for a long time in the storage field during my career and ZFS is the piece of engineering I admire most in that space. I wanted a way to pay homage to it and to explore and better understand its internals. So I built Uberblok: a museum of ZFS. A deep dive into copy-on-write, txgs, vdevs, RAID-Z, snapshots, the ARC, metaslabs, the ZIL, send/receive with explanations and animated diagrams. I'm sure people here know these internals better than I do, so corrections are very welcome. I built it with my agent swarm organization, Algotitan. I hope you'll enjoy the deep dive into Uberblok as much as I do. Museum: https://uberblok.storagebits.workers.dev Repo: https://github.com/algotitanhq/uberblok",
-      "hn_comment_preview": "QuantumNomad_: I absolutely love ZFS. I use it on FreeBSD for all disks on the whole system, including the ones that FreeBSD itself is installed on, and I use it with some disks on Linux and with most of my external disks with macOS. In an alternative universe, Mac OS X would have gotten ZFS shipped with the base install back in 2007, and presumably we’d then still have that to this day. In our universe that ended up not happeni...\ndrewg123: I'd love ZFS a lot more if it weren't for the ARC. Using ARC means that ZFS caches stuff outside the kernel page cache. That in turn means that sendfile is no longer zero-copy when data originates on ZFS, making it a non-starter for content drives for our CDN workload.\ncbarrick: Genuinely cool, but the LLM-speak started to wear on me. An editing pass to make the prose less \"punchy\" would be great.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "45",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=21,practical_tech=21,tools_agents=14,strategy_insight=7,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 21,
-        "tools_agents": 14,
-        "strategy_insight": 7,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 21,
-          "strong_hits": [
-            "storage",
-            "show hn",
-            "cache"
-          ],
-          "support_hits": [
-            "deep dive"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "career"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "storage",
-        "show hn",
-        "cache",
-        "deep dive"
-      ],
-      "detail_slug": "27a838f26cdedbe507ec55fb2ff15f6cf54646d3",
-      "is_english_source": true,
-      "sent_at": "2026-10-22T22:36:10.490803+00:00"
     }
   ],
   "topic_digests": {
