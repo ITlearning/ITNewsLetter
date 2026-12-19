@@ -1,6 +1,559 @@
 {
   "items": [
     {
+      "id": "2d0f6660ae8ef34756c246e53e5c8d812530dfe6",
+      "title_hash": "242d154fc28da002438b02d36a3f1b1d9ae39ae6",
+      "source": "GeekNews",
+      "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
+      "link": "https://news.hada.io/topic?id=39303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-19T12:59:46+00:00",
+      "summary": "OpenAI가 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자의 파악 정도를 측정 대량 반복 작업을 빼고도 에이전트의 설계 결정은 16배로 늘었고(같은 기간 사용량은 8배), 에이전트는 자기 결정 가운데 절반이 안 되는 것만 최종 답에 밝힘 연구자 94명에게 자기 작업에서 내려진 결정을 물은 결과 43%는 \"모름\", 답한 문항의 정답률은 45%(셋 중 하나를 고르는 문제라 무작위 기준 33%) 연구자가 나중에 이의를 제기한 결정은 약 6%이고, 이의 제기까지 걸린 시간의 …",
+      "fetched_at": "2026-12-19T15:07:12.184269+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "59",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=0,tools_agents=14,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 14,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "codex",
+        "에이전트"
+      ],
+      "detail_slug": "2d0f6660ae8ef34756c246e53e5c8d812530dfe6",
+      "is_english_source": false,
+      "sent_at": "2026-12-19T15:07:54.911490+00:00"
+    },
+    {
+      "id": "b1d37fc5a03e8dcfffcf6c1edc6d4ee3f1492c21",
+      "title_hash": "d0665b22dd4b5549651b4132fb07c8d6fd9d3a8b",
+      "source": "GeekNews",
+      "title": "Show GN: nest-ultrafast - NestJS 앱을 코드 수정 없이 실행 파일 하나로 빌드하기",
+      "link": "https://news.hada.io/topic?id=39301&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-19T11:44:29+00:00",
+      "summary": "NestJS 앱을 코드 수정 없이 실행 파일 하나로 만들어주는 빌드 도구를 만들고 있어서 소개드립니다. 아직 pre-alpha라 실서비스에 쓸 단계는 아니고, 피드백을 받고 싶어서 올립니다. 어떤 도구인가요 nest build 대신 npx nest-ultrafast build 를 쓰면 ./dist/app 실행 파일 하나가 나옵니다. 실행할 때 Node.js와 node_modules 가 필요 없습니다. 기본 빌드는 미리 빌드한 엔진을 npm으로 받아 앱을 붙이는 방식이라 Rust 설치도 필요 없습니다. Nest가 켜질 때마다 반복하던 일(모듈 훑기, 데코레이터 읽기, 의존성 연결)을 빌드할 때 …",
+      "fetched_at": "2026-12-19T15:07:12.184269+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust",
+        "코드"
+      ],
+      "detail_slug": "b1d37fc5a03e8dcfffcf6c1edc6d4ee3f1492c21",
+      "is_english_source": false,
+      "sent_at": "2026-12-19T15:07:54.911490+00:00"
+    },
+    {
+      "id": "f95a280504ee8954b8b120a0adc57807e400470d",
+      "title_hash": "bd410f6e87d203bc621c188f83871ac0246d9d40",
+      "source": "GeekNews",
+      "title": "Git, 3.0 출시 준비 중",
+      "link": "https://news.hada.io/topic?id=39298&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-19T10:02:12+00:00",
+      "summary": "Git 3.0 은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 SHA-256 으로 변경할 계획임 현재 SHA-256 저장소와 SHA-1 저장소 간에는 푸시/풀이 불가능 하며, 기존 저장소의 해시 형식을 제자리에서 변환하는 방법도 공식적으로 지원하지 않음 두 해시 형식의 객체 ID를 연결하는 변환 테이블 로 상호운용성을 확보하는 방안을 논의 중이지만, 3.0 출시 전 충분한 테스트 시간을 확보할 수 있을지는 불확실함 Git 3.0에서는 참조 저장 방식도 reftable 로 변경하고, 일부 훅 실행을 제한하며 폐기 예정 명령어 두 개를 제 …",
+      "fetched_at": "2026-12-19T15:07:12.184269+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "출시"
+      ],
+      "detail_slug": "f95a280504ee8954b8b120a0adc57807e400470d",
+      "is_english_source": false,
+      "sent_at": "2026-12-19T15:07:54.911490+00:00"
+    },
+    {
+      "id": "421d852be12b2da7a1f61faf55fc05678fe07181",
+      "title_hash": "8d7f25105dec423a0fefa4b0451c348d5c176c58",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "published_at": "2026-12-19T01:31:44+00:00",
+      "summary": "HN story type: story HN points: 331 HN comments: 206 HN top comments: Grombobulous: The performance here is relatively impressive. That said, a Mac is just not the platform for gaming. Whether it’s native macOS performance or this Linux build, you will get significantly better performance on a sub-$2500 RTX 5070Ti laptop on the PC side. This M5 Max 16” MacBook Pro is a $4400 computer that is very poorly optimized for gaming. The screen is not what you want for gaming where in this price range you... ecliptik: Different game and not AAA, but Claude ported Selaco [1][2] for me to Apple Silicon and Vulkan with OpenGL fallback in just a few hours this week. Hits +100fps on my 2021 Macbook Pro M1 and is a lot of fun. 1. https://selacogame.com/ 2. https://github.com/ecliptik/GZSelaco/tree/macos-arm64-public cwaffles: This was done with Aurora linux on 16in M5 Max Macbook Pro https://aurorasilicon.org/",
+      "fetched_at": "2026-12-19T15:07:12.184269+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50960211",
+      "hn_story_type": "story",
+      "hn_points": "331",
+      "hn_comments_count": "206",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50960211",
+      "hn_item_text": "",
+      "hn_comment_preview": "Grombobulous: The performance here is relatively impressive. That said, a Mac is just not the platform for gaming. Whether it’s native macOS performance or this Linux build, you will get significantly better performance on a sub-$2500 RTX 5070Ti laptop on the PC side. This M5 Max 16” MacBook Pro is a $4400 computer that is very poorly optimized for gaming. The screen is not what you want for gaming where in this price range you...\necliptik: Different game and not AAA, but Claude ported Selaco [1][2] for me to Apple Silicon and Vulkan with OpenGL fallback in just a few hours this week. Hits +100fps on my 2021 Macbook Pro M1 and is a lot of fun. 1. https://selacogame.com/ 2. https://github.com/ecliptik/GZSelaco/tree/macos-arm64-public\ncwaffles: This was done with Aurora linux on 16in M5 Max Macbook Pro https://aurorasilicon.org/",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=9,tools_agents=12,strategy_insight=2,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "performance"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "cli"
+      ],
+      "detail_slug": "421d852be12b2da7a1f61faf55fc05678fe07181",
+      "is_english_source": true,
+      "sent_at": "2026-12-19T15:07:54.911490+00:00"
+    },
+    {
+      "id": "d2e44c699b0f0beb4d34cc1d6be8086d24afd8bd",
+      "title_hash": "79adc69e5e3ae151896c748aec3c3e5cead57b09",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "link": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "published_at": "2026-12-17T00:35:08+00:00",
+      "summary": "HN story type: story HN points: 15 HN comments: 3 HN top comments: comrade1234: \"Consuming turtle meat was banned in the United States on the federal level in 1973...\" Is this still the case? I've seen it in menus.",
+      "fetched_at": "2026-12-19T15:07:12.184269+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50928555",
+      "hn_story_type": "story",
+      "hn_points": "15",
+      "hn_comments_count": "3",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50928555",
+      "hn_item_text": "",
+      "hn_comment_preview": "comrade1234: \"Consuming turtle meat was banned in the United States on the federal level in 1973...\" Is this still the case? I've seen it in menus.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rag"
+      ],
+      "detail_slug": "d2e44c699b0f0beb4d34cc1d6be8086d24afd8bd",
+      "is_english_source": true,
+      "sent_at": "2026-12-19T15:07:54.911490+00:00"
+    },
+    {
+      "id": "ad2e6af46e00a9ef867bbab50a1c2fd66d8abc9b",
+      "title_hash": "c4882b5084ca8b2f5b905c45731716cace928b63",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "The Interactive Guide to Unicycling",
+      "link": "https://vale.rocks/posts/unicycle-guide",
+      "published_at": "2026-12-17T06:03:55+00:00",
+      "summary": "HN story type: story HN points: 25 HN comments: 6 HN top comments: CarVac: I never learned to idle. I was hoping this would cover that. erelong: unicycles are fun something could be said about wheel size; 20\" is a common one but 36\" has been used for like double the speed for a similar amount of effort and is used for longer distance riding, whereas the smaller wheel ones are more agile for doing \"tricks\" dominotw: i am not the most body aware person but i was able to learn euc by practicing at one of those padded childrens playground. I was able to learn it in about half hr after struggling for days.",
+      "fetched_at": "2026-12-19T15:07:12.184269+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50931450",
+      "hn_story_type": "story",
+      "hn_points": "25",
+      "hn_comments_count": "6",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50931450",
+      "hn_item_text": "",
+      "hn_comment_preview": "CarVac: I never learned to idle. I was hoping this would cover that.\nerelong: unicycles are fun something could be said about wheel size; 20\" is a common one but 36\" has been used for like double the speed for a similar amount of effort and is used for longer distance riding, whereas the smaller wheel ones are more agile for doing \"tricks\"\ndominotw: i am not the most body aware person but i was able to learn euc by practicing at one of those padded childrens playground. I was able to learn it in about half hr after struggling for days.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=6,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 6,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "guide"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "cli"
+      ],
+      "detail_slug": "ad2e6af46e00a9ef867bbab50a1c2fd66d8abc9b",
+      "is_english_source": true,
+      "sent_at": "2026-12-19T15:07:54.911490+00:00"
+    },
+    {
+      "id": "eb58d9b3fd9448a1c2d52478813c161af19b85db",
+      "title_hash": "34a93b76a8b263ab9c1b811d2c2f1ff95fcf5164",
+      "source": "Yozm IT",
+      "title": "AI가 코드 짜는 시대, 내가 Rust를 고른 이유",
+      "link": "https://yozm.wishket.com/magazine/detail/4081",
+      "published_at": "",
+      "summary": "AI가 코드를 쓰는 시대, 언어를 고른다는 건 '어떤 언어가 빠른지'가 아니라 '누가 실수를 잡아 주는지'의 문제에 가깝다. 사람이 다 읽을 수 없는 양의 코드가 나오는 시대에, 검수자는 사람이 아니라 컴파일러여야 했다는 판단으로 CLI 도구 brgr을 Rust로 만들고 64일 동안 95번 릴리스했다. 아무도 읽지 않은 PR에서 상수를 import하지 않아 생긴 조용한 버그를 컴파일러가 잡아낸 장면, 그리고 리눅스 CI만 실패했던 11월의 대가도 함께 짚는다. 그래서 지금, 언제 Rust를 고르고 언제 다른 언어를 골라야 할까.",
+      "fetched_at": "2026-12-19T15:07:12.184269+00:00",
+      "source_priority_boost": "10",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "19",
+      "priority_signal": "slot=strategy_insight,boost=10,slot_score=9,practical_tech=7,tools_agents=6,strategy_insight=9,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 6,
+        "strategy_insight": 9,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 6,
+          "strong_hits": [
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 9,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [
+            "실수"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단",
+        "실수"
+      ],
+      "detail_slug": "eb58d9b3fd9448a1c2d52478813c161af19b85db",
+      "is_english_source": false,
+      "sent_at": "2026-12-19T15:07:54.911490+00:00"
+    },
+    {
       "id": "12017bb97b722ec6b58b6432f2be5ab6a8b4c0db",
       "title_hash": "761aec46607298996ad762aa6b0c49f794dd4b61",
       "source": "GeekNews",
@@ -165343,575 +165896,6 @@
       "detail_slug": "aa61af588c05c6d5737c95f058ba07cc1406c871",
       "is_english_source": true,
       "sent_at": "2026-10-23T06:53:53.794235+00:00"
-    },
-    {
-      "id": "8ef4930c573789ec5d9dff0dcedcf8c7f8ef147a",
-      "title_hash": "4db2f609c41beaec357986e91ce36f9667933fd1",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Every AI model has the same \"controversial\" take on humans",
-      "link": "https://www.modelcompare.ai/blog/ai-models-controversial-take-on-humans",
-      "published_at": "2026-10-22T16:08:00+00:00",
-      "summary": "HN story type: story HN points: 348 HN comments: 377 HN top comments: jdthorpe: I like the wallet example. Back in 2005, I found a wallet on the street with $3000 inside, and spent the rest of the day tracking down the owner. (Turned out it was a student's rent for her summer internship). Then maybe 2 months later I lost my wallet and a week later it showed up in my mailbox, cash and all -- someone took the time and their own money (as far as I could tell) to send it back to me. And just to p... RamblingCTO: The basic premise sounds fine, humans like to belong. But you really notice how cynic the takes are and that the models have been trained on the internet mostly. > Humans are far more decent than they believe they are, and their cynicism about each other does more damage than their actual flaws. I think that's more the truth. Not sure I feel good about this. LLMs are so majorly misaligned. Having takes like these... dwd: Brian: \"Look, you've got it all wrong! You don't need to follow me! You don't need to follow anybody! You've got to think for yourselves! You're all individuals!\" The Crowd: \"Yes! We're all individuals!\" Brian: \"You're all different!\" The Crowd: \"Yes! We're all different!\" A man in the crowd: \"I'm not.\" The Crowd: \"Shhh!\"",
-      "fetched_at": "2026-10-23T06:51:27.050987+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50197313",
-      "hn_story_type": "story",
-      "hn_points": "348",
-      "hn_comments_count": "377",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50197313",
-      "hn_item_text": "",
-      "hn_comment_preview": "jdthorpe: I like the wallet example. Back in 2005, I found a wallet on the street with $3000 inside, and spent the rest of the day tracking down the owner. (Turned out it was a student's rent for her summer internship). Then maybe 2 months later I lost my wallet and a week later it showed up in my mailbox, cash and all -- someone took the time and their own money (as far as I could tell) to send it back to me. And just to p...\nRamblingCTO: The basic premise sounds fine, humans like to belong. But you really notice how cynic the takes are and that the models have been trained on the internet mostly. > Humans are far more decent than they believe they are, and their cynicism about each other does more damage than their actual flaws. I think that's more the truth. Not sure I feel good about this. LLMs are so majorly misaligned. Having takes like these...\ndwd: Brian: \"Look, you've got it all wrong! You don't need to follow me! You don't need to follow anybody! You've got to think for yourselves! You're all individuals!\" The Crowd: \"Yes! We're all individuals!\" Brian: \"You're all different!\" The Crowd: \"Yes! We're all different!\" A man in the crowd: \"I'm not.\" The Crowd: \"Shhh!\"",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "36",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 12,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 12,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "llm"
-      ],
-      "detail_slug": "8ef4930c573789ec5d9dff0dcedcf8c7f8ef147a",
-      "is_english_source": true,
-      "sent_at": "2026-10-23T06:53:53.794235+00:00"
-    },
-    {
-      "id": "a00f29033f9297de83df7c6dfdabff2660a5fbdc",
-      "title_hash": "92a262de0a14b87cb3bb1ba1c3db897aa5a43381",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The alien space of science: Coherent but cognitively unavailable directions",
-      "link": "https://arxiv.org/abs/2603.01092",
-      "published_at": "2026-10-22T13:25:01+00:00",
-      "summary": "HN story type: story HN points: 17 HN comments: 2 HN top comments: martincsweiss: Co-author here - first paper from my postdoc accepted to NeurIPS main conference. We built a way to sample diverse ideas in machine learning - ideas that make scientific sense, but that no existing research community is positioned to propose. In short, the way it works is like this: 1. Take 16,068 LLM papers (NeurIPS, ICLR, ICML, ACL, EMNLP, 2017 to 2025) are broken into 273 \"idea atoms\". Every paper, and every ca...",
-      "fetched_at": "2026-10-23T06:51:27.050987+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50195002",
-      "hn_story_type": "story",
-      "hn_points": "17",
-      "hn_comments_count": "2",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50195002",
-      "hn_item_text": "",
-      "hn_comment_preview": "martincsweiss: Co-author here - first paper from my postdoc accepted to NeurIPS main conference. We built a way to sample diverse ideas in machine learning - ideas that make scientific sense, but that no existing research community is positioned to propose. In short, the way it works is like this: 1. Take 16,068 LLM papers (NeurIPS, ICLR, ICML, ACL, EMNLP, 2017 to 2025) are broken into 273 \"idea atoms\". Every paper, and every ca...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "36",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=9,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 12,
-        "strategy_insight": 9,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 12,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 9,
-          "strong_hits": [
-            "learning"
-          ],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "llm"
-      ],
-      "detail_slug": "a00f29033f9297de83df7c6dfdabff2660a5fbdc",
-      "is_english_source": true,
-      "sent_at": "2026-10-23T06:53:53.794235+00:00"
-    },
-    {
-      "id": "33e5fa9340d85613b4c5476bad0bcec82941304e",
-      "title_hash": "af5bc33a73ecb5f2e5b19ffd8893561ea0a3f39e",
-      "source": "TechCrunch",
-      "title": "OpenAI working on new $30B raise at $1.25T valuation ahead of IPO",
-      "link": "https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/",
-      "published_at": "2026-10-22T22:08:24+00:00",
-      "summary": "Should OpenAI command an over $1 trillion valuation with this round, it would break records as the most highly valued private company ever.",
-      "fetched_at": "2026-10-23T06:51:27.050987+00:00",
-      "source_priority_boost": "6",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "24",
-      "priority_signal": "slot=industry_business,boost=6,slot_score=18,practical_tech=-8,tools_agents=0,strategy_insight=0,industry_business=18",
-      "slot_scores": {
-        "practical_tech": -8,
-        "tools_agents": 0,
-        "strategy_insight": 0,
-        "industry_business": 18
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "valuation",
-            "ipo"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 18,
-          "strong_hits": [
-            "valuation",
-            "ipo"
-          ],
-          "support_hits": [
-            "company"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "techcrunch.com"
-          ]
-        }
-      },
-      "matched_terms": [
-        "valuation",
-        "ipo",
-        "company",
-        "techcrunch.com"
-      ],
-      "detail_slug": "33e5fa9340d85613b4c5476bad0bcec82941304e",
-      "is_english_source": true,
-      "sent_at": "2026-10-23T06:53:53.794235+00:00"
-    },
-    {
-      "id": "f1aec507b2d85f0174e6e863f3a15c00db0cb5de",
-      "title_hash": "55b702e9f4e59fc92fea3e09776bfcae34bd0a79",
-      "source": "GeekNews",
-      "title": "Show GN: VibeTerm(바이브텀) - Claude Code·Codex 여러 개를 한 화면에서 굴리는 무료 Windows 터미널",
-      "link": "https://news.hada.io/topic?id=35841",
-      "published_at": "2026-10-23T00:12:43+00:00",
-      "summary": "Claude Code를 서버 몇 대와 로컬에 여러 개 띄워 두고 일하다 보면 정작 시간을 잡아먹는 건 코딩이 아니라 \"어느 탭이 지금 나를 기다리고 있지?\" 를 확인하러 탭을 돌아다니는 일이었습니다. 그래서 AI 코딩 에이전트를 여러 개 돌리는 사람을 위한 SSH·터미널을 직접 만들어 매일 쓰고...",
-      "fetched_at": "2026-10-23T02:42:21.996579+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "70",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=0,tools_agents=25,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 25,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "claude code",
-            "codex",
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "codex",
-        "에이전트",
-        "claude + code"
-      ],
-      "detail_slug": "f1aec507b2d85f0174e6e863f3a15c00db0cb5de",
-      "is_english_source": false,
-      "sent_at": "2026-10-23T02:44:51.584829+00:00"
-    },
-    {
-      "id": "ae83945cb9982b3cf05412e4498aefdc8cfe76ff",
-      "title_hash": "f80c671c7338f1c196576111746cfa88440b8fcb",
-      "source": "GeekNews",
-      "title": "지능을 전기처럼 쓰는 시대 - AI 네이티브 핸드북 2026 [407p]",
-      "link": "https://news.hada.io/topic?id=35846",
-      "published_at": "2026-10-23T00:51:01+00:00",
-      "summary": "AI를 전제로 제품과 업무, 조직을 어떻게 다시 설계할지 다루며, 개발자/경영자/정책 담당자부터 일반 직장인까지 대상 AI 테스팅과 신뢰성 국제표준 개발에 참여해 온 ETRI 전종홍 책임연구원 이 집필한 407p 짜리 책 지능을 전기에 빗대어 AI 생...",
-      "fetched_at": "2026-10-23T02:42:21.996579+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "신뢰"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "신뢰"
-      ],
-      "detail_slug": "ae83945cb9982b3cf05412e4498aefdc8cfe76ff",
-      "is_english_source": false,
-      "sent_at": "2026-10-23T02:44:51.584829+00:00"
-    },
-    {
-      "id": "e5608fd151b362e5cb9a2cc3ee1fbd219c358045",
-      "title_hash": "45b9a82175674c5827bd62a15e30148355eb2b55",
-      "source": "GeekNews",
-      "title": "datapitfalls - 차트뿐 아니라 데이터 분석 전 과정의 함정을 찾는 도구",
-      "link": "https://news.hada.io/topic?id=35842",
-      "published_at": "2026-10-23T00:31:02+00:00",
-      "summary": "데이터 분석 및 보고서 작성자를 위해 질문 설정부터 수집, 변환, 분석, 해석과 전달까지 오류와 편향을 점검 하는 도구 축을 잘라낸 차트뿐 아니라 누락값 제거, 잘못된 JOIN, 생존자 편향, 상관관계와 인과관계 혼동, 유리한 기간만 고르는 문제 등을 검사 차트 이...",
-      "fetched_at": "2026-10-23T02:42:21.996579+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "50",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api"
-      ],
-      "detail_slug": "e5608fd151b362e5cb9a2cc3ee1fbd219c358045",
-      "is_english_source": false,
-      "sent_at": "2026-10-23T02:44:51.584829+00:00"
-    },
-    {
-      "id": "e1751ea9fc2ada5be2361b2022bab7e57e05eb59",
-      "title_hash": "c408e2de0ee05f8126ad7d22de975c19cf6f832e",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "link": "https://www.anthropic.com/research/formal-verification",
-      "published_at": "2026-10-22T22:54:43+00:00",
-      "summary": "HN story type: story HN points: 143 HN comments: 70 HN top comments: yazaddaruvala: I think somewhat of the opposite will actually occur. LLMs won’t formally verify LLM generated imperative style code. We (including agentic development) will move on from imperative languages, skipping functional and move to deterministic declarative languages. Likely, a proliferation of experimental languages all somewhat akin to Typescript for SQL with significantly more nuanced operators to tersely capture the... jaykru: From the appendix [0]: \"The proofs written by agents are just as 'good' as any other proof of the same theorem, in that they prove the equivalence theorem. However, it remains to be seen whether agents can scale this verbose proof style directly to more complex programs. Experience from other agent-based verification projects, such as MachCSL, suggests that the answer might be no: the agents hit a complexity wall... malisper: For those skeptical, I've had decent success using formal verification for my Rust rewrite of Postgres. I wrote a compiler that can translate both Rust and C code into Lean. Once those two functions are in Lean, I have an LLM write a Lean proof that they behave identically. So far, I've proven that about 12% of the code behaves the same when executed single-threaded. That works out to roughly 70k lines of C code....",
-      "fetched_at": "2026-10-23T02:42:21.996579+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50202217",
-      "hn_story_type": "story",
-      "hn_points": "143",
-      "hn_comments_count": "70",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50202217",
-      "hn_item_text": "",
-      "hn_comment_preview": "yazaddaruvala: I think somewhat of the opposite will actually occur. LLMs won’t formally verify LLM generated imperative style code. We (including agentic development) will move on from imperative languages, skipping functional and move to deterministic declarative languages. Likely, a proliferation of experimental languages all somewhat akin to Typescript for SQL with significantly more nuanced operators to tersely capture the...\njaykru: From the appendix [0]: \"The proofs written by agents are just as 'good' as any other proof of the same theorem, in that they prove the equivalence theorem. However, it remains to be seen whether agents can scale this verbose proof style directly to more complex programs. Experience from other agent-based verification projects, such as MachCSL, suggests that the answer might be no: the agents hit a complexity wall...\nmalisper: For those skeptical, I've had decent success using formal verification for my Rust rewrite of Postgres. I wrote a compiler that can translate both Rust and C code into Lean. Once those two functions are in Lean, I have an LLM write a Lean proof that they behave identically. So far, I've proven that about 12% of the code be...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "53",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=29,practical_tech=29,tools_agents=19,strategy_insight=4,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 29,
-        "tools_agents": 19,
-        "strategy_insight": 4,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 29,
-          "strong_hits": [
-            "typescript",
-            "compiler",
-            "postgres",
-            "rust",
-            "sql"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 19,
-          "strong_hits": [
-            "agentic",
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "compiler"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "typescript",
-        "compiler",
-        "postgres",
-        "rust",
-        "sql"
-      ],
-      "detail_slug": "e1751ea9fc2ada5be2361b2022bab7e57e05eb59",
-      "is_english_source": true,
-      "sent_at": "2026-10-23T02:44:51.584829+00:00"
     }
   ],
   "topic_digests": {
