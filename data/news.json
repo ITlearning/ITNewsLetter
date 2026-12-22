@@ -1,6 +1,621 @@
 {
   "items": [
     {
+      "id": "0bd82d3a03212e38591672c8c27572e761eaabb5",
+      "title_hash": "16d4ec81d8d224f56f1803cce6a7f4d80472d1ff",
+      "source": "GeekNews",
+      "title": "Show GN: SecondPhone – 남는 공폰을 AI가 쓰는 MCP 서버로",
+      "link": "https://news.hada.io/topic?id=39474&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-22T02:24:30+00:00",
+      "summary": "집에 남는 안드로이드 공폰을 AI한테 줘 봤습니다. DroidPod를 써 보다가 설치와 연결을 더 간편하게 해 보고 싶어져서 만든 SecondPhone입니다. 공폰에 앱 하나를 깔면 그 폰 전용 HTTPS 주소가 생기고, MCP를 지원하는 AI(Claude Code, Codex, Muse 등)가 그 주소로 앱을 열고, 화면을 읽고, 탭하고, 글자를 입력할 수 있어요. 루트 없음, PC를 켜둘 필요 없음, Tailscale 계정 없음 폰이 먼저 릴레이로 접속하고, 요청은 폰만 열 수 있게 암호화돼요. 릴레이는 내용을 못 읽고, 직접 릴레이를 띄울 수도 있어요 설치는 USB 연결 후 …",
+      "fetched_at": "2026-12-22T04:08:56.493118+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "70",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=0,tools_agents=25,strategy_insight=3,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 25,
+        "strategy_insight": 3,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 25,
+          "strong_hits": [
+            "claude code",
+            "codex",
+            "mcp"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "codex",
+        "mcp",
+        "claude + code"
+      ],
+      "detail_slug": "0bd82d3a03212e38591672c8c27572e761eaabb5",
+      "is_english_source": false,
+      "sent_at": "2026-12-22T04:09:34.678029+00:00"
+    },
+    {
+      "id": "7b155b89207d0c5bc9aecbaeb346dc4aa3fd3f19",
+      "title_hash": "b4c7ae77c083cf457fb09f7663af972e43517239",
+      "source": "GeekNews",
+      "title": "sherpa-onnx - 인터넷 없이 기기에서 실행하는 올인원 음성 AI 라이브러리",
+      "link": "https://news.hada.io/topic?id=39466&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-22T00:30:02+00:00",
+      "summary": "ONNX Runtime 기반으로 음성 인식부터 합성, 화자 구분까지 오프라인으로 처리하는 크로스 플랫폼 오픈소스 라이브러리 모델에 따라 한국어, 영어, 중국어, 일본어, 프랑스어 등 다양한 언어 를 지원하며, 한국어 실시간 음성 인식에는 Zipformer, 다국어 인식에는 SenseVoice 활용 가능 실시간 스트리밍 음성 인식(STT) 과 녹음 파일 변환, 텍스트 음성 합성(TTS), 목소리 복제 지원 여러 사람이 참여한 대화에서 누가 언제 말했는지 구분 하고, 등록된 목소리로 화자 식별 및 검증 가능 음성 구간 감지(VAD), 호출어 감지, 잡음 제거, 음 …",
+      "fetched_at": "2026-12-22T04:08:56.493118+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=5,tools_agents=4,strategy_insight=8,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "runtime"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "잡음"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "runtime"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "잡음"
+      ],
+      "detail_slug": "7b155b89207d0c5bc9aecbaeb346dc4aa3fd3f19",
+      "is_english_source": false,
+      "sent_at": "2026-12-22T04:09:34.678029+00:00"
+    },
+    {
+      "id": "2313e6f4b52700ca9b22254a3df8bc7e4b071642",
+      "title_hash": "cf49c638593249961c37da00cf71735ffa5f619f",
+      "source": "GeekNews",
+      "title": "a16z의 2027년 빅 아이디어 46가지",
+      "link": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-22T01:50:03+00:00",
+      "summary": "벤처캐피털 a16z의 투자·운영 파트너 49명이 2027년에 창업자들이 풀 만한 문제를 꼽아 6개 주제, 46개의 빅 아이디어 로 정리 AI가 칩과 기계 부품의 설계안을 빠르게 검증할수록, 시제품을 만들고 실측 결과를 다음 설계에 반영하는 제조 현장의 속도 가 중요해짐 기업용 AI는 실패한 작업을 회귀 테스트로 남기고 성공한 방법을 재사용하며 일할수록 개선되는 제품 으로 진화 연구개발에서는 실험 결과와 함께 과학자가 가설을 바꾼 과정 이 학습 데이터가 되고, 의료 로봇은 검체 운송과 기구 소독 등으로 쓰임새가 넓어질 전망 AI가 코드 …",
+      "fetched_at": "2026-12-22T04:08:56.493118+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "52",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=7,practical_tech=-2,tools_agents=0,strategy_insight=-1,industry_business=7",
+      "slot_scores": {
+        "practical_tech": -2,
+        "tools_agents": 0,
+        "strategy_insight": -1,
+        "industry_business": 7
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 7,
+          "strong_hits": [
+            "투자"
+          ],
+          "support_hits": [
+            "기업"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "투자",
+        "기업"
+      ],
+      "detail_slug": "2313e6f4b52700ca9b22254a3df8bc7e4b071642",
+      "is_english_source": false,
+      "sent_at": "2026-12-22T04:09:34.678029+00:00"
+    },
+    {
+      "id": "87216aadd977aabe48a4ff9177d1b0434f7bfedd",
+      "title_hash": "c59cbef967f9be42d4825b7e6f1b21814443c9ec",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Apple Container (2025)",
+      "link": "https://github.com/apple/container",
+      "published_at": "2026-12-21T23:42:42+00:00",
+      "summary": "HN story type: story HN points: 151 HN comments: 26 HN top comments: waz0wski: I've been attempting to use this in place of podman since it launched - still not my daily driver It works for the basics like pulling/building/running images, but there have been bugs with image management, memory utilization, and more. Check out the github issue list https://github.com/apple/container/issues The virtio-based networking is nicer than podman/docker ... however it doesn't work well or possibly at a... tristanj: This project launched in 2025 https://www.apple.com/newsroom/2025/06/apple-supercharges-it... setheron: Easiest way to get containers on MacOS https://github.com/fzakaria/tabc",
+      "fetched_at": "2026-12-22T04:08:56.493118+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50999318",
+      "hn_story_type": "story",
+      "hn_points": "151",
+      "hn_comments_count": "26",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50999318",
+      "hn_item_text": "",
+      "hn_comment_preview": "waz0wski: I've been attempting to use this in place of podman since it launched - still not my daily driver It works for the basics like pulling/building/running images, but there have been bugs with image management, memory utilization, and more. Check out the github issue list https://github.com/apple/container/issues The virtio-based networking is nicer than podman/docker ... however it doesn't work well or possibly at a...\ntristanj: This project launched in 2025 https://www.apple.com/newsroom/2025/06/apple-supercharges-it...\nsetheron: Easiest way to get containers on MacOS https://github.com/fzakaria/tabc",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "47",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=23,practical_tech=23,tools_agents=5,strategy_insight=2,industry_business=1",
+      "slot_scores": {
+        "practical_tech": 23,
+        "tools_agents": 5,
+        "strategy_insight": 2,
+        "industry_business": 1
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 23,
+          "strong_hits": [
+            "container",
+            "docker"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "docker + container"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 1,
+          "strong_hits": [
+            "launch"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "docker"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "container",
+        "docker",
+        "docker + container",
+        "github.com"
+      ],
+      "detail_slug": "87216aadd977aabe48a4ff9177d1b0434f7bfedd",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T04:09:34.678029+00:00"
+    },
+    {
+      "id": "c48fb5f7591601e04a138b7eefebc234e8f70f8f",
+      "title_hash": "85fe859dee6eab5aaa7e43031c63126e42b1558f",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "link": "https://commontraces.org/",
+      "published_at": "2026-12-21T19:52:37+00:00",
+      "summary": "HN story type: story HN points: 540 HN comments: 68 HN top comments: woctordho: As in the neighbor post, one thing I'd add: Preserve all the encrypted thinking traces. Even without hypothetical cryptology groundbreak in near future, there are plenty of ways to replay and decrypt them today. Even without decrypting them, the length of encrypted thinking trace is a useful signal in RL. ks2048: I wonder if such things should instead be attached to the project itself - any vibe-coded project on github, for example, has all the prompts and all the traces (and of course the final source code). specked-citrus: It's a neat idea, but I can't imagine ever having confidence that no sensitive information of mine would leak into this.",
+      "fetched_at": "2026-12-22T04:08:56.493118+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50996047",
+      "hn_story_type": "story",
+      "hn_points": "540",
+      "hn_comments_count": "68",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50996047",
+      "hn_item_text": "",
+      "hn_comment_preview": "woctordho: As in the neighbor post, one thing I'd add: Preserve all the encrypted thinking traces. Even without hypothetical cryptology groundbreak in near future, there are plenty of ways to replay and decrypt them today. Even without decrypting them, the length of encrypted thinking trace is a useful signal in RL.\nks2048: I wonder if such things should instead be attached to the project itself - any vibe-coded project on github, for example, has all the prompts and all the traces (and of course the final source code).\nspecked-citrus: It's a neat idea, but I can't imagine ever having confidence that no sensitive information of mine would leak into this.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "40",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=16,practical_tech=4,tools_agents=16,strategy_insight=11,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 16,
+        "strategy_insight": 11,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 16,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [
+            "prompt",
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 11,
+          "strong_hits": [
+            "signal"
+          ],
+          "support_hits": [
+            "research",
+            "future"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm",
+        "prompt",
+        "agent"
+      ],
+      "detail_slug": "c48fb5f7591601e04a138b7eefebc234e8f70f8f",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T04:09:34.678029+00:00"
+    },
+    {
+      "id": "09f2179f7b5d381c82d7aa37ae7679d7ef0a5d6d",
+      "title_hash": "64bf376b874458dfb51bc435436566b4e837e533",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "published_at": "2026-12-21T08:55:01+00:00",
+      "summary": "HN story type: story HN points: 32 HN comments: 1 HN post text: This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com/dmd/TurquoiseUKPost-TradeDocuments The catch is that the data is typically available only for two business days (the minimum required) and is distributed as unstandardised CSV or JSON files. This API is intended to enable easier stock price and transaction recovery, including for dates back to September 2025. ESMA, the European Securities and Markets Authority, confirmed to me that the data can be used and redistributed freely as long as no fee is charged for it. This is why the API is completely free. Gaining an indirect commercial benefit is allowed, so for example you can display the data or its derivatives freely on a website while generating revenue through ads or upsells. HN top comments: DoctorOetker: do these laws mandate some entity cryptographically signs the data? this prevents selectively poisoning the data on the basis of who is requesting it, and prevents financial disinformation by \"aggregators\" redistributing poisoned data.",
+      "fetched_at": "2026-12-22T04:08:56.493118+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50987780",
+      "hn_story_type": "story",
+      "hn_points": "32",
+      "hn_comments_count": "1",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50987780",
+      "hn_item_text": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com/dmd/TurquoiseUKPost-TradeDocuments The catch is that the data is typically available only for two business days (the minimum required) and is distributed as unstandardised CSV or JSON files. This API is intended to enable easier stock price and transaction recovery, including for dates back to September 2025. ESMA, the European Securities and Markets Authority, confirmed to me that the data can be used and redistributed freely as long as no fee is charged for it. This is why the API is completely free. Gaining an indirect commercial benefit is allowed, so for example you can display the data or its derivatives freely on a website while generating revenue through ads or upsells.",
+      "hn_comment_preview": "DoctorOetker: do these laws mandate some entity cryptographically signs the data? this prevents selectively poisoning the data on the basis of who is requesting it, and prevents financial disinformation by \"aggregators\" redistributing poisoned data.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "45",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=21,practical_tech=21,tools_agents=-2,strategy_insight=4,industry_business=4",
+      "slot_scores": {
+        "practical_tech": 21,
+        "tools_agents": -2,
+        "strategy_insight": 4,
+        "industry_business": 4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 21,
+          "strong_hits": [
+            "distributed",
+            "show hn",
+            "api"
+          ],
+          "support_hits": [
+            "testing"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": -2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "business",
+            "market"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "distributed",
+        "show hn",
+        "api",
+        "testing"
+      ],
+      "detail_slug": "09f2179f7b5d381c82d7aa37ae7679d7ef0a5d6d",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T04:09:34.678029+00:00"
+    },
+    {
+      "id": "752cc68e8a51775b8e7b2ab8b24ddd5e52b70a0b",
+      "title_hash": "771e193fe5db38ab8a690000ee5e06f5e124925b",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "published_at": "2026-12-22T02:18:16+00:00",
+      "summary": "HN story type: story HN points: 158 HN comments: 72 HN top comments: bagacrap: > I think Anthropic have known they are going to be more expensive for a long time (since at least 2025). And I don't think they can flip a switch and get cheaper. So they need a new way to compete. Their margins are insane, of course they can get cheaper. What they can't do is accept lower margins and retain a $2T valuation. mmgutz: > frontier models are still \"the smartest\"... but you don't need Albert Einstein to write a CRUD app. I use a local Qwen4 LLM on single 3060 12GB + 64GB DDR4 RAM. It's good enough for MOST of my homegrown apps and utilities. Even better, I still feel like an engineer since most frontier models do the thinking for me. Local LLMs have recently become \"good enough\" and getting better on CONSUMER hardware. randomblock1: DeepSeek 1214 can get REALLY cheap. I'm using an API that charges about $0.02 in/0.0003 cache-read/0.04 out. In case you didn't notice, that's an extra zero in cache reads, and since coding is 99% cache reads, it makes it 10x cheaper than it would normally be. So it might be hundreds of times cheaper than Sonnet.",
+      "fetched_at": "2026-12-22T04:08:56.493118+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51000839",
+      "hn_story_type": "story",
+      "hn_points": "158",
+      "hn_comments_count": "72",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51000839",
+      "hn_item_text": "",
+      "hn_comment_preview": "bagacrap: > I think Anthropic have known they are going to be more expensive for a long time (since at least 2025). And I don't think they can flip a switch and get cheaper. So they need a new way to compete. Their margins are insane, of course they can get cheaper. What they can't do is accept lower margins and retain a $2T valuation.\nmmgutz: > frontier models are still \"the smartest\"... but you don't need Albert Einstein to write a CRUD app. I use a local Qwen4 LLM on single 3060 12GB + 64GB DDR4 RAM. It's good enough for MOST of my homegrown apps and utilities. Even better, I still feel like an engineer since most frontier models do the thinking for me. Local LLMs have recently become \"good enough\" and getting better on CONSUMER hardware.\nrandomblock1: DeepSeek 1214 can get REALLY cheap. I'm using an API that charges about $0.02 in/0.0003 cache-read/0.04 out. In case you didn't notice, that's an extra zero in cache reads, and since coding is 99% cache reads, it makes it 10x cheaper than it would normally be. So it might be hundreds of times cheaper than Sonnet.",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "40",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=16,practical_tech=6,tools_agents=11,strategy_insight=2,industry_business=16",
+      "slot_scores": {
+        "practical_tech": 6,
+        "tools_agents": 11,
+        "strategy_insight": 2,
+        "industry_business": 16
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 6,
+          "strong_hits": [
+            "cache",
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "regulation",
+            "valuation"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 11,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [
+            "local"
+          ],
+          "negative_hits": [
+            "regulation"
+          ],
+          "phrase_hits": [
+            "ai + coding"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 16,
+          "strong_hits": [
+            "regulation",
+            "valuation"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + regulation"
+          ],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "regulation",
+        "valuation",
+        "ai + regulation"
+      ],
+      "detail_slug": "752cc68e8a51775b8e7b2ab8b24ddd5e52b70a0b",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T04:09:34.678029+00:00"
+    },
+    {
       "id": "1ea2fedeea718d60167646f95384e2cf63efb1d5",
       "title_hash": "8efe89dc5bdfe561661de8fd0e66c47ebd88e36c",
       "source": "GeekNews",
@@ -165398,573 +166013,6 @@
       "detail_slug": "a72251945200152ef24e1a0601ab9ba382764bd9",
       "is_english_source": true,
       "sent_at": "2026-10-25T21:13:03.126482+00:00"
-    },
-    {
-      "id": "e81dcd0d64dcd9f26da50f50bea53b06c98aaec7",
-      "title_hash": "bc25b1d3964ef457a2920e49a1dbb8b7d07b58da",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Root shell on Samsung TV",
-      "link": "https://twitter.com/log4j/status/2113014142600953868?s=46",
-      "published_at": "2026-10-24T05:49:57+00:00",
-      "summary": "HN story type: story HN points: 695 HN comments: 535 HN post text: Merged threads: \"Samsung running a TensorFlow lite model on 960x540 image to track you\": https://twitter.com/mike64_t/status/2114150399406202896 \"Samsung TVs look for microphones in your house via Bluetooth and then spy events\": https://twitter.com/freddier/status/2114042326758867453 HN top comments: luma: Some version of this has been posted a dozen times now. The dog barking and baby crying detection are advertised features of this product range which is used for SmartThings integration. Swarms of RE-hopefuls are now using tools they don't understand to work on projects they don't understand. Anyone doing RE knows step 1 is read public documentation, FCC filing, patent applications, etc. That step would tell you w... janalsncm: There is a Rick and Morty episode where Rick opens up a store that removes the curses from free items the Devil is handing out. (Surprisingly, the Devil does not consider lawyering up, which is odd because I would expect the Devil to be pretty familiar with lots of lawyers. It’s fiction of course.) It would be great to use AI to do something analogous with these spy TVs. I would be very interested in stripping the... ada-h00k: If OpenAI really banned him for that reason, that would be pretty stupid. If you can no longer use an LLM for reverse engineering without worrying about your account, that drastically reduces its value.",
-      "fetched_at": "2026-10-25T21:10:50.038309+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50218633",
-      "hn_story_type": "story",
-      "hn_points": "695",
-      "hn_comments_count": "535",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50218633",
-      "hn_item_text": "Merged threads: \"Samsung running a TensorFlow lite model on 960x540 image to track you\": https://twitter.com/mike64_t/status/2114150399406202896 \"Samsung TVs look for microphones in your house via Bluetooth and then spy events\": https://twitter.com/freddier/status/2114042326758867453",
-      "hn_comment_preview": "luma: Some version of this has been posted a dozen times now. The dog barking and baby crying detection are advertised features of this product range which is used for SmartThings integration. Swarms of RE-hopefuls are now using tools they don't understand to work on projects they don't understand. Anyone doing RE knows step 1 is read public documentation, FCC filing, patent applications, etc. That step would tell you w...\njanalsncm: There is a Rick and Morty episode where Rick opens up a store that removes the curses from free items the Devil is handing out. (Surprisingly, the Devil does not consider lawyering up, which is odd because I would expect the Devil to be pretty familiar with lots of lawyers. It’s fiction of course.) It would be great to use AI to do something analogous with these spy TVs. I would be very interested in stripping the...\nada-h00k: If OpenAI really banned him for that reason, that would be pretty stupid. If you can no longer use an LLM for reverse engineering without worrying about your account, that drastically reduces its value.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=4,tools_agents=14,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 14,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "llm",
-        "tool"
-      ],
-      "detail_slug": "e81dcd0d64dcd9f26da50f50bea53b06c98aaec7",
-      "is_english_source": true,
-      "sent_at": "2026-10-25T21:13:03.126482+00:00"
-    },
-    {
-      "id": "bc4af341e3d7d94a5dab111625ffcbfa83aed23f",
-      "title_hash": "48e6415351ef9efd4cd97d35a90753dc1b29d71f",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "UTS #39: Unicode Security Mechanisms",
-      "link": "https://unicode.org/reports/tr39/",
-      "published_at": "2026-10-25T16:40:37+00:00",
-      "summary": "HN story type: story HN points: 21 HN comments: 1 HN top comments: TacticalCoder: Honestly that is just sad. Extremely sad. Bruce Schneier wrote about it more than two decades ago: \"Unicode is too complex to ever be secure\" . Systems created by people who have zero understanding of security and who cannot realize that complex systems cannot possibly ever be secure is already bad. But to then see the same people implement \"security mechanisms\" for the mess they created for in the first place is...",
-      "fetched_at": "2026-10-25T21:10:50.038309+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50233438",
-      "hn_story_type": "story",
-      "hn_points": "21",
-      "hn_comments_count": "1",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50233438",
-      "hn_item_text": "",
-      "hn_comment_preview": "TacticalCoder: Honestly that is just sad. Extremely sad. Bruce Schneier wrote about it more than two decades ago: \"Unicode is too complex to ever be secure\" . Systems created by people who have zero understanding of security and who cannot realize that complex systems cannot possibly ever be secure is already bad. But to then see the same people implement \"security mechanisms\" for the mess they created for in the first place is...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "39",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=15,practical_tech=15,tools_agents=2,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 15,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 15,
-          "strong_hits": [
-            "security"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + security"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "security",
-        "code + security"
-      ],
-      "detail_slug": "bc4af341e3d7d94a5dab111625ffcbfa83aed23f",
-      "is_english_source": true,
-      "sent_at": "2026-10-25T21:13:03.126482+00:00"
-    },
-    {
-      "id": "7dc57d1cef1a6bfe9ca20f95aa8420c6f3398b0d",
-      "title_hash": "2a6c28af722edb8028a74430af944e3c74019792",
-      "source": "AI Weekly",
-      "title": "AI Weekly Issue #541: Big Tech reports AI spending Wednesday as CoreWeave debt hits distress",
-      "link": "https://aiweekly.co/issues/big-tech-reports-ai-spending-wednesday-as-coreweave-debt",
-      "published_at": "2026-10-25T00:00:00+00:00",
-      "summary": "This issue looks ahead. On Wednesday the Fed announces its rate decision, then Microsoft and Alphabet report after the close. Amazon follows on Thursday. Investors want to know whether AI spending is still paying off, and the credit market is already nervous: insurance against a CoreWeave default now costs more than 10% a year. Anthropic is expected to file its IPO paperwork publicly any day. Moonshot says Kimi K3.1 Pro's open weights arrive November 4. Israel votes on Tuesday after a campaign full of AI deepfakes, and the US midterms are a week from Tuesday. In the middle: so far, AI has paid off for the companies that sell it, not the ones that buy it.",
-      "fetched_at": "2026-10-25T21:10:50.038309+00:00",
-      "source_priority_boost": "12",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "30",
-      "priority_signal": "slot=industry_business,boost=12,slot_score=18,practical_tech=-4,tools_agents=-4,strategy_insight=2,industry_business=18",
-      "slot_scores": {
-        "practical_tech": -4,
-        "tools_agents": -4,
-        "strategy_insight": 2,
-        "industry_business": 18
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "ipo"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [
-            "decision"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "announces"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 18,
-          "strong_hits": [
-            "announces",
-            "ipo"
-          ],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "aiweekly.co"
-          ]
-        }
-      },
-      "matched_terms": [
-        "announces",
-        "ipo",
-        "market",
-        "aiweekly.co"
-      ],
-      "detail_slug": "7dc57d1cef1a6bfe9ca20f95aa8420c6f3398b0d",
-      "is_english_source": true,
-      "sent_at": "2026-10-25T21:13:03.126482+00:00"
-    },
-    {
-      "id": "803ee34fdd2b256c8762d836be7ba2b1522dd32c",
-      "title_hash": "db1397592b130561efd9d4de5870b2566ecd4088",
-      "source": "GeekNews",
-      "title": "1505년 뉘른베르크 기사의 도구 책",
-      "link": "https://news.hada.io/topic?id=35980",
-      "published_at": "2026-10-25T16:37:28+00:00",
-      "summary": "뉘른베르크의 기사 Martin Löffelholz 가 1505년부터 작성한 도구 책을 페이지별로 전사하고 해석하는 프로젝트가 진행 중임 Löffelholz Codex 는 154쪽에 도구, 기계, 자물쇠, 무기 등을 그림과 짧은 설명으로 담았으며, 교체형 날을 쓰는 드릴과 바퀴 달린 회전의자...",
-      "fetched_at": "2026-10-25T16:59:58.603461+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "codex"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "codex"
-      ],
-      "detail_slug": "803ee34fdd2b256c8762d836be7ba2b1522dd32c",
-      "is_english_source": false,
-      "sent_at": "2026-10-25T17:02:24.366849+00:00"
-    },
-    {
-      "id": "991f0854e806974db3a8c1cb9330dc13d374e74f",
-      "title_hash": "30db43871ebe0d0e1b7451b631fa948b516bfc16",
-      "source": "GeekNews",
-      "title": "Bbtree: 가장 빠른 정렬 맵",
-      "link": "https://news.hada.io/topic?id=35973",
-      "published_at": "2026-10-25T13:40:00+00:00",
-      "summary": "bbtree 는 Rust의 정렬 맵으로, 스킵리스트를 대체한 4개 LSM 트리의 자체 벤치마크에서 1.37~6.83배 성능 향상을 기록함 핵심은 캐시 미스 한 번으로 탐색 범위를 최대한 줄이는 것 임. 고정 크기 인라인 키와 공통 접두사 건너뛰기로 여러 키를 비...",
-      "fetched_at": "2026-10-25T16:59:58.603461+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "52",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "rust"
-          ],
-          "support_hits": [
-            "성능"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "rust",
-        "성능"
-      ],
-      "detail_slug": "991f0854e806974db3a8c1cb9330dc13d374e74f",
-      "is_english_source": false,
-      "sent_at": "2026-10-25T17:02:24.366849+00:00"
-    },
-    {
-      "id": "315087b4a25b0eb69c44a76be0eb16c171f25ac9",
-      "title_hash": "b98fafb9b3e2a6dd14f64487bdf8b8f6a22bb6bb",
-      "source": "GeekNews",
-      "title": "Show GN: 맥의 잠자기 방지·화면 끄기·잠금을 한곳에서 제어하는 도구",
-      "link": "https://news.hada.io/topic?id=35978",
-      "published_at": "2026-10-25T15:43:11+00:00",
-      "summary": "안녕하세요. 맥에서 오래 걸리는 작업을 돌릴 때 쓰려고 만든 도구 공유합니다. 코덱스 같은 경우 작업 돌리면 잠자기로 안들어가는 설정도 있지만, 모든 ai툴이 그런건 아니기도 하고, caffeinate 같은 방법도 있지만, 저는 작업을 계속 돌려두면서 화면만 끄거나 잠금까지 해두고 싶었습",
-      "fetched_at": "2026-10-25T16:59:58.603461+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "51",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=6,practical_tech=0,tools_agents=6,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 6,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "툴"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "툴"
-      ],
-      "detail_slug": "315087b4a25b0eb69c44a76be0eb16c171f25ac9",
-      "is_english_source": false,
-      "sent_at": "2026-10-25T17:02:24.366849+00:00"
-    },
-    {
-      "id": "2dd1289b2db7916ce91b44d5776940717e21f907",
-      "title_hash": "a13c9d73b350ce27490e1109fd2297955ad173ba",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Tool book of a Nuremberg knight from 1505",
-      "link": "https://loeffelholz-codex.org/en/",
-      "published_at": "2026-10-25T12:37:54+00:00",
-      "summary": "HN story type: story HN points: 131 HN comments: 68 HN top comments: kornork: Lots of comments about the general use of AI here, but in particular I think the AI renderings are counterproductive and especially misleading in this application. The original drawings have ambiguities in them; they are well done but perspective and scale are off, and there are lots of questions about particular details of the drawings. The AI drawings simply take these particular questionable details and render... peri-cl: https://loeffelholz-codex.org/en/codex/f076r.html Reading this in between studying information theory makes a good laugh. This is the most inefficient code I've ever heard of. It's basically unary. (For background, the first popular optical telegraph wasn't created until ~300 years later, and used 98 visually-distinct coding symbols). https://en.wikipedia.org/wiki/Chappe_telegraph#Coding_and_de... jacquesm: The LLM aftertaste is terrible but the idea is very nice. If it's worth doing, why not do it well? This is a tiny book by book standards and writing this text would be a matter of a few weeks at most. And that way it would be much more valuable (and less off-putting)",
-      "fetched_at": "2026-10-25T16:59:58.603461+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50230917",
-      "hn_story_type": "story",
-      "hn_points": "131",
-      "hn_comments_count": "68",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50230917",
-      "hn_item_text": "",
-      "hn_comment_preview": "kornork: Lots of comments about the general use of AI here, but in particular I think the AI renderings are counterproductive and especially misleading in this application. The original drawings have ambiguities in them; they are well done but perspective and scale are off, and there are lots of questions about particular details of the drawings. The AI drawings simply take these particular questionable details and render...\nperi-cl: https://loeffelholz-codex.org/en/codex/f076r.html Reading this in between studying information theory makes a good laugh. This is the most inefficient code I've ever heard of. It's basically unary. (For background, the first popular optical telegraph wasn't created until ~300 years later, and used 98 visually-distinct coding symbols). https://en.wikipedia.org/wiki/Chappe_telegraph#Coding_and_de...\njacquesm: The LLM aftertaste is terrible but the idea is very nice. If it's worth doing, why not do it well? This is a tiny book by book standards and writing this text would be a matter of a few weeks at most. And that way it would be much more valuable (and less off-putting)",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=25,practical_tech=4,tools_agents=25,strategy_insight=11,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 25,
-        "strategy_insight": 11,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "codex",
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 11,
-          "strong_hits": [
-            "taste"
-          ],
-          "support_hits": [
-            "perspective",
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "codex",
-        "ide",
-        "llm",
-        "tool",
-        "ai + coding"
-      ],
-      "detail_slug": "2dd1289b2db7916ce91b44d5776940717e21f907",
-      "is_english_source": true,
-      "sent_at": "2026-10-25T17:02:24.366849+00:00"
     }
   ],
   "topic_digests": {
