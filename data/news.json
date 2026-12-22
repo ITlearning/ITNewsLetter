@@ -1,6 +1,594 @@
 {
   "items": [
     {
+      "id": "83c8015ba31241db6e769d423554416cddd71580",
+      "title_hash": "f76395a494fc403ffa79603287f956d158b526dc",
+      "source": "GeekNews",
+      "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
+      "link": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-22T10:55:35+00:00",
+      "summary": "절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기 브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행 MCP 서버 내장: Claude Code·Codex에 등록하면 에이전트가 코드를 고치면서 작업 폴더의 .flow 파일을 갱신하고, 열어 둔 편집기가 바뀐 단계를 바로 다시 그림 도구 5개: get_canvas, read_flow, audit_flow, write_flow, open_canvas 편집기는 127.0.0.1로만 연결, 문서를 외부 서버로 보내지 않음 사람이 화면에서 고친 내용은 에이전트 …",
+      "fetched_at": "2026-12-22T12:15:55.591375+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "80",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=35,practical_tech=7,tools_agents=35,strategy_insight=3,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 35,
+        "strategy_insight": 3,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 35,
+          "strong_hits": [
+            "claude code",
+            "codex",
+            "에이전트",
+            "mcp",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "codex",
+        "에이전트",
+        "mcp",
+        "cli",
+        "claude + code"
+      ],
+      "detail_slug": "83c8015ba31241db6e769d423554416cddd71580",
+      "is_english_source": false,
+      "sent_at": "2026-12-22T12:16:40.165425+00:00"
+    },
+    {
+      "id": "ec8a3130ca0551b5cfff55d7b650915959ec3315",
+      "title_hash": "b1748ebff7aec1bf8fbf94aa37d4b0bda38e6216",
+      "source": "GeekNews",
+      "title": "Anthropic Max 구독을 해지합니다",
+      "link": "https://news.hada.io/topic?id=39501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-22T10:30:58+00:00",
+      "summary": "Anthropic이 최근 수학, 연구, 생물학, 보안 분야에 도입한 제한을 Max 구독 해지 이유로 꼽음 더 이상 구독료를 내며 Anthropic의 매출에 기여할 수 없다고 판단함",
+      "fetched_at": "2026-12-22T12:15:55.591375+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단"
+      ],
+      "detail_slug": "ec8a3130ca0551b5cfff55d7b650915959ec3315",
+      "is_english_source": false,
+      "sent_at": "2026-12-22T12:16:40.165425+00:00"
+    },
+    {
+      "id": "95f9e6e6ec319b5278f2a786e5ddf165029cf593",
+      "title_hash": "2e057954ded54aab8b2bb4411d75396781c354db",
+      "source": "GeekNews",
+      "title": "미 연방의원 533명 중 459명, Anthropic 네트워크 관련 기록에 등장",
+      "link": "https://news.hada.io/topic?id=39491&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-22T06:33:25+00:00",
+      "summary": "2026년 11월 26일 기준 미 연방의원 533명 중 459명 이 Anthropic과 그 투자자, 다른 AI 안전 분야 후원자, 이들이 지원하는 단체와 로비스트 관련 기록에 등장함 459명 중 116명은 외부 정치단체의 선거 지출이나 로비스트 개인의 후원 기록만 있으며, 이 중 11명은 자신을 낙선시키기 위한 지출만 확인됨 같은 현직 의원 명단을 기준으로 Anthropic 직원이나 회사 정치활동위원회(PAC)가 후원한 의원은 2024년 말 10명에서 2026년 9월 말 202명 으로 늘어남 직원들이 개인 자금으로 낸 후원금은 600만 달러로 92%가 2026년에 집중됐으며, …",
+      "fetched_at": "2026-12-22T12:15:55.591375+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 0,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "투자"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "투자"
+      ],
+      "detail_slug": "95f9e6e6ec319b5278f2a786e5ddf165029cf593",
+      "is_english_source": false,
+      "sent_at": "2026-12-22T12:16:40.165425+00:00"
+    },
+    {
+      "id": "babbf0fe34dcd6a0f57734cead76b2ff8cd37c4f",
+      "title_hash": "4aee87467c55785551affdb86e6f78f7f44325de",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "published_at": "2026-12-22T02:10:43+00:00",
+      "summary": "HN story type: story HN points: 677 HN comments: 132 HN top comments: paweladamczuk: > a performance gap remains between K3.2 Flash and other frontier models Big kudos for transparency. I didn't expect such sentence at all in an announcement, let alone in the third paragraph. pama: It seems fast as of right now. Tested with high reasoning, on a long scientific question in kimi code. Input: 23,638 tokens (19,200 cached from harness) Output: 17,816 tokens, including reasoning Time to first token: 1.91 s Generation time: 109.76 s End-to-end: 157.4 tok/s 162.3 generated tok/s (17,816 ÷ 109.76 s), including reasoning tokens, excluding prompt processing. keyle: The known limitations are refreshing and hilarious at the same time.",
+      "fetched_at": "2026-12-22T12:15:55.591375+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51000756",
+      "hn_story_type": "story",
+      "hn_points": "677",
+      "hn_comments_count": "132",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51000756",
+      "hn_item_text": "",
+      "hn_comment_preview": "paweladamczuk: > a performance gap remains between K3.2 Flash and other frontier models Big kudos for transparency. I didn't expect such sentence at all in an announcement, let alone in the third paragraph.\npama: It seems fast as of right now. Tested with high reasoning, on a long scientific question in kimi code. Input: 23,638 tokens (19,200 cached from harness) Output: 17,816 tokens, including reasoning Time to first token: 1.91 s Generation time: 109.76 s End-to-end: 157.4 tok/s 162.3 generated tok/s (17,816 ÷ 109.76 s), including reasoning tokens, excluding prompt processing.\nkeyle: The known limitations are refreshing and hilarious at the same time.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "43",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=4,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 19,
+        "tools_agents": 4,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 19,
+          "strong_hits": [
+            "performance",
+            "cache",
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "prompt"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "performance",
+        "cache",
+        "rag"
+      ],
+      "detail_slug": "babbf0fe34dcd6a0f57734cead76b2ff8cd37c4f",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T12:16:40.165425+00:00"
+    },
+    {
+      "id": "da52c3c3e14fd730940a949ed0bc57bcf7427401",
+      "title_hash": "7246659726cb7fef4fd748f3d7a159f725a693ea",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Astra Refuses to Write Code",
+      "link": "https://news.ycombinator.com/item?id=51004152",
+      "published_at": "2026-12-22T09:46:26+00:00",
+      "summary": "HN story type: story HN points: 62 HN comments: 19 HN post text: This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working together, this is where we are today. HN top comments: _diyar: Are you willing to share what this new idea is? It could be related in some way to the internal crypto work ongoing at OAI and they obviously don’t want to share that or have you rediscover it with Astra. ftchd: You've made quite some progress, you're on step #7 and Claude would've refused on step #1. anthonj: I think this post could use some more info. I imagine anything related to the actual code is not something that can be shared, but at least the motivation provided by the llm?",
+      "fetched_at": "2026-12-22T12:15:55.591375+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51004152",
+      "hn_story_type": "story",
+      "hn_points": "62",
+      "hn_comments_count": "19",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51004152",
+      "hn_item_text": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working together, this is where we are today.",
+      "hn_comment_preview": "_diyar: Are you willing to share what this new idea is? It could be related in some way to the internal crypto work ongoing at OAI and they obviously don’t want to share that or have you rediscover it with Astra.\nftchd: You've made quite some progress, you're on step #7 and Claude would've refused on step #1.\nanthonj: I think this post could use some more info. I imagine anything related to the actual code is not something that can be shared, but at least the motivation provided by the llm?",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "42",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=18,practical_tech=4,tools_agents=18,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 18,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 18,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "perspective"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm",
+        "claude + code"
+      ],
+      "detail_slug": "da52c3c3e14fd730940a949ed0bc57bcf7427401",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T12:16:40.165425+00:00"
+    },
+    {
+      "id": "31ea0d4d4a82990e7f01b905e05370d06f9c79f4",
+      "title_hash": "2ea2d4af0817c372ec45f581e754aa6553a8217f",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "published_at": "2026-12-21T23:34:20+00:00",
+      "summary": "HN story type: story HN points: 2274 HN comments: 651 HN top comments: dantillberg: Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable. For a long time, a popular complaint about LLMs was that they're not deterministic (or I'd say: chaotic). That's certainly a challenge to work with, but with time we can and have figured it out. Yes, the saw doesn't make exactly the same cut every time, but we learn what sort... cschmidt: I work on tokenization research as part of my job. I think the most interesting part of this announcement is that most tokenization research (mine included) hasn't improved much over the BPE tokenizers everyone uses. I wouldn't say tokenization is a big compute multiplier they need to defend. (We're working on it, of course.) The one exception has been the Claude tokenizer, which isn't open source like the rest. I... keybrd-intrrpt: Yes, they said this outright \"Blocks with fallback. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.\" https://www.anthropic.com/news/expanding-safeguards-ai-resea... Published Dec 18, 2026",
+      "fetched_at": "2026-12-22T12:15:55.591375+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50999227",
+      "hn_story_type": "story",
+      "hn_points": "2274",
+      "hn_comments_count": "651",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50999227",
+      "hn_item_text": "",
+      "hn_comment_preview": "dantillberg: Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable. For a long time, a popular complaint about LLMs was that they're not deterministic (or I'd say: chaotic). That's certainly a challenge to work with, but with time we can and have figured it out. Yes, the saw doesn't make exactly the same cut every time, but we learn what sort...\ncschmidt: I work on tokenization research as part of my job. I think the most interesting part of this announcement is that most tokenization research (mine included) hasn't improved much over the BPE tokenizers everyone uses. I wouldn't say tokenization is a big compute multiplier they need to defend. (We're working on it, of course.) The one exception has been the Claude tokenizer, which isn't open source like the rest. I...\nkeybrd-intrrpt: Yes, they said this outright \"Blocks with fallback. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.\" https://www.anthropic.com/news/expanding-safeguards-ai-resea... Published Dec 18, 2026",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=14,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 14,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "architecture",
+            "open source"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "architecture",
+        "open source"
+      ],
+      "detail_slug": "31ea0d4d4a82990e7f01b905e05370d06f9c79f4",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T12:16:40.165425+00:00"
+    },
+    {
+      "id": "6af2403f16eaa3193dfcfda8e2e16a1bb92ae74d",
+      "title_hash": "afe38102e0586f77984120b0b6bbb9e17770a9d2",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T19:36:02+00:00",
+      "summary": "HN story type: story HN points: 1204 HN comments: 1302 HN post text: System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... HN top comments: nilkn: Using the previous generation of models, I was able to solve a notable open problem in mathematics. I studied math as an undergrad but pivoted away for software and never went to graduate school. I was only confident doing this many years later because I was able to verify the proof in Lean. The fact that I was able to do this was astonishing -- not because I'm so good at math research, but more because I'm not. I... kiwipodptak: Over the last 2 years, I've been researching some ML ideas for protein folding, as a continuation of my Master's thesis. Although I almost never hit guardrails with Claude, something felt off. Based on recent advances in the field, I was able to get some seed ideas with Claude's >, and broad literature analysis. Maths was checking out (minus writing style), methodology was initially looking solid. I started gettin... Chance-Device: > If you want to have an impact you have to pressure your employers to reduce usage. Absolutely right. Given that Google seem to be back with Neon there’s a better argument for moving than ever, and with the findings from the I know better than you paper, there’s an excellent trustworthiness case to be made against using the Claude models. https://arxiv.org/abs/2612.03914 Edit: I don’t know how this got detached f...",
+      "fetched_at": "2026-12-22T12:15:55.591375+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "50995718",
+      "hn_story_type": "story",
+      "hn_points": "1204",
+      "hn_comments_count": "1302",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=50995718",
+      "hn_item_text": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
+      "hn_comment_preview": "nilkn: Using the previous generation of models, I was able to solve a notable open problem in mathematics. I studied math as an undergrad but pivoted away for software and never went to graduate school. I was only confident doing this many years later because I was able to verify the proof in Lean. The fact that I was able to do this was astonishing -- not because I'm so good at math research, but more because I'm not. I...\nkiwipodptak: Over the last 2 years, I've been researching some ML ideas for protein folding, as a continuation of my Master's thesis. Although I almost never hit guardrails with Claude, something felt off. Based on recent advances in the field, I was able to get some seed ideas with Claude's >, and broad literature analysis. Maths was checking out (minus writing style), methodology was initially looking solid. I started gettin...\nChance-Device: > If you want to have an impact you have to pressure your employers to reduce usage. Absolutely right. Given that Google seem to be back with Neon there’s a better argument for moving than ever, and with the findings from the I know better than you paper, there’s an excellent trustworthiness case to be made against usi...",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "33",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=9,practical_tech=5,tools_agents=7,strategy_insight=9,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 7,
+        "strategy_insight": 9,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "ipo"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 9,
+          "strong_hits": [
+            "trust"
+          ],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "ipo"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "trust",
+        "research"
+      ],
+      "detail_slug": "6af2403f16eaa3193dfcfda8e2e16a1bb92ae74d",
+      "is_english_source": true,
+      "sent_at": "2026-12-22T12:16:40.165425+00:00"
+    },
+    {
       "id": "85d059168bb6ab675b6888a752b4b08f40856700",
       "title_hash": "8da4ae29d811cc328ffecd4424ce54f77d794c92",
       "source": "GeekNews",
@@ -165472,596 +166060,6 @@
       "detail_slug": "9d2e31d03ddca4f4fca4a72ca348b3c3e279c5d6",
       "is_english_source": true,
       "sent_at": "2026-10-26T05:33:09.427790+00:00"
-    },
-    {
-      "id": "aa73c64935459b1e3303c49df9de7ef7ae12c775",
-      "title_hash": "c0293bbd880a9d36d123f511da0ddf0c54522a4a",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Proc-CLI – An agent-friendly CLI tool for process and port management",
-      "link": "https://proc-cli.com/",
-      "published_at": "2026-10-26T04:14:35+00:00",
-      "summary": "HN story type: story HN points: 3 HN comments: 0",
-      "fetched_at": "2026-10-26T05:30:43.116819+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50239041",
-      "hn_story_type": "story",
-      "hn_points": "3",
-      "hn_comments_count": "0",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50239041",
-      "hn_item_text": "",
-      "hn_comment_preview": "",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "35",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=11,practical_tech=9,tools_agents=11,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 11,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 11,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [
-            "agent",
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "cli",
-        "agent",
-        "tool"
-      ],
-      "detail_slug": "aa73c64935459b1e3303c49df9de7ef7ae12c775",
-      "is_english_source": true,
-      "sent_at": "2026-10-26T05:33:09.427790+00:00"
-    },
-    {
-      "id": "3debbd0c99e10447947e9d69aebdbe40dd4534d9",
-      "title_hash": "5e5d4ecc9047698320a800df904d569b252a1e69",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "US Wages Share of GDI at 75 Year Low",
-      "link": "https://fred.stlouisfed.org/series/W270RE1A156NBEA",
-      "published_at": "2026-10-26T03:51:10+00:00",
-      "summary": "HN story type: story HN points: 90 HN comments: 35 HN top comments: zetazzed: One major element in this is the rise of earnings from pass-through income. Self-employed or nearly self-employed individuals who would have been counted as employees of their small businesses 30+ years ago increasingly take \"profits\" from their business rather than \"wages,\" even though they are the same thing. The \"profits\" get tax advantages. This makes labor share decline despite dentists, consultants, etc. sti... BLKNSLVR: This is purely data with no narrative attached, which is sort of refreshing. The un-answered question is what is now eating up the percentage that was going to wages? What are the options? R&D, shareholders, lawyers, advertising/marketing/PR, share buy-backs, political lobbying ( cough bribery cough ), strategic reserves? resters: Wait till millions of robotaxis hit the streets, the graph will crater!",
-      "fetched_at": "2026-10-26T05:30:43.116819+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50238884",
-      "hn_story_type": "story",
-      "hn_points": "90",
-      "hn_comments_count": "35",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50238884",
-      "hn_item_text": "",
-      "hn_comment_preview": "zetazzed: One major element in this is the rise of earnings from pass-through income. Self-employed or nearly self-employed individuals who would have been counted as employees of their small businesses 30+ years ago increasingly take \"profits\" from their business rather than \"wages,\" even though they are the same thing. The \"profits\" get tax advantages. This makes labor share decline despite dentists, consultants, etc. sti...\nBLKNSLVR: This is purely data with no narrative attached, which is sort of refreshing. The un-answered question is what is now eating up the percentage that was going to wages? What are the options? R&D, shareholders, lawyers, advertising/marketing/PR, share buy-backs, political lobbying ( cough bribery cough ), strategic reserves?\nresters: Wait till millions of robotaxis hit the streets, the graph will crater!",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "39",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=15,practical_tech=0,tools_agents=-1,strategy_insight=-2,industry_business=15",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": -1,
-        "strategy_insight": -2,
-        "industry_business": 15
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "earnings"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -1,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "earnings",
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "earnings"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 15,
-          "strong_hits": [
-            "earnings"
-          ],
-          "support_hits": [
-            "business",
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "market + share"
-          ],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "earnings",
-        "business",
-        "market",
-        "market + share"
-      ],
-      "detail_slug": "3debbd0c99e10447947e9d69aebdbe40dd4534d9",
-      "is_english_source": true,
-      "sent_at": "2026-10-26T05:33:09.427790+00:00"
-    },
-    {
-      "id": "977c61368b53794367a29fd85cfb3e8820fb8aca",
-      "title_hash": "73a347f99b5c6eeb7d5a8017a7bad169c4ad180a",
-      "source": "GeekNews",
-      "title": "JetBrains Thinkrail - 명세로 프로젝트 지식을 유지하는 에이전트 IDE",
-      "link": "https://news.hada.io/topic?id=35994",
-      "published_at": "2026-10-25T22:33:42+00:00",
-      "summary": "ThinkRail 은 pi 코딩 에이전트에 편집기, 터미널, 검토 도구를 결합하고, 지속적으로 갱신하는 명세와 재사용 가능한 스킬로 프로젝트 지식을 세션 너머까지 유지하는 IDE임 git worktree 기반 작업공간 마다 브랜치와 작업 디렉터리를 분리해 에이전트...",
-      "fetched_at": "2026-10-26T01:19:31.150814+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "64",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=19,practical_tech=0,tools_agents=19,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 19,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 19,
-          "strong_hits": [
-            "worktree",
-            "에이전트",
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "worktree",
-        "에이전트",
-        "ide"
-      ],
-      "detail_slug": "977c61368b53794367a29fd85cfb3e8820fb8aca",
-      "is_english_source": false,
-      "sent_at": "2026-10-26T01:22:04.637341+00:00"
-    },
-    {
-      "id": "64583847a8cafd23b888558c6c8c5b86eeeba25d",
-      "title_hash": "3be4abf40d24b7d8d02cf48a9d84a912d5610d58",
-      "source": "GeekNews",
-      "title": "Petal - 동료가 공유한 창을 내 데스크톱 창처럼 쓰는 원격 협업 앱",
-      "link": "https://news.hada.io/topic?id=36003",
-      "published_at": "2026-10-26T00:30:02+00:00",
-      "summary": "CoScreen 제작진이 만든 오픈소스 원격 협업 앱 으로, 공유받은 창을 내 작업 창 옆에 배치하며 페어 프로그래밍과 코드 리뷰 가능 동료의 코드 에디터와 브라우저가 각각 독립된 데스크톱 창으로 표시 돼, 자유롭게 이동하고 크기 조절 가능 ...",
-      "fetched_at": "2026-10-26T01:19:31.150814+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=2,tools_agents=4,strategy_insight=8,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "코드 리뷰"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "코드 리뷰"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "코드 리뷰"
-      ],
-      "detail_slug": "64583847a8cafd23b888558c6c8c5b86eeeba25d",
-      "is_english_source": false,
-      "sent_at": "2026-10-26T01:22:04.637341+00:00"
-    },
-    {
-      "id": "9e6ad1cd51b59af87d57c9edef2db4b987e6afc4",
-      "title_hash": "68fcd01489aa37b67d2fd9eb29bed5de2b8769b7",
-      "source": "GeekNews",
-      "title": "POSIX wordexp(3)는 위험함",
-      "link": "https://news.hada.io/topic?id=36001",
-      "published_at": "2026-10-26T00:10:51+00:00",
-      "summary": "wordexp(3) 는 C에서 셸 스타일 확장을 수행하는 POSIX API로, 물결표 경로 확장에 자주 권장되지만 기본적으로 명령 치환까지 활성화 함 wordexp(input, &p, 0) 처럼 플래그를 0 으로 지정하면 $(whoami)/foo",
-      "fetched_at": "2026-10-26T01:19:31.150814+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "50",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api"
-      ],
-      "detail_slug": "9e6ad1cd51b59af87d57c9edef2db4b987e6afc4",
-      "is_english_source": false,
-      "sent_at": "2026-10-26T01:22:04.637341+00:00"
-    },
-    {
-      "id": "89678773870b4a3bb5a0c09042bd46cae3aa1b21",
-      "title_hash": "d4236b45bd1939f8ba562ef69f37a63fac4c4000",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The State of Context Engineering",
-      "link": "https://www.dbreunig.com/2026/10/24/the-state-of-context-engineering.html",
-      "published_at": "2026-10-25T20:32:31+00:00",
-      "summary": "HN story type: story HN points: 69 HN comments: 21 HN top comments: DenisM: I like the overall idea of deliberate forgetting. And I found checkpointing into artifacts (code, design, intent) to start with fresh context to work well for that purpose. Interestingly, the artifacts include not just code but alao retroactive design and retroactive “execution plan”. I feed them to another agent to validate the approach and resume work with fresh context and update mission statement. Unexpectedly... antleys: > When building intelligent applications, harnesses, and workflows, our job is to choose when to be deterministic (what to put in code) and when to be probabilistic (when to let the model drive). I really like this final sentence from the presentation. When I read this phrase, I realized that it captured one of the core dynamics that I've been using to figure out when and how to apply AI to a task. I often find my... losvedir: > The tea task for FireRed was in its weights, so it poisoned its context. Mmm, to my mind, isn't this mixing completely different things? I thought poisoned context is stuff in the context that makes the model behave poorly. But if it's in the weights, that's just... model issues.",
-      "fetched_at": "2026-10-26T01:19:31.150814+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50235780",
-      "hn_story_type": "story",
-      "hn_points": "69",
-      "hn_comments_count": "21",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50235780",
-      "hn_item_text": "",
-      "hn_comment_preview": "DenisM: I like the overall idea of deliberate forgetting. And I found checkpointing into artifacts (code, design, intent) to start with fresh context to work well for that purpose. Interestingly, the artifacts include not just code but alao retroactive design and retroactive “execution plan”. I feed them to another agent to validate the approach and resume work with fresh context and update mission statement. Unexpectedly...\nantleys: > When building intelligent applications, harnesses, and workflows, our job is to choose when to be deterministic (what to put in code) and when to be probabilistic (when to let the model drive). I really like this final sentence from the presentation. When I read this phrase, I realized that it captured one of the core dynamics that I've been using to figure out when and how to apply AI to a task. I often find my...\nlosvedir: > The tea task for FireRed was in its weights, so it poisoned its context. Mmm, to my mind, isn't this mixing completely different things? I thought poisoned context is stuff in the context that makes the model behave poorly. But if it's in the weights, that's just... model issues.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "46",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=22,practical_tech=6,tools_agents=22,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 6,
-        "tools_agents": 22,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "how to"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 22,
-          "strong_hits": [
-            "workflow",
-            "ide"
-          ],
-          "support_hits": [
-            "workflow",
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "agent + workflow"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "workflow",
-        "ide",
-        "agent",
-        "agent + workflow"
-      ],
-      "detail_slug": "89678773870b4a3bb5a0c09042bd46cae3aa1b21",
-      "is_english_source": true,
-      "sent_at": "2026-10-26T01:22:04.637341+00:00"
-    },
-    {
-      "id": "794d0bf8c7aee5e3a45cd1972a9df6e0468a5096",
-      "title_hash": "b9732ff0012fbe0cbbb75b7b5c5000d1010db76c",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "F-Zero X on Nintendo 3DS",
-      "link": "https://hypnotize.works/gdx-3ds/postmortem/index.html",
-      "published_at": "2026-10-25T23:27:30+00:00",
-      "summary": "HN story type: story HN points: 35 HN comments: 14 HN top comments: cdnutter: I’m curious why people have started using the 3DS as the gateway device for ports of games, like Melee and F-Zero X. Don’t get me wrong, the 3DS is a gem of a console, and it harks back to when Nintendo put more thought into what they released instead of just another Mario sports game; but since the Switch is so much more powerful, I’d expect ports to that be more of a priority. coffeesoda: Hey, author of the project here! Thanks for posting! It's been a really fun project to work on, and a great way to learn about how to use Claude more efficiently. I'm just a few hours away from posting a big update with: 64dd on original 3DS Local & Online Multiplayer QR Code sharing for Custom Courses I hope ya'll check out the authors notes, post-morterm, and give it a try on your 3DS. Gigachad: The costings here are based on API pricing, but my understanding is that no one is paying the API pricing and everyone uses the subscription pricing, or even multiple accounts with a subscription each. I'd be interested to know the actual cost incurred here.",
-      "fetched_at": "2026-10-26T01:19:31.150814+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50237078",
-      "hn_story_type": "story",
-      "hn_points": "35",
-      "hn_comments_count": "14",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50237078",
-      "hn_item_text": "",
-      "hn_comment_preview": "cdnutter: I’m curious why people have started using the 3DS as the gateway device for ports of games, like Melee and F-Zero X. Don’t get me wrong, the 3DS is a gem of a console, and it harks back to when Nintendo put more thought into what they released instead of just another Mario sports game; but since the Switch is so much more powerful, I’d expect ports to that be more of a priority.\ncoffeesoda: Hey, author of the project here! Thanks for posting! It's been a really fun project to work on, and a great way to learn about how to use Claude more efficiently. I'm just a few hours away from posting a big update with: 64dd on original 3DS Local & Online Multiplayer QR Code sharing for Custom Courses I hope ya'll check out the authors notes, post-morterm, and give it a try on your 3DS.\nGigachad: The costings here are based on API pricing, but my understanding is that no one is paying the API pricing and everyone uses the subscription pricing, or even multiple accounts with a subscription each. I'd be interested to know the actual cost incurred here.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "42",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=18,practical_tech=18,tools_agents=10,strategy_insight=4,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 18,
-        "tools_agents": 10,
-        "strategy_insight": 4,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 18,
-          "strong_hits": [
-            "index",
-            "api"
-          ],
-          "support_hits": [
-            "postmortem",
-            "how to"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 10,
-          "strong_hits": [],
-          "support_hits": [
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "index",
-        "api",
-        "postmortem",
-        "how to"
-      ],
-      "detail_slug": "794d0bf8c7aee5e3a45cd1972a9df6e0468a5096",
-      "is_english_source": true,
-      "sent_at": "2026-10-26T01:22:04.637341+00:00"
     }
   ],
   "topic_digests": {
