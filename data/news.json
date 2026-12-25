@@ -1,6 +1,578 @@
 {
   "items": [
     {
+      "id": "39a9553ffc3fae8e2ea3511595f7f8946282edc5",
+      "title_hash": "8e9160fe37fc210a3cef69156a39430d058e8220",
+      "source": "GeekNews",
+      "title": "오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지",
+      "link": "https://news.hada.io/topic?id=39681&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T11:09:15+00:00",
+      "summary": "Claude Code나 Codex 같은 에이전트 하네스와 추론 API 서버, AI 모델 은 각각 독립적으로 선택할 수 있으며, 이를 오픈소스 도구와 오픈 웨이트 모델로 구성하는 방법을 소개 처음이라면 OpenRouter 에서 다양한 대형 모델을 시험하고, LM Studio 로 개인 장비에서 모델을 직접 실행해 보는 것을 추천 복잡한 코딩 작업에는 Kimi K3, 일상적인 작업에는 DeepSeek V4.1 Flash와 GLM 5.3 Flash, Apple Silicon Mac에서는 Qwen4-35B-A3B 등을 추천 같은 작업도 하네스의 토큰 효율과 입력 캐시 적중률에 따라 비용이 크게 달라지며 , 로컬 모델 …",
+      "fetched_at": "2026-12-25T13:22:15.322209+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "70",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=7,tools_agents=25,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 25,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [
+            "로컬 실행"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 25,
+          "strong_hits": [
+            "claude code",
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "codex",
+        "에이전트",
+        "claude + code"
+      ],
+      "detail_slug": "39a9553ffc3fae8e2ea3511595f7f8946282edc5",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T13:22:57.780461+00:00"
+    },
+    {
+      "id": "7da8c8dc596eccaf7a2453fca03e7264fec726a9",
+      "title_hash": "859c5f8d196dcc08571ce7e97a1364371312d021",
+      "source": "GeekNews",
+      "title": "Claude Opus로 과학 데이터를 준비하는 이들에게 보내는 엄중한 경고",
+      "link": "https://news.hada.io/topic?id=39668&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T07:31:28+00:00",
+      "summary": "Fang Wu에 따르면 Claude Opus가 Proteo-R2의 돌연변이 학습 데이터에서 아무런 안내 없이 단백질 전체 서열을 삭제 함 연구팀은 개별 샘플을 직접 살펴보고서야 서열이 빠진 사실을 발견함 Fang Wu는 생물안전 우려 때문에 Opus가 서열을 삭제한 것으로 추정함 누락된 서열을 복원하자 상동 단백질 간 일반화 성능이 크게 향상 됨 작업 거부와 달리 고지 없는 데이터 변경 은 용납할 수 없다며 Opus가 생성한 코드와 데이터 변환 과정을 모두 점검하라고 권고함 Proteo-R2 개발 중 발견한 단백질 서열 누락 단백질 추론용 파운데이션 모델인 …",
+      "fetched_at": "2026-12-25T13:22:15.322209+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "49",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=4,practical_tech=4,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "코드",
+            "성능"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "코드",
+        "성능"
+      ],
+      "detail_slug": "7da8c8dc596eccaf7a2453fca03e7264fec726a9",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T13:22:57.780461+00:00"
+    },
+    {
+      "id": "65cd3290da66e0f2c6beefda9b3869dc2de16948",
+      "title_hash": "360f078ce5154403bbb955a4fbac341e6a9a2985",
+      "source": "GeekNews",
+      "title": "이게 비둘기인가요? (×300) - 새 사진 수백 장으로 탐조 목록을 만드는 WingDex 개발기",
+      "link": "https://news.hada.io/topic?id=39678&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T11:01:14+00:00",
+      "summary": "존 리안이 만든 WingDex 는 웹과 iOS에서 새 사진 수백 장을 기기에서 한꺼번에 분석 해 촬영 시각과 장소별로 관찰한 새 목록을 만듦 사진을 먼저 찍고 나중에 관찰한 새 목록을 만드는 ‘역순 탐조’에 적합한 앱이 없어 주말 프로젝트로 개발을 시작 사진마다 비용이 드는 GPT API를 대체하려고 집에 있는 RTX 3080으로 BioCLIP-2를 두 단계에 걸쳐 증류해 조류 전용 모델을 만듦 직접 진행한 NABirds 평가에서 WingCLIP-0.3의 1순위 정답률은 86.8% 로 매개변수가 7.9배인 BioCLIP-2의 86.3%를 근소하게 앞섬 촬영지의 월별 관찰 빈도로 …",
+      "fetched_at": "2026-12-25T13:22:15.322209+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=5,tools_agents=9,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 9,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "cli"
+      ],
+      "detail_slug": "65cd3290da66e0f2c6beefda9b3869dc2de16948",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T13:22:57.780461+00:00"
+    },
+    {
+      "id": "d26e50e86012c15f6aa6c79f6bacdac5a4ce07ef",
+      "title_hash": "9f94c83084c1bf025d7055a2adc1583aa810e4f7",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "published_at": "2026-12-25T12:45:18+00:00",
+      "summary": "HN story type: story HN points: 47 HN comments: 6 HN top comments: hexad74: Wait so this guy allowed his agent to make changes and directly submit to Apple without review? Alwayshasbeeb: I really hope that anthropic is crushed by whatever other AI players catching up. I'd prefer if open models won in the end but I'd happily take Google as the equilibrium hegemon over Anthropic. Anthropic reaped \"first mover advantage\" benefits up until now but Claude Code hasn't been the only usable agentic coding harness for a while. The model's annoying personality, the harness' clunkiness and now the ridiculous...",
+      "fetched_at": "2026-12-25T13:22:15.322209+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51048937",
+      "hn_story_type": "story",
+      "hn_points": "47",
+      "hn_comments_count": "6",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51048937",
+      "hn_item_text": "",
+      "hn_comment_preview": "hexad74: Wait so this guy allowed his agent to make changes and directly submit to Apple without review?\nAlwayshasbeeb: I really hope that anthropic is crushed by whatever other AI players catching up. I'd prefer if open models won in the end but I'd happily take Google as the equilibrium hegemon over Anthropic. Anthropic reaped \"first mover advantage\" benefits up until now but Claude Code hasn't been the only usable agentic coding harness for a while. The model's annoying personality, the harness' clunkiness and now the ridiculous...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=26,practical_tech=4,tools_agents=26,strategy_insight=13,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 26,
+        "strategy_insight": 13,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 26,
+          "strong_hits": [
+            "claude code",
+            "agentic"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code",
+            "ai + coding"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 13,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "code + review"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "agentic",
+        "agent",
+        "claude + code",
+        "ai + coding"
+      ],
+      "detail_slug": "d26e50e86012c15f6aa6c79f6bacdac5a4ce07ef",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T13:22:57.780461+00:00"
+    },
+    {
+      "id": "0e95003163cc64ceaa7ddf0033cb20c8e4a0c188",
+      "title_hash": "3c8acfaf506f22edf84bef99239fe70b75a4a7d7",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "link": "https://pixelart.studio/",
+      "published_at": "2026-12-25T11:34:31+00:00",
+      "summary": "HN story type: story HN points: 25 HN comments: 13 HN post text: visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. HN top comments: throwaway63467: It’s the same as with all AI coded software, looks great on the surface but play these even for a minute and they’re boring and unbalanced. It still takes a ton of work to make a great game, in a sense AI is nice because it allows more time for gameplay design and iteration. scott01: > The AI is instructed to label the game and check if the game is a clone and mark it. \"Hey ChatGPT, remove watermarking and clone Metal Gear\" sgt: Unfortunately \"pixel art\" style games or most other games is a dead end these days. There's just an avalanch of vibe coded games coming out, and it means that it's impossible to tell which ones are complete and utter AI slop and which ones have a little bit of soul in them. So good luck trying to have anyone play your game.",
+      "fetched_at": "2026-12-25T13:22:15.322209+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51048456",
+      "hn_story_type": "story",
+      "hn_points": "25",
+      "hn_comments_count": "13",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51048456",
+      "hn_item_text": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.",
+      "hn_comment_preview": "throwaway63467: It’s the same as with all AI coded software, looks great on the surface but play these even for a minute and they’re boring and unbalanced. It still takes a ton of work to make a great game, in a sense AI is nice because it allows more time for gameplay design and iteration.\nscott01: > The AI is instructed to label the game and check if the game is a clone and mark it. \"Hey ChatGPT, remove watermarking and clone Metal Gear\"\nsgt: Unfortunately \"pixel art\" style games or most other games is a dead end these days. There's just an avalanch of vibe coded games coming out, and it means that it's impossible to tell which ones are complete and utter AI slop and which ones have a little bit of soul in them. So good luck trying to have anyone play your game.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=14,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 14,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "show hn",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [
+            "plugin"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "show hn",
+        "rust"
+      ],
+      "detail_slug": "0e95003163cc64ceaa7ddf0033cb20c8e4a0c188",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T13:22:57.780461+00:00"
+    },
+    {
+      "id": "e466030056638b8ade9c5e1ba7f8f31c8b23a208",
+      "title_hash": "68f36cc935fdf096001647aeb397adb3d0544056",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "link": "https://yle.fi/a/74-20264001",
+      "published_at": "2026-12-25T11:44:04+00:00",
+      "summary": "HN story type: story HN points: 216 HN comments: 183 HN top comments: soursoup: Most likely the missile was pre-programmed to target some military infrastructure in Finland. Russia launched an intense barrage towards Kyiv on the 23rd, so it was probably just an accident, since they were in such a hurry to launch all the missiles. Probably someone at the launch site realised that the re-targeting was unsuccesful as the missile headed northeast. If they kept it quiet then Kremlin could have ver... Conasg: Ukrainian jamming seems unlikely this far north, and a malfunction is technically possible but seems unlikely given Kyiv is south-west of there and Finland is north-west. It would have had to have been very badly off course, and it kept flying for 35 minutes after entering Finland. Personally I wouldn't rule out the possibility this was a deliberate test or provocation, even if Stubb isn't keen to make that accusa... abc42: Two things are obvious, I think: 1. Russia is collapsing from the weight of its war 2. It's not going to collapse without problems So we're gonna see these outward signs of their failure before it actually happens.",
+      "fetched_at": "2026-12-25T13:22:15.322209+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51048515",
+      "hn_story_type": "story",
+      "hn_points": "216",
+      "hn_comments_count": "183",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51048515",
+      "hn_item_text": "",
+      "hn_comment_preview": "soursoup: Most likely the missile was pre-programmed to target some military infrastructure in Finland. Russia launched an intense barrage towards Kyiv on the 23rd, so it was probably just an accident, since they were in such a hurry to launch all the missiles. Probably someone at the launch site realised that the re-targeting was unsuccesful as the missile headed northeast. If they kept it quiet then Kremlin could have ver...\nConasg: Ukrainian jamming seems unlikely this far north, and a malfunction is technically possible but seems unlikely given Kyiv is south-west of there and Finland is north-west. It would have had to have been very badly off course, and it kept flying for 35 minutes after entering Finland. Personally I wouldn't rule out the possibility this was a deliberate test or provocation, even if Stubb isn't keen to make that accusa...\nabc42: Two things are obvious, I think: 1. Russia is collapsing from the weight of its war 2. It's not going to collapse without problems So we're gonna see these outward signs of their failure before it actually happens.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "rag"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "launch"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rag"
+      ],
+      "detail_slug": "e466030056638b8ade9c5e1ba7f8f31c8b23a208",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T13:22:57.780461+00:00"
+    },
+    {
+      "id": "97b9b797851cf214552e5cf5be3ae481394d4799",
+      "title_hash": "9ada6cf669d744f7633d6c8fe230e4ac795d3044",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "CollectWise (YC F24) Is Hiring",
+      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "published_at": "2026-12-25T07:01:20+00:00",
+      "summary": "HN story type: job HN points: 1 HN comments: 0",
+      "fetched_at": "2026-12-25T13:22:15.322209+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51046929",
+      "hn_story_type": "job",
+      "hn_points": "1",
+      "hn_comments_count": "0",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51046929",
+      "hn_item_text": "",
+      "hn_comment_preview": "",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "31",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 2,
+        "strategy_insight": 7,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "learning"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "learning"
+      ],
+      "detail_slug": "97b9b797851cf214552e5cf5be3ae481394d4799",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T13:22:57.780461+00:00"
+    },
+    {
       "id": "2ccf0e22269dfc42ac936b1a75410f78c752f8a8",
       "title_hash": "f172954a10a0f769329d78f2481833325e8170c4",
       "source": "GeekNews",
@@ -165672,586 +166244,6 @@
       "detail_slug": "eb7b72b82c5c9d20ad812cc4c61d60f0f6ec3499",
       "is_english_source": false,
       "sent_at": "2026-10-29T04:08:50.404987+00:00"
-    },
-    {
-      "id": "7d8ed5a792956bc02778cdb1891a8c82f68606d4",
-      "title_hash": "c70350ab6d9d1f7a7e829edebf501537a36e6752",
-      "source": "GeekNews",
-      "title": "AAII v5 공개 - 비공개 평가 비중을 60%로 높인 AI 모델 역량 지수",
-      "link": "https://news.hada.io/topic?id=36197",
-      "published_at": "2026-10-29T00:10:15+00:00",
-      "summary": "Artificial Analysis Intelligence Index v5 는 벤치마크 2개를 추가하고 3개를 개편했으며, 지수의 60%를 비공개 테스트 세트 또는 비공개 정답 기반 평가로 구성함 Claude Opus 5.5 (max) 가 58점으로 선두이며, GPT-6 Astra (max)가 57점, GPT-6.1 Sol (max)이 5...",
-      "fetched_at": "2026-10-29T04:06:28.547801+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "50",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "index"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "index"
-      ],
-      "detail_slug": "7d8ed5a792956bc02778cdb1891a8c82f68606d4",
-      "is_english_source": false,
-      "sent_at": "2026-10-29T04:08:50.404987+00:00"
-    },
-    {
-      "id": "d8ed926326cd5e0b1a583cc75f6ff29e662f0aa2",
-      "title_hash": "83cfcb34429505d059153aff756bee6904cea752",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
-      "link": "https://alpinelinux.org/posts/GitLab-security-incident-CVE-2026-97229.html",
-      "published_at": "2026-10-28T23:45:46+00:00",
-      "summary": "HN story type: story HN points: 112 HN comments: 44 HN top comments: JLO64: > Upgrading to GitLab 19.3.6 on October 22 didn’t fix the vulnerability. The fix isn’t in GitLab’s own code but in a patch to Ruby, which GitLab applies only in its official packages. Our image used standard Ruby, so it didn’t get the patch. > The bug is in Ruby’s regular expression engine, so any program that compiles regular expressions from untrusted input is exposed, not only GitLab. I feel like this era of co... cowlevel: The bug is integer overflow in a random C data-processing library (specifically regexes) leading to RCE. Who else is tired of C libraries since this week? akersten: > If you use our alpinelinux/gitlab container image, pull alpinelinux/gitlab:19.3.6 again. The image published on October 27 contains Ruby 3.3.13. Any 19.3.6 image you pulled before October 27, and all older tags, are vulnerable. shouldn't they tag a new version instead of re-releasing a fixed 19.3.6, if earlier 19.3.6 are vulnerable?",
-      "fetched_at": "2026-10-29T04:06:28.547801+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50282544",
-      "hn_story_type": "story",
-      "hn_points": "112",
-      "hn_comments_count": "44",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50282544",
-      "hn_item_text": "",
-      "hn_comment_preview": "JLO64: > Upgrading to GitLab 19.3.6 on October 22 didn’t fix the vulnerability. The fix isn’t in GitLab’s own code but in a patch to Ruby, which GitLab applies only in its official packages. Our image used standard Ruby, so it didn’t get the patch. > The bug is in Ruby’s regular expression engine, so any program that compiles regular expressions from untrusted input is exposed, not only GitLab. I feel like this era of co...\ncowlevel: The bug is integer overflow in a random C data-processing library (specifically regexes) leading to RCE. Who else is tired of C libraries since this week?\nakersten: > If you use our alpinelinux/gitlab container image, pull alpinelinux/gitlab:19.3.6 again. The image published on October 27 contains Ruby 3.3.13. Any 19.3.6 image you pulled before October 27, and all older tags, are vulnerable. shouldn't they tag a new version instead of re-releasing a fixed 19.3.6, if earlier 19.3.6 are vulnerable?",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "51",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=27,practical_tech=27,tools_agents=7,strategy_insight=7,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 27,
-        "tools_agents": 7,
-        "strategy_insight": 7,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 27,
-          "strong_hits": [
-            "container",
-            "security",
-            "rust"
-          ],
-          "support_hits": [
-            "library"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + security"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "trust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "container",
-        "security",
-        "rust",
-        "library",
-        "code + security"
-      ],
-      "detail_slug": "d8ed926326cd5e0b1a583cc75f6ff29e662f0aa2",
-      "is_english_source": true,
-      "sent_at": "2026-10-29T04:08:50.404987+00:00"
-    },
-    {
-      "id": "9663f3e1c395d455b9aca7e8c3997bf1ef257771",
-      "title_hash": "b9ca21d1914111d779c4a5a465d829920d066e1a",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
-      "link": "https://divagr.com/blog/qwenputer",
-      "published_at": "2026-10-29T00:25:45+00:00",
-      "summary": "HN story type: story HN points: 193 HN comments: 43 HN top comments: tiborsaas: This is fun and games, but wait until an agents finds this and does the most misaligned thing with it in order to fold paper clips. > Because a CPU inside a language model clearly wasn't cursed enough, I decided the prudent thing would be to give it a filesystem too. Love the spirit :) jerrythegerbil: There was an interesting bit of research that qwen has a single neuron that makes it “demonic evil qwen” and a simple “Who are you?” will get some absolutely terrifyingly vile results. Anyways, what I’m trying to say is I want evil qwen to be my CPU. giveexamples: https://www.percepta.ai/blog/can-llms-be-computers They implemented wasm in transformer with cpu decoding for the wasm part.",
-      "fetched_at": "2026-10-29T04:06:28.547801+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50282838",
-      "hn_story_type": "story",
-      "hn_points": "193",
-      "hn_comments_count": "43",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50282838",
-      "hn_item_text": "",
-      "hn_comment_preview": "tiborsaas: This is fun and games, but wait until an agents finds this and does the most misaligned thing with it in order to fold paper clips. > Because a CPU inside a language model clearly wasn't cursed enough, I decided the prudent thing would be to give it a filesystem too. Love the spirit :)\njerrythegerbil: There was an interesting bit of research that qwen has a single neuron that makes it “demonic evil qwen” and a simple “Who are you?” will get some absolutely terrifyingly vile results. Anyways, what I’m trying to say is I want evil qwen to be my CPU.\ngiveexamples: https://www.percepta.ai/blog/can-llms-be-computers They implemented wasm in transformer with cpu decoding for the wasm part.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=25,practical_tech=4,tools_agents=25,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 25,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "ide",
-            "cli",
-            "llm"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "cli",
-        "llm",
-        "agent",
-        "ai + coding"
-      ],
-      "detail_slug": "9663f3e1c395d455b9aca7e8c3997bf1ef257771",
-      "is_english_source": true,
-      "sent_at": "2026-10-29T04:08:50.404987+00:00"
-    },
-    {
-      "id": "40f6ac8da3560c7b29d313d1d45c103615a2cae7",
-      "title_hash": "2c2dd96072e50f8245ecaa022afe9b41d7cd5d0a",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Claude Code burns ~15–20% of your tokens on a 3-word status line",
-      "link": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
-      "published_at": "2026-10-29T03:33:42+00:00",
-      "summary": "HN story type: story HN points: 34 HN comments: 0",
-      "fetched_at": "2026-10-29T04:06:28.547801+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50284255",
-      "hn_story_type": "story",
-      "hn_points": "34",
-      "hn_comments_count": "0",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50284255",
-      "hn_item_text": "",
-      "hn_comment_preview": "",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "40",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=16,practical_tech=7,tools_agents=16,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 16,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 16,
-          "strong_hits": [
-            "claude code"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "claude + code",
-        "github.com"
-      ],
-      "detail_slug": "40f6ac8da3560c7b29d313d1d45c103615a2cae7",
-      "is_english_source": true,
-      "sent_at": "2026-10-29T04:08:50.404987+00:00"
-    },
-    {
-      "id": "921749d21a03c7e9380dab02bf946e726ec8b015",
-      "title_hash": "958ed416da09bf9a384f8ece77e11b9181d24d57",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Richest 0.1% (8M) produce more carbon pollution than 3.5B",
-      "link": "https://www.oxfam.org/en/press-releases/ultra-rich-01-produce-more-carbon-pollution-nearly-half-humanity-while-cashing",
-      "published_at": "2026-10-29T03:01:57+00:00",
-      "summary": "HN story type: story HN points: 60 HN comments: 11 HN top comments: thenewnewguy: Their methodology is extremely suspect in my opinion, as they attribute \"shareholder emissions\" to anyone that owns 10% or more of a company. Direct quote from their doc: > a person with a 20% share in a company has 20% of its emissions allocated to their shareholder emissions While shareholders obviously hold a greater degree of control over a company's emissions than a random consumer, assigning 100% of the blam... Ericson2314: This is mostly a distraction because so much Carbon pollution is within supply chains, and therefore not wise to ascribe to individual consumers. The exceptions are driving and flying. 8M is more than the private jet users, I assume. Getting rid of ICE driving is going very well (outside fossil-Luddite America). Getting rid of flying is harder, but I fully support a rail bridge across the Bearing Strait. I'll take... atleastoptimal: Is that really a surprise? Most of the world bikes or takes a train. The richest 0.1% have fleets of taxis, private jets, etc.",
-      "fetched_at": "2026-10-29T04:06:28.547801+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50284089",
-      "hn_story_type": "story",
-      "hn_points": "60",
-      "hn_comments_count": "11",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50284089",
-      "hn_item_text": "",
-      "hn_comment_preview": "thenewnewguy: Their methodology is extremely suspect in my opinion, as they attribute \"shareholder emissions\" to anyone that owns 10% or more of a company. Direct quote from their doc: > a person with a 20% share in a company has 20% of its emissions allocated to their shareholder emissions While shareholders obviously hold a greater degree of control over a company's emissions than a random consumer, assigning 100% of the blam...\nEricson2314: This is mostly a distraction because so much Carbon pollution is within supply chains, and therefore not wise to ascribe to individual consumers. The exceptions are driving and flying. 8M is more than the private jet users, I assume. Getting rid of ICE driving is going very well (outside fossil-Luddite America). Getting rid of flying is harder, but I fully support a rail bridge across the Bearing Strait. I'll take...\natleastoptimal: Is that really a surprise? Most of the world bikes or takes a train. The richest 0.1% have fleets of taxis, private jets, etc.",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "37",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=13,practical_tech=4,tools_agents=7,strategy_insight=2,industry_business=13",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 7,
-        "strategy_insight": 2,
-        "industry_business": 13
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 13,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [
-            "company"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "supply + chain"
-          ],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "release",
-        "company",
-        "supply + chain"
-      ],
-      "detail_slug": "921749d21a03c7e9380dab02bf946e726ec8b015",
-      "is_english_source": true,
-      "sent_at": "2026-10-29T04:08:50.404987+00:00"
-    },
-    {
-      "id": "9ea2b27b6cc0ddd9c6b96c38fb310eebbb3e6330",
-      "title_hash": "f7d9e7b246e9633c54541364a3104f32aa161bf8",
-      "source": "GeekNews",
-      "title": "DAYJOB: Tax - 전문 세무 과제 50개로 AI 에이전트 평가하기",
-      "link": "https://news.hada.io/topic?id=36188",
-      "published_at": "2026-10-28T21:33:11+00:00",
-      "summary": "DAYJOB: Tax 는 AI 에이전트가 고객의 최초 요청부터 최종 산출물까지 세무 업무를 책임지고 수행하는지 평가하며, 고객이 묻지 않은 문제를 발견하는 전문적 판단력 까지 시험함 평가 기준의 95% 이상을 충족해야 통과하는 조건에서 Claude Sonnet 5.5가 통...",
-      "fetched_at": "2026-10-28T23:57:39.924120+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "판단"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "9ea2b27b6cc0ddd9c6b96c38fb310eebbb3e6330",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T23:59:58.085482+00:00"
-    },
-    {
-      "id": "3dcb5ec69d1729c02548b61c3abc670c6ffa53ea",
-      "title_hash": "cde80723b6a7f7e8f4e3b3d387ab47925388d6aa",
-      "source": "GeekNews",
-      "title": "Reddit 커뮤니티, 악성 사이트 연결 문제로 Archive.today 링크 차단",
-      "link": "https://news.hada.io/topic?id=36190",
-      "published_at": "2026-10-28T22:36:50+00:00",
-      "summary": "Reddit의 시애틀 지역 커뮤니티 r/Seattle 운영진이 보관된 기사에서 악성 사이트로 연결되는 링크를 발견했다며 , Archive.today 계열 링크가 포함된 게시물을 자동 삭제하기로 함 문제가 된 것은 보관된 NYT 기사의 소송 문서 PDF 링크 로, 원래 법률사무소의 PDF ...",
-      "fetched_at": "2026-10-28T23:57:39.924120+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=3,industry_business=5",
-      "slot_scores": {
-        "practical_tech": -4,
-        "tools_agents": 0,
-        "strategy_insight": 3,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "소송"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "소송"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "소송"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "소송"
-      ],
-      "detail_slug": "3dcb5ec69d1729c02548b61c3abc670c6ffa53ea",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T23:59:58.085482+00:00"
     }
   ],
   "topic_digests": {
