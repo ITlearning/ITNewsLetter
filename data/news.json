@@ -1,6 +1,569 @@
 {
   "items": [
     {
+      "id": "d9efa7d3ddbca88c1387bf51219aa35d81aa2b8f",
+      "title_hash": "f9ebb024f7b4ada1e1971aad122f9adefe2767bb",
+      "source": "GeekNews",
+      "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+      "link": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T01:23:37+00:00",
+      "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravity, OpenCode, 직 …",
+      "fetched_at": "2026-12-25T05:14:28.514985+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "75",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=30,practical_tech=2,tools_agents=30,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 30,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 30,
+          "strong_hits": [
+            "claude code",
+            "codex",
+            "에이전트",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "codex",
+        "에이전트",
+        "cli",
+        "claude + code"
+      ],
+      "detail_slug": "d9efa7d3ddbca88c1387bf51219aa35d81aa2b8f",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T05:15:12.004903+00:00"
+    },
+    {
+      "id": "99970b46e30377172ef97525f518dc60c0da8cc8",
+      "title_hash": "f096e7f0074abc0bc78ca04258ac9984a928b4f8",
+      "source": "GeekNews",
+      "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+      "link": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T00:51:52+00:00",
+      "summary": "암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단 하라고 명령함 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담 을 떠안는다고 판단함 Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함 Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용해서도 안 됨 2027년 1월 18일부터 명령을 위반하면 하루 …",
+      "fetched_at": "2026-12-25T05:14:28.514985+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단"
+      ],
+      "detail_slug": "99970b46e30377172ef97525f518dc60c0da8cc8",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T05:15:12.004903+00:00"
+    },
+    {
+      "id": "3d43ecabfafdb8452d387f61adc7b7f18e5ba9a8",
+      "title_hash": "07c4c3480a16d02bcfbb2e16d046344dfcc784b7",
+      "source": "GeekNews",
+      "title": "아마존 임신 차별 소송, 노동자들이 들려준 이야기",
+      "link": "https://news.hada.io/topic?id=39663&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T03:34:08+00:00",
+      "summary": "아마존 물류센터에서 일했던 노동자들이 임신 중 필요한 업무 조정을 받지 못하거나 조정을 요청했다가 보복을 당했다며 미국에서 최소 3건의 소송 을 제기함 아마존은 2026년 미국 내 임신 관련 업무 조정 요청의 99.9%를 승인 했다고 밝혔지만, 노동자들은 승인을 기다리는 동안은 물론 승인 후에도 위험한 작업을 지시받았다고 주장함 텍사스의 한 노동자는 사다리 작업을 피하라는 의사 소견서를 냈지만, 임신 31주 무렵 조기 진통을 겪은 뒤에야 업무 조정을 승인받았다고 함 미국 평등고용기회위원회(EEOC)는 아마존이 미국 전역의 물 …",
+      "fetched_at": "2026-12-25T05:14:28.514985+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=-4,tools_agents=0,strategy_insight=3,industry_business=5",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 0,
+        "strategy_insight": 3,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "소송"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "소송"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "소송"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "소송"
+      ],
+      "detail_slug": "3d43ecabfafdb8452d387f61adc7b7f18e5ba9a8",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T05:15:12.004903+00:00"
+    },
+    {
+      "id": "73853d1d222d9626c9f21416d64a8baeda6c67bc",
+      "title_hash": "2a29043744c5846c4bd5240e4c6708710acfdfe0",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "published_at": "2026-12-25T02:58:54+00:00",
+      "summary": "HN story type: story HN points: 65 HN comments: 9 HN top comments: cannonpalms: I can't help but feel that Ruby is losing its identity, and for fair reasons. When I think of Ruby, I think of a language that is meant to get out of your way as much as possible to let you focus on your objective. It's meant to be used by humans. In a world where the pool of engineers writing code by hand, especially in Ruby, shrinks with each passing day, the language just feels like a convenience that my AI age... throwaway427: I don't think it's a good idea to do so, but if Rails can run under Ractors (this is news to me, but pretty cool), I suspect that you could prompt an LLM to analyze the surface area that you invoke for every gem in a moderate-sized Rails project and instruct it to recreate every invocation (and the plumbing associated with every invocation) as Ractor-compatible code in the application itself, and dispense with the... hirvi74: Ruby is such a wonderful and fun language. I just hate that I cannot really justify its usage anymore, but I'm glad to see it's still going strong!",
+      "fetched_at": "2026-12-25T05:14:28.514985+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51045612",
+      "hn_story_type": "story",
+      "hn_points": "65",
+      "hn_comments_count": "9",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51045612",
+      "hn_item_text": "",
+      "hn_comment_preview": "cannonpalms: I can't help but feel that Ruby is losing its identity, and for fair reasons. When I think of Ruby, I think of a language that is meant to get out of your way as much as possible to let you focus on your objective. It's meant to be used by humans. In a world where the pool of engineers writing code by hand, especially in Ruby, shrinks with each passing day, the language just feels like a convenience that my AI age...\nthrowaway427: I don't think it's a good idea to do so, but if Rails can run under Ractors (this is news to me, but pretty cool), I suspect that you could prompt an LLM to analyze the surface area that you invoke for every gem in a moderate-sized Rails project and instruct it to recreate every invocation (and the plumbing associated with every invocation) as Ractor-compatible code in the application itself, and dispense with the...\nhirvi74: Ruby is such a wonderful and fun language. I just hate that I cannot really justify its usage anymore, but I'm glad to see it's still going strong!",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=4,tools_agents=14,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 14,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [
+            "prompt"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm",
+        "prompt"
+      ],
+      "detail_slug": "73853d1d222d9626c9f21416d64a8baeda6c67bc",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T05:15:12.004903+00:00"
+    },
+    {
+      "id": "dc7ef86f038a47c1e4ef944b91794d8cf646516e",
+      "title_hash": "41af228fe6245d4f9b68f17a2b4a7e45ed180a49",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "link": "https://adam.am/saysans/",
+      "published_at": "2026-12-23T20:34:29+00:00",
+      "summary": "HN story type: story HN points: 197 HN comments: 99 HN top comments: layer8: For a nonnative speaker, this is only semi-helpful. It tells me that the “au” in “Klaus” is like “ow”, but doesn’t tell me how to pronounce the “au” in “jaunt”. It shows “ah” for the “a” in “want” (a bit strange to use “ah” for a short-ish vowel), but shows nothing for the “u” in “blunt”. I’m also unclear on the difference between “ah” and “uh”. orphea: Should this have used IPA? https://en.wikipedia.org/wiki/International_Phonetic_Alphabe... Like, why are you telling me that \"ou\" in \"through\" reads like \"oo\" and that I need to know \"oo\" in turn reads as [u] when you could tell me it's [u] right away? nanliu: Neat, do you publish the font on github or somewhere where new versions can be checked? I'm building an eink device for teaching kids how to read/write and this seems like a good way to provide hints (see: https://mofox.ink/ ).",
+      "fetched_at": "2026-12-25T05:14:28.514985+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51028540",
+      "hn_story_type": "story",
+      "hn_points": "197",
+      "hn_comments_count": "99",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51028540",
+      "hn_item_text": "",
+      "hn_comment_preview": "layer8: For a nonnative speaker, this is only semi-helpful. It tells me that the “au” in “Klaus” is like “ow”, but doesn’t tell me how to pronounce the “au” in “jaunt”. It shows “ah” for the “a” in “want” (a bit strange to use “ah” for a short-ish vowel), but shows nothing for the “u” in “blunt”. I’m also unclear on the difference between “ah” and “uh”.\norphea: Should this have used IPA? https://en.wikipedia.org/wiki/International_Phonetic_Alphabe... Like, why are you telling me that \"ou\" in \"through\" reads like \"oo\" and that I need to know \"oo\" in turn reads as [u] when you could tell me it's [u] right away?\nnanliu: Neat, do you publish the font on github or somewhere where new versions can be checked? I'm building an eink device for teaching kids how to read/write and this seems like a good way to provide hints (see: https://mofox.ink/ ).",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "35",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=11,practical_tech=11,tools_agents=7,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 11,
+        "tools_agents": 7,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 11,
+          "strong_hits": [
+            "show hn"
+          ],
+          "support_hits": [
+            "how to"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "show hn",
+        "how to"
+      ],
+      "detail_slug": "dc7ef86f038a47c1e4ef944b91794d8cf646516e",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T05:15:12.004903+00:00"
+    },
+    {
+      "id": "937a606db5aa43643b7a4f7594720af596c191a6",
+      "title_hash": "0c63ff7e2fdf9af5b372ec6b8aa387a541183701",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "published_at": "2026-12-24T10:33:33+00:00",
+      "summary": "HN story type: story HN points: 129 HN comments: 21 HN top comments: schiffern: But what will we do when AI– THIS. This right here. Thank you, super cool project. More of this please, universe! mlhpdx: I have a vintage air hockey table I revived with the oringal electronics that keep track of scores, and plays canned sounds. I’ve wanted to upgrade it and this could be the way. I already have some sound processing that fairly accurately identifies hit and bounce sounds and intensity, and I’m imagining the generated crowd and commentator tracks a light LLM could add. The score times, recent hits and bounces seem l... simedw: Thanks for sharing, let me know if any questions!",
+      "fetched_at": "2026-12-25T05:14:28.514985+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51035762",
+      "hn_story_type": "story",
+      "hn_points": "129",
+      "hn_comments_count": "21",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51035762",
+      "hn_item_text": "",
+      "hn_comment_preview": "schiffern: But what will we do when AI– THIS. This right here. Thank you, super cool project. More of this please, universe!\nmlhpdx: I have a vintage air hockey table I revived with the oringal electronics that keep track of scores, and plays canned sounds. I’ve wanted to upgrade it and this could be the way. I already have some sound processing that fairly accurately identifies hit and bounce sounds and intensity, and I’m imagining the generated crowd and commentator tracks a light LLM could add. The score times, recent hits and bounces seem l...\nsimedw: Thanks for sharing, let me know if any questions!",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm"
+      ],
+      "detail_slug": "937a606db5aa43643b7a4f7594720af596c191a6",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T05:15:12.004903+00:00"
+    },
+    {
+      "id": "b4a1ee1bc7efb37f6cce0e65b30d759412a26ff0",
+      "title_hash": "f6a22137e8d1e7222401217d33764db16151ee8f",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "summary": "HN story type: story HN points: 460 HN comments: 213 HN top comments: matthewfcarlson: Hi Jeff! Super cool that you got this working. I used to spend hours combing through bug reports only to realize it was a hackintosh when a coworker came by and pointed out we never shipped a ten core Mac Pro. I really thought the dropping of intel support would be the end of my woes. Turns out I was wrong. Regardless, really cool. Abishek_Muthian: Wow this brings back memories, iOS apps in my first startup were all made on hackintosh(s) . No way we could afford real Macs in a village in India. Thankfully I was building hackintosh for several years by then. Now on real Macs I do miss those occasional kernel panics, kext installers and most importantly those wonderful and extraordinarily talented people of hackintosh forums. steelbrain: Hi Jeff! Great job here. Metal is pretty complicated and doesn't come with specs for GPU driver authors. I have a pretty extensive conformance suite in metal2vulkan ( https://github.com/steelbrain/metal2vulkan ) that you should run your driver against.",
+      "fetched_at": "2026-12-25T05:14:28.514985+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51039008",
+      "hn_story_type": "story",
+      "hn_points": "460",
+      "hn_comments_count": "213",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51039008",
+      "hn_item_text": "",
+      "hn_comment_preview": "matthewfcarlson: Hi Jeff! Super cool that you got this working. I used to spend hours combing through bug reports only to realize it was a hackintosh when a coworker came by and pointed out we never shipped a ten core Mac Pro. I really thought the dropping of intel support would be the end of my woes. Turns out I was wrong. Regardless, really cool.\nAbishek_Muthian: Wow this brings back memories, iOS apps in my first startup were all made on hackintosh(s) . No way we could afford real Macs in a village in India. Thankfully I was building hackintosh for several years by then. Now on real Macs I do miss those occasional kernel panics, kext installers and most importantly those wonderful and extraordinarily talented people of hackintosh forums.\nsteelbrain: Hi Jeff! Great job here. Metal is pretty complicated and doesn't come with specs for GPU driver authors. I have a pretty extensive conformance suite in metal2vulkan ( https://github.com/steelbrain/metal2vulkan ) that you should run your driver against.",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "31",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=2,industry_business=7",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": 7
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 7,
+          "strong_hits": [
+            "startup"
+          ],
+          "support_hits": [
+            "startup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "startup"
+      ],
+      "detail_slug": "b4a1ee1bc7efb37f6cce0e65b30d759412a26ff0",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T05:15:12.004903+00:00"
+    },
+    {
       "id": "efa1ab72bbb237fc087a23323db468c77a124b3e",
       "title_hash": "ec2234acb7cd98c247359e544719e7a93538fc88",
       "source": "GeekNews",
@@ -165676,575 +166239,6 @@
       "detail_slug": "42d312d7fa187a062b5d961f24659f6285413518",
       "is_english_source": false,
       "sent_at": "2026-10-28T19:51:16.487927+00:00"
-    },
-    {
-      "id": "a553d56ecbaf22f4e4a60c6e0b822987718ec494",
-      "title_hash": "1699cdeb0b60dbbca1041f174d65a785b0ddb109",
-      "source": "GeekNews",
-      "title": "사모펀드 투자 기업에 다가오는 3,000억 달러 규모의 ‘부채 장벽’",
-      "link": "https://news.hada.io/topic?id=36175",
-      "published_at": "2026-10-28T16:46:09+00:00",
-      "summary": "사모펀드들은 보유 기업의 연쇄 채무불이행 가능성 에 따른 대규모 손실을 피하기 위해 대응을 서두르고 있음 펀드 운용사들은 2028년부터 만기가 도래하는 3,000억 달러 규모 부채 의 상당 부분에 대해 대출 만기 연장을 협상하고 있음 올해 금리 ...",
-      "fetched_at": "2026-10-28T19:49:02.271852+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "52",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=7,practical_tech=-4,tools_agents=0,strategy_insight=-1,industry_business=7",
-      "slot_scores": {
-        "practical_tech": -4,
-        "tools_agents": 0,
-        "strategy_insight": -1,
-        "industry_business": 7
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 7,
-          "strong_hits": [
-            "투자"
-          ],
-          "support_hits": [
-            "기업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "투자",
-        "기업"
-      ],
-      "detail_slug": "a553d56ecbaf22f4e4a60c6e0b822987718ec494",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T19:51:16.487927+00:00"
-    },
-    {
-      "id": "cdf48e0cb0136ba03241b84602b599da30e49bf4",
-      "title_hash": "666c49610139c4069a6df62c6166f46cec322108",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
-      "link": "https://surgehq.ai/blog/dayjob-tax",
-      "published_at": "2026-10-28T15:46:30+00:00",
-      "summary": "HN story type: story HN points: 120 HN comments: 70 HN top comments: RGS1811: As a proof-of-concept, I've been using extra tokens to formalize the IRS tax forms and worksheets, mostly just to prove this can be done. The idea is that something like this could be adapted into a publicly maintained version of the IRS Direct File program (RIP). I'm up to an estimated 60% coverage of US federal tax situations so far. https://github.com/emmilco/us-tax-model bodeadly: I'm not sure LLMs will be good at doing taxes any time soon primarily because they're very bad at even simple math unless it's explained in words like in proofs. A good illustration of this is asking an LLM something like this: \"If I put a container on a food scale, tare it, add 100g of peanuts, tare it, weigh 100g of almonds and then remove the container from the scale, what does the scale read?\" LLMs completely... holdingunsteady: My tax accountant mis-filed my taxes a couple years ago, which cost me about $20K (which I learned after I switched to another accountant later). Don't know if Claude / GPT would make the same mistake or not given SOTA today, but feels like there's an opportunity for models to be saving me thousands or tens of thousands of dollars a year.",
-      "fetched_at": "2026-10-28T19:49:02.271852+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50275626",
-      "hn_story_type": "story",
-      "hn_points": "120",
-      "hn_comments_count": "70",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50275626",
-      "hn_item_text": "",
-      "hn_comment_preview": "RGS1811: As a proof-of-concept, I've been using extra tokens to formalize the IRS tax forms and worksheets, mostly just to prove this can be done. The idea is that something like this could be adapted into a publicly maintained version of the IRS Direct File program (RIP). I'm up to an estimated 60% coverage of US federal tax situations so far. https://github.com/emmilco/us-tax-model\nbodeadly: I'm not sure LLMs will be good at doing taxes any time soon primarily because they're very bad at even simple math unless it's explained in words like in proofs. A good illustration of this is asking an LLM something like this: \"If I put a container on a food scale, tare it, add 100g of peanuts, tare it, weigh 100g of almonds and then remove the container from the scale, what does the scale read?\" LLMs completely...\nholdingunsteady: My tax accountant mis-filed my taxes a couple years ago, which cost me about $20K (which I learned after I switched to another accountant later). Don't know if Claude / GPT would make the same mistake or not given SOTA today, but feels like there's an opportunity for models to be saving me thousands or tens of thousands of dollars a year.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=19,practical_tech=14,tools_agents=19,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 19,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "container",
-            "rag"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 19,
-          "strong_hits": [
-            "ai agent",
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ai agent",
-        "ide",
-        "llm",
-        "agent"
-      ],
-      "detail_slug": "cdf48e0cb0136ba03241b84602b599da30e49bf4",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T19:51:16.487927+00:00"
-    },
-    {
-      "id": "cde16c170b528baddb8020306116be14128a1c2c",
-      "title_hash": "f14d0f285e92d46f16bea9f0716ea848db30409d",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: SlideBySide – Present slides without sharing your screen",
-      "link": "https://slidebyside.com/",
-      "published_at": "2026-10-28T17:07:09+00:00",
-      "summary": "HN story type: story HN points: 30 HN comments: 18 HN post text: Why is it useful? - Present slides without sharing the screen and have every one be on the same page. - Present together with other cohosts and all control the current page. - Other features such as presentation collab features. Why should I not just vibe code my own solution? - Its a hassle to maintain a version online. HN top comments: 8organicbits: This looks clever. I've seen PPT to web tools before ( https://sparkslides.com/publish/ , https://slidehtml5.com/ ), but I think the slide synchronization idea is new. I can't evaluate more than that as I don't use these. In the past I have liked marp ( https://marp.app/ ) for technical slides as you write in markdown, can use version control, etc. Powerpoint always felt odd as a developer. To share public slides... jrm4: Fwiw, having taught online for well over a decade, I keep (kept?) trying to put people on to the marvel of a virtual machine for this (minus the sharing this offers, I suppose) Just have a VM that you tell Zoom or whatnot is the \"window to present\" Now you can do anything, slides and more, and also that thing can be the only publicly seen thing, your computer stays private. albert_e: Just a datapoint but Microsoft Teams (most commonly paired with users of Powerpoint) has an option to share and present just a slide deck where viewers can tag along the presenter or jump forward and back to view the rest of the deck independently from presenter. But in quite a few cases presenter would want to control when information is presented/revealed to audience.",
-      "fetched_at": "2026-10-28T19:49:02.271852+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50276883",
-      "hn_story_type": "story",
-      "hn_points": "30",
-      "hn_comments_count": "18",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50276883",
-      "hn_item_text": "Why is it useful? - Present slides without sharing the screen and have every one be on the same page. - Present together with other cohosts and all control the current page. - Other features such as presentation collab features. Why should I not just vibe code my own solution? - Its a hassle to maintain a version online.",
-      "hn_comment_preview": "8organicbits: This looks clever. I've seen PPT to web tools before ( https://sparkslides.com/publish/ , https://slidehtml5.com/ ), but I think the slide synchronization idea is new. I can't evaluate more than that as I don't use these. In the past I have liked marp ( https://marp.app/ ) for technical slides as you write in markdown, can use version control, etc. Powerpoint always felt odd as a developer. To share public slides...\njrm4: Fwiw, having taught online for well over a decade, I keep (kept?) trying to put people on to the marvel of a virtual machine for this (minus the sharing this offers, I suppose) Just have a VM that you tell Zoom or whatnot is the \"window to present\" Now you can do anything, slides and more, and also that thing can be the only publicly seen thing, your computer stays private.\nalbert_e: Just a datapoint but Microsoft Teams (most commonly paired with users of Powerpoint) has an option to share and present just a slide deck where viewers can tag along the presenter or jump forward and back to view the rest of the deck independently from presenter. But in quite a few cases presenter would want to control when information is presented/revealed to audience.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=9,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 9,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "show hn"
-      ],
-      "detail_slug": "cde16c170b528baddb8020306116be14128a1c2c",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T19:51:16.487927+00:00"
-    },
-    {
-      "id": "54cc8a3d3ea6bee9af23edd1101d9ab012262d97",
-      "title_hash": "aa242e87c0556c9c24e745241cf2d21fa90c5441",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Gemini 4 Carbon",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-      "published_at": "2026-10-28T17:01:23+00:00",
-      "summary": "HN story type: story HN points: 516 HN comments: 437 HN top comments: RajuChacha108: It is pretty clear at this point that the frontier models need only handful of tiered models. 1. Ultra - The best and the most expensive for showing off and government. 2. Pro - Almost best but substantially cheaper for most productive people. 3. Flash - Workhorse for everyone. 4. Lite - For the unwashed masses and peasants. There is no need to attach anything to these labels. In fact industry could simply standar... MrOrelliOReilly: In this age of constant change, I am grateful that at least I can still rely on Google for confusing, ever-changing product names. solarpunk_enthu: Given how quickly the field is moving, showing benchmarks without releasing the model is quite meaningless. If they decide to release it in one month, there will probably be a stronger competition out there. And the benchmarks won't look as good.",
-      "fetched_at": "2026-10-28T19:49:02.271852+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50276792",
-      "hn_story_type": "story",
-      "hn_points": "516",
-      "hn_comments_count": "437",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50276792",
-      "hn_item_text": "",
-      "hn_comment_preview": "RajuChacha108: It is pretty clear at this point that the frontier models need only handful of tiered models. 1. Ultra - The best and the most expensive for showing off and government. 2. Pro - Almost best but substantially cheaper for most productive people. 3. Flash - Workhorse for everyone. 4. Lite - For the unwashed masses and peasants. There is no need to attach anything to these labels. In fact industry could simply standar...\nMrOrelliOReilly: In this age of constant change, I am grateful that at least I can still rely on Google for confusing, ever-changing product names.\nsolarpunk_enthu: Given how quickly the field is moving, showing benchmarks without releasing the model is quite meaningless. If they decide to release it in one month, there will probably be a stronger competition out there. And the benchmarks won't look as good.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=4,industry_business=3",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 7,
-        "strategy_insight": 4,
-        "industry_business": 3
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "benchmark"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 3,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [
-            "industry"
-          ],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "benchmark"
-      ],
-      "detail_slug": "54cc8a3d3ea6bee9af23edd1101d9ab012262d97",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T19:51:16.487927+00:00"
-    },
-    {
-      "id": "c5d4495b29e45011efa55ab4414d6397d21fad50",
-      "title_hash": "159ebebd839e4ca283d1e42c8f6dd0b536f97576",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Converge (YC S23) Is Hiring a Founding Platform Engineer",
-      "link": "https://www.runconverge.com/careers/founding-platform-engineer",
-      "published_at": "2026-10-28T17:00:24+00:00",
-      "summary": "HN story type: job HN points: 1 HN comments: 0",
-      "fetched_at": "2026-10-28T19:49:02.271852+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50276779",
-      "hn_story_type": "job",
-      "hn_points": "1",
-      "hn_comments_count": "0",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50276779",
-      "hn_item_text": "",
-      "hn_comment_preview": "",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "31",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 2,
-        "strategy_insight": 7,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "career"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "platform"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "career"
-      ],
-      "detail_slug": "c5d4495b29e45011efa55ab4414d6397d21fad50",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T19:51:16.487927+00:00"
-    },
-    {
-      "id": "198c1a2e6ab9097f9be3a397a4c92f43f0c57102",
-      "title_hash": "45d21e49cdf62a3169c35448da5f901ece9c0598",
-      "source": "GeekNews",
-      "title": "열흘이 지나도 macOS의 Git은 여전히 침해된 eMudhra 인증서를 신뢰함",
-      "link": "https://news.hada.io/topic?id=36167",
-      "published_at": "2026-10-28T13:37:50+00:00",
-      "summary": "Apple은 10월 17일 eMudhra 사고를 통보받았지만, 10월 28일 기준 macOS에 함께 제공하는 git, curl, python3 는 여전히 침해된 인증서를 신뢰함 10월 26일 출시된 macOS 27.2 는 문제를 해결하지 않았으며, 사용자가 수동으로 적용한 우회 조치까지 되돌려 다시 취약...",
-      "fetched_at": "2026-10-28T15:40:25.387373+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=4,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 4,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [
-            "신뢰"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "출시"
-      ],
-      "detail_slug": "198c1a2e6ab9097f9be3a397a4c92f43f0c57102",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T15:42:41.171471+00:00"
-    },
-    {
-      "id": "52f2133830e4eab9c9e50da12eb7a1cdb86bf979",
-      "title_hash": "20664ed98d54c4557088bf12027eb3b856911c92",
-      "source": "GeekNews",
-      "title": "경쟁사들이 4F² DRAM에 집중하는 가운데 Micron은 왜 갑자기 포기하나",
-      "link": "https://news.hada.io/topic?id=36172",
-      "published_at": "2026-10-28T15:33:26+00:00",
-      "summary": "Micron은 20년 넘게 연구한 4F² DRAM 을 당분간 제품화하지 않고, 기존 6F² 구조의 미세화를 이어가기로 함 커패시터에 필요한 간격 이 실제 DRAM 밀도를 제한하므로, Micron은 4F² 전환의 밀도 이득은 크지 않은 반면 비용과 복잡성은 크게 늘어난다고 봄 ...",
-      "fetched_at": "2026-10-28T15:40:25.387373+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=4,practical_tech=0,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [],
-      "detail_slug": "52f2133830e4eab9c9e50da12eb7a1cdb86bf979",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T15:42:41.171471+00:00"
     }
   ],
   "topic_digests": {
