@@ -1,6 +1,578 @@
 {
   "items": [
     {
+      "id": "2ccf0e22269dfc42ac936b1a75410f78c752f8a8",
+      "title_hash": "f172954a10a0f769329d78f2481833325e8170c4",
+      "source": "GeekNews",
+      "title": "TPM으로 SSH 키를 내 노트북에 묶어 두기",
+      "link": "https://news.hada.io/topic?id=39667&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T07:01:41+00:00",
+      "summary": "ssh-tpm-agent 로 노트북의 신뢰 플랫폼 모듈(TPM)에서 SSH 키를 만들면 키를 생성한 노트북에서만 사용 가능 키의 일부가 TPM에 남아 있어 ~/.ssh 가 통째로 유출돼도 암호를 걸지 않은 개인 키 파일 만으로는 다른 기기에서 인증할 수 없음 노트북 자체를 도난당하면 저장 장치를 복호화한 사람이 키를 쓸 위험이 있어, 이 설정에서는 키에 암호도 추가함 리눅스에서는 사용자에게 TPM 접근 권한을 부여하고 systemd로 에이전트를 활성화한 뒤 SSH 설정에서 공개 키와 에이전트 소켓을 지정함 이 구성은 SSH 인증을 강화 하지만, 인증에 쓰 …",
+      "fetched_at": "2026-12-25T09:18:25.515280+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "56",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=11,practical_tech=0,tools_agents=11,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 11,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 11,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "신뢰"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트",
+        "agent"
+      ],
+      "detail_slug": "2ccf0e22269dfc42ac936b1a75410f78c752f8a8",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T09:19:07.091201+00:00"
+    },
+    {
+      "id": "cf04d22d0889311d2cf72a68982977787585f0a9",
+      "title_hash": "0d6744be337a23c98341e312e208237d53c26af1",
+      "source": "GeekNews",
+      "title": "Show GN: Rorotify: Rust + GPUI Spotify 데스크톱 클라이언트",
+      "link": "https://news.hada.io/topic?id=39670&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T08:26:26+00:00",
+      "summary": "Rust와 GPUI를 사용해 Spotify 데스크톱 클라이언트인 Rorotify를 개발했습니다. 또한 Go와 WebRTC를 기반으로 Spotify의 Jam을 대체하는 P2P 그룹 리스닝 기능을 구현했습니다. 공유 대기열과 재생 상태는 양자 내성 MLS 기반의 종단 간 암호화를 통해 동기화됩니다. 레포: https://github.com/gymynnym/rorotify 개발기: https://blog.akuk.in/ko/posts/rorotify P.S. 2026년 크리스마스 이펙트도 추가했습니다. GitHub README의 데모 영상에서 확인하실 수 있습니다. :)",
+      "fetched_at": "2026-12-25T09:18:25.515280+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust"
+      ],
+      "detail_slug": "cf04d22d0889311d2cf72a68982977787585f0a9",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T09:19:07.091201+00:00"
+    },
+    {
+      "id": "93a895861273fc3e6c8bb173abc158a009758b0f",
+      "title_hash": "7196c3406a390d93d0769cb3fa24de57b112ad77",
+      "source": "GeekNews",
+      "title": "Rust 1.101.0 출시",
+      "link": "https://news.hada.io/topic?id=39671&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-25T08:35:44+00:00",
+      "summary": "Rust 팀이 Rust 1.101.0 에 Cargo의 기본 빌드 프로필을 지정하는 설정 을 추가함 함수별로 코드 크기나 실행 속도에 맞춰 최적화 하거나 디버깅할 함수만 대부분의 최적화에서 제외할 수 있음 Cargo의 trim-paths 설정으로 빌드 결과물에 포함된 절대 경로를 정리해 개인정보 노출을 줄이고 빌드 재현성을 높일 수 있음 Cargo가 Git 의존성을 가져올 때 기본적으로 시스템에 설치된 git CLI를 사용해 SSH 설정과 인증 방식을 더 폭넓게 반영함 새 SyncView 래퍼는 독점 참조가 있을 때만 감싼 필드에 접근 할 수 있도록 제한해 추가 동기화 …",
+      "fetched_at": "2026-12-25T09:18:25.515280+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=7,tools_agents=9,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 9,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "cli"
+      ],
+      "detail_slug": "93a895861273fc3e6c8bb173abc158a009758b0f",
+      "is_english_source": false,
+      "sent_at": "2026-12-25T09:19:07.091201+00:00"
+    },
+    {
+      "id": "9eaf3bf3e3d9faff147addc7352689fab0ca2d33",
+      "title_hash": "40f44eb72fe0256c2b2b5cf5083e92e976ce5a8d",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "published_at": "2026-12-23T23:50:16+00:00",
+      "summary": "HN story type: story HN points: 262 HN comments: 450 HN top comments: pandoro: Consciousness is an extremely ill-defined term in Western societies. Some people use it to mean \"wakefulness\", as in \"the thing that's absent during deep sleep or under general anesthesia\". Some mean sensory awareness as in \"a mosquito is conscious but a rock isn't\". Others mean imagination and the ability to generate mental images and internal dialogue. Virtually every discussion about consciousness devolves into... laserbeam: https://loc.closertotruth.com/ When talking about consciousness, people tend to talk past each other as they have different bases for what they consider consciousness or not. In that regard, this is a cool resource which lists a few hundred definitions in a few dozen categories for different theories of consciousness. It tries to catalog them while not taking sides. I find it very hard to take seriously any single... sethev: The 'hard problem of consciousness' is a technical term. This poll appears to depend both people understanding the definition of the hard problem and also it's asking whether they think the problem is interesting or not. Someone might think it's a dilemma but not interesting. Or they might think there's no dilemma but that Chalmer's framing of the hard problem is interesting. In other words, who knows what's actua...",
+      "fetched_at": "2026-12-25T09:18:25.515280+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51030842",
+      "hn_story_type": "story",
+      "hn_points": "262",
+      "hn_comments_count": "450",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51030842",
+      "hn_item_text": "",
+      "hn_comment_preview": "pandoro: Consciousness is an extremely ill-defined term in Western societies. Some people use it to mean \"wakefulness\", as in \"the thing that's absent during deep sleep or under general anesthesia\". Some mean sensory awareness as in \"a mosquito is conscious but a rock isn't\". Others mean imagination and the ability to generate mental images and internal dialogue. Virtually every discussion about consciousness devolves into...\nlaserbeam: https://loc.closertotruth.com/ When talking about consciousness, people tend to talk past each other as they have different bases for what they consider consciousness or not. In that regard, this is a cool resource which lists a few hundred definitions in a few dozen categories for different theories of consciousness. It tries to catalog them while not taking sides. I find it very hard to take seriously any single...\nsethev: The 'hard problem of consciousness' is a technical term. This poll appears to depend both people understanding the definition of the hard problem and also it's asking whether they think the problem is interesting or not. Someone might think it's a dilemma but not interesting. Or they might think there's no dilemma but that Ch...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "codex",
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "codex",
+        "ide"
+      ],
+      "detail_slug": "9eaf3bf3e3d9faff147addc7352689fab0ca2d33",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T09:19:07.091201+00:00"
+    },
+    {
+      "id": "1a5efd0f0b543298e6fd9ca14b62e63e2496306a",
+      "title_hash": "451564c1d62ba5f67304901d5e9022b5884c0505",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "published_at": "2026-12-25T03:05:17+00:00",
+      "summary": "HN story type: story HN points: 56 HN comments: 28 HN top comments: notarobot123: Many of the technical arguments for Open Source seem to be crumbling away in this new environment. The social and moral arguments still have some weight but many eyes may no longer be as effective at spotting bugs as proprietary LLMs are. The free and open source software tradition needs a fundamental re-grounding and revaluation to make it make sense in this new world we find ourselves in. Many of the old argumen... i2talics: > How do we best benefit our users and free software? Maybe I’m wrong and we can fix this at the social level, but if not then What I've been thinking about that this kind of phrasing leaves out, is that integrating LLMs in the suggested way already requires a change at the social level. Currently, maintainers view patches as a sign of good will and are open to trust them if they look helpful. Installing a bunch o... usr1106: Hmm, is the author the same Matthew Garrett that used to blog as mjg59? Edit: Stupid phone browser, stupid question. I believe the domain has changed, but the \"user name\" my browser was hiding is still the same. Edit2: Old domain: https://mjg59.dreamwidth.org/",
+      "fetched_at": "2026-12-25T09:18:25.515280+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51045657",
+      "hn_story_type": "story",
+      "hn_points": "56",
+      "hn_comments_count": "28",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51045657",
+      "hn_item_text": "",
+      "hn_comment_preview": "notarobot123: Many of the technical arguments for Open Source seem to be crumbling away in this new environment. The social and moral arguments still have some weight but many eyes may no longer be as effective at spotting bugs as proprietary LLMs are. The free and open source software tradition needs a fundamental re-grounding and revaluation to make it make sense in this new world we find ourselves in. Many of the old argumen...\ni2talics: > How do we best benefit our users and free software? Maybe I’m wrong and we can fix this at the social level, but if not then What I've been thinking about that this kind of phrasing leaves out, is that integrating LLMs in the suggested way already requires a change at the social level. Currently, maintainers view patches as a sign of good will and are open to trust them if they look helpful. Installing a bunch o...\nusr1106: Hmm, is the author the same Matthew Garrett that used to blog as mjg59? Edit: Stupid phone browser, stupid question. I believe the domain has changed, but the \"user name\" my browser was hiding is still the same. Edit2: Old domain: https://mjg59.dreamwidth.org/",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "34",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=10,practical_tech=10,tools_agents=7,strategy_insight=7,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 10,
+        "tools_agents": 7,
+        "strategy_insight": 7,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 10,
+          "strong_hits": [
+            "open source",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [
+            "valuation"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "trust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "valuation"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "rust"
+      ],
+      "detail_slug": "1a5efd0f0b543298e6fd9ca14b62e63e2496306a",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T09:19:07.091201+00:00"
+    },
+    {
+      "id": "3a17242b5af751cf900a525a6a8cc8d7ee9090bb",
+      "title_hash": "ffe98ab256ee684ce57669360c82565cc4565303",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "published_at": "2026-12-25T02:49:27+00:00",
+      "summary": "HN story type: story HN points: 103 HN comments: 46 HN top comments: antoniomika: As good a time as any to mention that you can completely self-host a zerotier network controller and avoid this. If you have to recreate your network anyway, might be a great time to consider that. Unlike Tailscale, which requires you to modify the endpoint used for the controller before adding a network, the controller is separated from the system utilized for doing rendezvous. What this means is all of the apps... foxrider: This is their first major security breach in all the time I've used it. These days I have a self-hosted ztnet controller, but just want to vouch for it - it's a really nice SD-WAN. Got me out of some really tough situations multiple times. rlt: Zerotier doesn't have something like Tailscale's Tailnet Lock that requires a device already on the network to approve new devices? https://tailscale.com/docs/features/tailnet-lock",
+      "fetched_at": "2026-12-25T09:18:25.515280+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51045551",
+      "hn_story_type": "story",
+      "hn_points": "103",
+      "hn_comments_count": "46",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51045551",
+      "hn_item_text": "",
+      "hn_comment_preview": "antoniomika: As good a time as any to mention that you can completely self-host a zerotier network controller and avoid this. If you have to recreate your network anyway, might be a great time to consider that. Unlike Tailscale, which requires you to modify the endpoint used for the controller before adding a network, the controller is separated from the system utilized for doing rendezvous. What this means is all of the apps...\nfoxrider: This is their first major security breach in all the time I've used it. These days I have a self-hosted ztnet controller, but just want to vouch for it - it's a really nice SD-WAN. Got me out of some really tough situations multiple times.\nrlt: Zerotier doesn't have something like Tailscale's Tailnet Lock that requires a device already on the network to approve new devices? https://tailscale.com/docs/features/tailnet-lock",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "security"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "security"
+      ],
+      "detail_slug": "3a17242b5af751cf900a525a6a8cc8d7ee9090bb",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T09:19:07.091201+00:00"
+    },
+    {
+      "id": "2dbe02f5054e697e2dba547688d5ae2c522e7bfa",
+      "title_hash": "c2690f75de279efc5e886bfd910baf9303c6f28a",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "published_at": "2026-12-25T05:34:38+00:00",
+      "summary": "HN story type: story HN points: 497 HN comments: 152 HN top comments: rawsyn: This is not acceptable. Silently corrupting code and data can have serious consequences. Can Anthropic be sued over stuff like this? If an auto manufacturer would knowingly and intentionally ship cars with defective engines, that would be the end for it. Why should Anthropic get away with it? hysan: If we assume that this is deliberate behavior trained into Anthropic models, then is this legal? I would assume that there is some language in their TOS that covers this type of behavior, but it does seem really sketchy that a company can rollout a feature change that would sabotage other companies. I feel like common sense would point to this being illegal, but I also know that common sense isn't how law always w... andsoitis: If a tool doesn’t meet my needs and there is an alternative available, I switch to the alternative. Let the market decide.",
+      "fetched_at": "2026-12-25T09:18:25.515280+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51046440",
+      "hn_story_type": "story",
+      "hn_points": "497",
+      "hn_comments_count": "152",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51046440",
+      "hn_item_text": "",
+      "hn_comment_preview": "rawsyn: This is not acceptable. Silently corrupting code and data can have serious consequences. Can Anthropic be sued over stuff like this? If an auto manufacturer would knowingly and intentionally ship cars with defective engines, that would be the end for it. Why should Anthropic get away with it?\nhysan: If we assume that this is deliberate behavior trained into Anthropic models, then is this legal? I would assume that there is some language in their TOS that covers this type of behavior, but it does seem really sketchy that a company can rollout a feature change that would sabotage other companies. I feel like common sense would point to this being illegal, but I also know that common sense isn't how law always w...\nandsoitis: If a tool doesn’t meet my needs and there is an alternative available, I switch to the alternative. Let the market decide.",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "33",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=9,practical_tech=4,tools_agents=5,strategy_insight=4,industry_business=9",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 5,
+        "strategy_insight": 4,
+        "industry_business": 9
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 9,
+          "strong_hits": [
+            "rollout"
+          ],
+          "support_hits": [
+            "company",
+            "market"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rollout",
+        "company",
+        "market"
+      ],
+      "detail_slug": "2dbe02f5054e697e2dba547688d5ae2c522e7bfa",
+      "is_english_source": true,
+      "sent_at": "2026-12-25T09:19:07.091201+00:00"
+    },
+    {
       "id": "d9efa7d3ddbca88c1387bf51219aa35d81aa2b8f",
       "title_hash": "f9ebb024f7b4ada1e1971aad122f9adefe2767bb",
       "source": "GeekNews",
@@ -165680,565 +166252,6 @@
       "detail_slug": "3dcb5ec69d1729c02548b61c3abc670c6ffa53ea",
       "is_english_source": false,
       "sent_at": "2026-10-28T23:59:58.085482+00:00"
-    },
-    {
-      "id": "0773d42bc6ab3f2b4e0ff3c7fc07b43476e34fbe",
-      "title_hash": "a691b7ebe09419511d0787609d24942f17405316",
-      "source": "GeekNews",
-      "title": "나는 여전히 OpenGL ES 3.0을 가르친다",
-      "link": "https://news.hada.io/topic?id=36186",
-      "published_at": "2026-10-28T20:41:56+00:00",
-      "summary": "컴퓨터 그래픽스 입문 수업의 목표는 범용 렌더러가 아니라 3D 장면 구현 이며, OpenGL ES 3.0은 이 목표에 필요한 그래픽스 API와 추상화를 배우는 데 여전히 유용함 WebGL2 호환성 덕분에 학생들이 C++ 예제를 웹으로 옮겨 자신의 사이트에 공개할 수 있고, 여러 ...",
-      "fetched_at": "2026-10-28T23:57:39.924120+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "50",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api"
-      ],
-      "detail_slug": "0773d42bc6ab3f2b4e0ff3c7fc07b43476e34fbe",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T23:59:58.085482+00:00"
-    },
-    {
-      "id": "c63251d626d1ca0e9b985cba3bb7c35751d8adaf",
-      "title_hash": "512979795b7e46a8e2db9c392c6712ffa314ecc4",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The Agent SDK",
-      "link": "https://cursor.com/blog/agent-sdk",
-      "published_at": "2026-10-28T14:02:20+00:00",
-      "summary": "HN story type: story HN points: 89 HN comments: 107 HN top comments: gawacer: We’ve officially hit the JS framework churn phase of AI tooling. h0rv: Why would you not use an open-source harness in October 2026? I am generally curious - what is the alpha? scosman: Open AI and Anthropic already have \"Agent SDK\" brands. Vercel is \"AI SDK\". I wish folks would come up with some good names for new projects.",
-      "fetched_at": "2026-10-28T23:57:39.924120+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50273731",
-      "hn_story_type": "story",
-      "hn_points": "89",
-      "hn_comments_count": "107",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50273731",
-      "hn_item_text": "",
-      "hn_comment_preview": "gawacer: We’ve officially hit the JS framework churn phase of AI tooling.\nh0rv: Why would you not use an open-source harness in October 2026? I am generally curious - what is the alpha?\nscosman: Open AI and Anthropic already have \"Agent SDK\" brands. Vercel is \"AI SDK\". I wish folks would come up with some good names for new projects.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=11,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 11,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "framework",
-            "sdk"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 11,
-          "strong_hits": [
-            "cursor"
-          ],
-          "support_hits": [
-            "agent",
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "framework",
-        "sdk"
-      ],
-      "detail_slug": "c63251d626d1ca0e9b985cba3bb7c35751d8adaf",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T23:59:58.085482+00:00"
-    },
-    {
-      "id": "9a9e6a4eadb341f03651957470e842a7c7fbbf75",
-      "title_hash": "c12d84616c3fc8ff51c18734b8e75e2ca861f8ee",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand",
-      "link": "https://www.circuithub.com/post/unveiling-the-grid",
-      "published_at": "2026-10-26T13:13:31+00:00",
-      "summary": "HN story type: story HN points: 399 HN comments: 192 HN top comments: seddona: Hi Andrew founder of CircuitHub here. Happy to answer any questions. Hardware design has been in the news a lot lately as it's going through the same AI revolution as coding. We're happy to make it easy to turn those designs into physical products. ncrtower: I just wanted a quote. But signup was painful it needs a major review. Then I uploaded a zip of my gerbers and it came up with some error that I could not figure out and halted any further movement. I'd love to do my PCBs domestic but the site makes it way too hard. greyface-: Just uploaded KiCad files for a board I designed for fabrication at JLCPCB. I have `LCSC` part number properties on everything. CircuitHub didn't recognize any of them. Would be nice if they had mappings of footprint-equivalent parts from JLCPCB's \"basic\" library, so I didn't have to spend hours re-sourcing (and possibly re-footprinting) everything. Love that it's fully self-serve and not \"please call sales\", and...",
-      "fetched_at": "2026-10-28T23:57:39.924120+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50243060",
-      "hn_story_type": "story",
-      "hn_points": "399",
-      "hn_comments_count": "192",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50243060",
-      "hn_item_text": "",
-      "hn_comment_preview": "seddona: Hi Andrew founder of CircuitHub here. Happy to answer any questions. Hardware design has been in the news a lot lately as it's going through the same AI revolution as coding. We're happy to make it easy to turn those designs into physical products.\nncrtower: I just wanted a quote. But signup was painful it needs a major review. Then I uploaded a zip of my gerbers and it came up with some error that I could not figure out and halted any further movement. I'd love to do my PCBs domestic but the site makes it way too hard.\ngreyface-: Just uploaded KiCad files for a board I designed for fabrication at JLCPCB. I have `LCSC` part number properties on everything. CircuitHub didn't recognize any of them. Would be nice if they had mappings of footprint-equivalent parts from JLCPCB's \"basic\" library, so I didn't have to spend hours re-sourcing (and possibly re-footprinting) everything. Love that it's fully self-serve and not \"please call sales\", and...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "32",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=8,practical_tech=6,tools_agents=8,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 6,
-        "tools_agents": 8,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "library"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "ai + coding"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ai + coding"
-      ],
-      "detail_slug": "9a9e6a4eadb341f03651957470e842a7c7fbbf75",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T23:59:58.085482+00:00"
-    },
-    {
-      "id": "5b665cbb99f0f89accc1fa61baf92bb72977a1ae",
-      "title_hash": "4e170962539a3574c1d92234a31bd4a20b385ba2",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "A Health Update",
-      "link": "https://furbo.org/2026/10/28/a-health-update/",
-      "published_at": "2026-10-28T21:13:21+00:00",
-      "summary": "HN story type: story HN points: 41 HN comments: 3 HN top comments: incanus77: Best of luck to Craig. If you don't know who he is, he's the reason we call(ed) Twitter posts 'tweets' [1] and also wrote perhaps the first pre-SDK iPhone app from the outside [2]. [1] https://furbo.org/2013/06/28/the-origin-of-tweet/ [2] https://furbo.org/2007/08/19/mobiletwitterrific/ kami23: Methotrexate is such a gnarly drug, my partner was on it for rheumatoid arthritis for a little bit, but the side effects were too awful for her to continue it. Luckily there was alternatives. Didn't know it was used in chemo!",
-      "fetched_at": "2026-10-28T23:57:39.924120+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50280974",
-      "hn_story_type": "story",
-      "hn_points": "41",
-      "hn_comments_count": "3",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50280974",
-      "hn_item_text": "",
-      "hn_comment_preview": "incanus77: Best of luck to Craig. If you don't know who he is, he's the reason we call(ed) Twitter posts 'tweets' [1] and also wrote perhaps the first pre-SDK iPhone app from the outside [2]. [1] https://furbo.org/2013/06/28/the-origin-of-tweet/ [2] https://furbo.org/2007/08/19/mobiletwitterrific/\nkami23: Methotrexate is such a gnarly drug, my partner was on it for rheumatoid arthritis for a little bit, but the side effects were too awful for her to continue it. Luckily there was alternatives. Didn't know it was used in chemo!",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 7,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "sdk"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "sdk"
-      ],
-      "detail_slug": "5b665cbb99f0f89accc1fa61baf92bb72977a1ae",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T23:59:58.085482+00:00"
-    },
-    {
-      "id": "4bf72133e1af33afa2f6c631be6212d71c4926f1",
-      "title_hash": "d23efdbea6e9dca3827c991971383a45d504f1a9",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Nango (YC W23) Is Hiring Across Eng, FDE, Marketing, DevRel",
-      "link": "https://nango.dev/careers",
-      "published_at": "2026-10-28T21:00:06+00:00",
-      "summary": "HN story type: job HN points: 1 HN comments: 0",
-      "fetched_at": "2026-10-28T23:57:39.924120+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50280824",
-      "hn_story_type": "job",
-      "hn_points": "1",
-      "hn_comments_count": "0",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50280824",
-      "hn_item_text": "",
-      "hn_comment_preview": "",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "31",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=-2,strategy_insight=7,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": -2,
-        "strategy_insight": 7,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "career"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "career"
-      ],
-      "detail_slug": "4bf72133e1af33afa2f6c631be6212d71c4926f1",
-      "is_english_source": true,
-      "sent_at": "2026-10-28T23:59:58.085482+00:00"
-    },
-    {
-      "id": "9b7eb8d0d28cf99d832b5d88a378c628c27924d3",
-      "title_hash": "6158f8fd997717fb7eda1ca8e687bd43adcb7f60",
-      "source": "GeekNews",
-      "title": "Gemini 4 Carbon - 사이버 보안과 장기 에이전트 작업 역량을 강화한 모델",
-      "link": "https://news.hada.io/topic?id=36178",
-      "published_at": "2026-10-28T18:36:59+00:00",
-      "summary": "Google이 Gemini 4 Carbon 을 발표함. 복잡한 다단계 엔지니어링 작업을 지속해서 수행하도록 설계했으며, 코딩과 사이버 보안 방어 역량을 강화함 Artificial Analysis Intelligence Index v5.0 에서 59점으로 1위를 기록하고, WebDev Arena에서는 89 Elo 상승한 1,...",
-      "fetched_at": "2026-10-28T19:49:02.271852+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=5,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "index"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "9b7eb8d0d28cf99d832b5d88a378c628c27924d3",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T19:51:16.487927+00:00"
-    },
-    {
-      "id": "42d312d7fa187a062b5d961f24659f6285413518",
-      "title_hash": "6d0f0339e17d4e0265141bf48813442474a8ac36",
-      "source": "GeekNews",
-      "title": "Amazon, 위성 기업 Globalstar를 약 17.4조원에 인수하기로 합의",
-      "link": "https://news.hada.io/topic?id=36177",
-      "published_at": "2026-10-28T17:39:42+00:00",
-      "summary": "Amazon이 약 115억 7,000만 달러($11.57b) 규모의 Globalstar 인수 로 초기 위성 사업을 강화하고 Starlink 추격에 나섬. 주주가 현금 또는 주식을 선택하는 거래로, 발표 금액은 현금 인수가 기준이며 최종 대가는 Amazon 주가에 따라 달라짐 Globalstar의 기기 직접 연결(D...",
-      "fetched_at": "2026-10-28T19:49:02.271852+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "52",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=7,practical_tech=-8,tools_agents=4,strategy_insight=-1,industry_business=7",
-      "slot_scores": {
-        "practical_tech": -8,
-        "tools_agents": 4,
-        "strategy_insight": -1,
-        "industry_business": 7
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "인수",
-            "주가"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "인수"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 7,
-          "strong_hits": [
-            "인수"
-          ],
-          "support_hits": [
-            "기업"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "인수",
-        "기업"
-      ],
-      "detail_slug": "42d312d7fa187a062b5d961f24659f6285413518",
-      "is_english_source": false,
-      "sent_at": "2026-10-28T19:51:16.487927+00:00"
     }
   ],
   "topic_digests": {
