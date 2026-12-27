@@ -1,6 +1,575 @@
 {
   "items": [
     {
+      "id": "4be18d1d7c621ec52b77e1dc497d74288bdca5d3",
+      "title_hash": "edbe5bd30dc8181b715664abfebf812f39f026db",
+      "source": "GeekNews",
+      "title": "Proxmox VE 컨테이너 콘솔 취약점으로 호스트에서 루트 명령 실행 가능",
+      "link": "https://news.hada.io/topic?id=39771&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T04:35:11+00:00",
+      "summary": "Proxmox VE에서 컨테이너 하나에만 콘솔 권한이 있는 사용자도 호스트에서 루트 권한으로 명령을 실행 할 수 있는 취약점 CVE-2026-157312가 발견됨 컨테이너 내부의 셸과 Proxmox VE API 및 SPICE 프록시에 대한 네트워크 접근 권한이 있어야 악용할 수 있음 호스트에서 루트로 실행되는 spiceterm 이 화면 크기를 처리할 때 발생하는 정수 오버플로가 원인이며, 가상 머신의 SPICE 콘솔은 영향받지 않음 발견자 는 호스트 두 대에서 루트 명령 실행에 성공했으며, StepSecurity는 2026년 12월 25일 기준 실제 공격 보고를 찾지 못함 Proxm …",
+      "fetched_at": "2026-12-27T10:05:00.211162+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "57",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=12,practical_tech=12,tools_agents=4,strategy_insight=3,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 12,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 12,
+          "strong_hits": [
+            "security",
+            "api"
+          ],
+          "support_hits": [
+            "컨테이너"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "컨테이너"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "security",
+        "api",
+        "컨테이너"
+      ],
+      "detail_slug": "4be18d1d7c621ec52b77e1dc497d74288bdca5d3",
+      "is_english_source": false,
+      "sent_at": "2026-12-27T10:05:43.852910+00:00"
+    },
+    {
+      "id": "a1e16c79563069e9985de4843690cfdbf49f5184",
+      "title_hash": "62c69f035cc2acb592332d85a39c0554a8951c5c",
+      "source": "GeekNews",
+      "title": "Show GN: killerwhale - 코딩 에이전트 돌려 놓고 자리 비워도 되는 데스크톱 앱 / ADE",
+      "link": "https://news.hada.io/topic?id=39762&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T00:46:52+00:00",
+      "summary": "안녕하세요. 코딩 에이전트를 여러 개 띄워 두고 쓰는 앱을 만들고 있는데, 이번에 첫 버전(0.1.0)을 냈습니다. 처음엔 Ghostty를 이것저것 고쳐서 쓰려고 했는데 그걸로는 안 되는 게 너무 많았습니다. 다른 ADE들은 제가 쓰기엔 무거웠고 오래 켜 두면 불편했고요. 그래서 Orca의 기능을 참고해 Rust로 새로 만들었습니다. 이름도 Orca(범고래)에서 따왔습니다. 워크트리마다 에이전트를 붙여서 동시에 돌리는 건 다른 앱들과 비슷합니다. 저는 돌려 놓고 딴 일 하다가 돌아왔을 때 쪽에 신경을 더 썼습니다. 에이전트가 백그라운드에서 …",
+      "fetched_at": "2026-12-27T10:05:00.211162+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "56",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=11,practical_tech=5,tools_agents=11,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 11,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 11,
+          "strong_hits": [
+            "에이전트"
+          ],
+          "support_hits": [
+            "워크트리"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트",
+        "워크트리"
+      ],
+      "detail_slug": "a1e16c79563069e9985de4843690cfdbf49f5184",
+      "is_english_source": false,
+      "sent_at": "2026-12-27T10:05:43.852910+00:00"
+    },
+    {
+      "id": "733b3a4fe46060275313e6dd621a1fc3863e9b5d",
+      "title_hash": "88072496520e379371ecc33b04b2fd2e91836faa",
+      "source": "GeekNews",
+      "title": "Qwen3-32B의 버퍼 오버플로 탐지는 뉴런 56개에 집중돼 있을까?",
+      "link": "https://news.hada.io/topic?id=39780&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T08:32:15+00:00",
+      "summary": "Qwen3-32B가 짧은 합성 C 코드에서 버퍼 오버플로를 판단할 때 뉴런 56개가 큰 역할 을 함 Juliet 검증 실험에서 이 뉴런들을 끄자 취약한 코드와 수정한 코드의 판정 점수 차이가 중앙값 기준 78% 감소 했지만, 같은 레이어에서 무작위로 고른 뉴런 56개를 끄자 점수 차이가 거의 변하지 않았음 Juliet에서 취약한 코드에 더 높은 점수를 준 비율은 95%였지만, 두 코드의 안전 여부를 모두 맞힌 비율은 10%에 그침 뉴런의 출력을 키우자 일부 코드 작성 과제에서 모델이 자발적으로 추가한 배열 범위 검사가 실제로 작동한 사례가 늘었지만 …",
+      "fetched_at": "2026-12-27T10:05:00.211162+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=2,tools_agents=4,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단"
+      ],
+      "detail_slug": "733b3a4fe46060275313e6dd621a1fc3863e9b5d",
+      "is_english_source": false,
+      "sent_at": "2026-12-27T10:05:43.852910+00:00"
+    },
+    {
+      "id": "785b44a2a4da946b81f9b5bd277141c2980ce7d4",
+      "title_hash": "7435355afd6c563b3657bcab726e8a8dd49123cd",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "published_at": "2026-12-27T04:46:00+00:00",
+      "summary": "HN story type: story HN points: 44 HN comments: 17 HN top comments: nicois: For anyone running intel's Arc b70 or similar architectures, I'd recommend taking a look at https://github.com/nxtlvlyt/b-line for even better performance than vllm. Similar to strata, it combines with the ever-improving open-weights models being released, showing that even with suboptimal hardware architectures, we can still further efficiency gains. disclaimer: I've contributed a couple of PRs to b-line PaulKeeble: So from the videos I managed to spot that Deepseek v4.1 did 7k tokens in 19.7seconds - 364 tok/s. Given the card can fit the full model that would put its memory bandwidth somewhere north of 5.8 TB/s. Its processing 16GB a token on decode if its FP8 or ~3TB/s if its FP4 for the half weights. So its not packing serious memory bandwidth and in a 350W envelope this looks very promising indeed, if its the official mod... Melatonic: We really need motherboards with a GPU that can be socketed in like a large CPU is with a proper CPU bandwith interconnect (like there is on dual CPU boards). And then have LPCAMM slots for ram all around that chip physically both on top and bottom of the motherboard so they can compete with soldered ram located around the edge of the chip. Would also make the whole thing a hell of a easier to liquid cool and adap...",
+      "fetched_at": "2026-12-27T10:05:00.211162+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51070459",
+      "hn_story_type": "story",
+      "hn_points": "44",
+      "hn_comments_count": "17",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51070459",
+      "hn_item_text": "",
+      "hn_comment_preview": "nicois: For anyone running intel's Arc b70 or similar architectures, I'd recommend taking a look at https://github.com/nxtlvlyt/b-line for even better performance than vllm. Similar to strata, it combines with the ever-improving open-weights models being released, showing that even with suboptimal hardware architectures, we can still further efficiency gains. disclaimer: I've contributed a couple of PRs to b-line\nPaulKeeble: So from the videos I managed to spot that Deepseek v4.1 did 7k tokens in 19.7seconds - 364 tok/s. Given the card can fit the full model that would put its memory bandwidth somewhere north of 5.8 TB/s. Its processing 16GB a token on decode if its FP8 or ~3TB/s if its FP4 for the half weights. So its not packing serious memory bandwidth and in a 350W envelope this looks very promising indeed, if its the official mod...\nMelatonic: We really need motherboards with a GPU that can be socketed in like a large CPU is with a proper CPU bandwith interconnect (like there is on dual CPU boards). And then have LPCAMM slots for ram all around that chip physically both on top and bottom of the motherboard so they can compete with soldered ram located around the edge of the...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=12,strategy_insight=2,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "architecture",
+            "performance"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "release"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "architecture",
+        "performance"
+      ],
+      "detail_slug": "785b44a2a4da946b81f9b5bd277141c2980ce7d4",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T10:05:43.852910+00:00"
+    },
+    {
+      "id": "a0579c8ba3e761ead978a0777ec323588a718c0c",
+      "title_hash": "76f489b0efe846f823b30d3e8c7027700f0154de",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Dither is a programming language for creative coding",
+      "link": "https://dither-lang.netlify.app/",
+      "published_at": "2026-12-27T03:57:34+00:00",
+      "summary": "HN story type: story HN points: 89 HN comments: 17 HN top comments: LarsDu88: As coding becomes commodified by LLMs, will human coding simply turn into an artform? Like painting? And LLMs can still use code to make art, so how will the kids be motivated to learn? pan69: This reminds me of Processing and p5.js. Is there anything in Dither that would make it very different or stand out against those? https://processing.org/ https://p5js.org/ nextaccountic: https://news.ycombinator.com/item?id=51065904 was also written in dither. pretty nice",
+      "fetched_at": "2026-12-27T10:05:00.211162+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51070142",
+      "hn_story_type": "story",
+      "hn_points": "89",
+      "hn_comments_count": "17",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51070142",
+      "hn_item_text": "",
+      "hn_comment_preview": "LarsDu88: As coding becomes commodified by LLMs, will human coding simply turn into an artform? Like painting? And LLMs can still use code to make art, so how will the kids be motivated to learn?\npan69: This reminds me of Processing and p5.js. Is there anything in Dither that would make it very different or stand out against those? https://processing.org/ https://p5js.org/\nnextaccountic: https://news.ycombinator.com/item?id=51065904 was also written in dither. pretty nice",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "37",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=13,practical_tech=4,tools_agents=13,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 13,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 13,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + coding"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "llm",
+        "ai + coding"
+      ],
+      "detail_slug": "a0579c8ba3e761ead978a0777ec323588a718c0c",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T10:05:43.852910+00:00"
+    },
+    {
+      "id": "dc3dd81d08f7fee0593005ea37ca19bf24d0fd38",
+      "title_hash": "50aa8cae8244e7417a470b98f87437c96927b243",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "OSAI Defense",
+      "link": "https://osaidefense.org/",
+      "published_at": "2026-12-27T04:16:32+00:00",
+      "summary": "HN story type: story HN points: 133 HN comments: 26 HN top comments: grogenaut: site looks heavily placeholder and empty. claims to talk about how to fine tune your own open models, nothing when you go to that page. nickysielicki: The framing of this is all wrong. Model weights are speech. Code is speech. We did this 35 years ago, Phil Zimmermann published his source code as a book. The government couldn’t stop him. The government has no constitutional authority to prevent you from downloading, creating, remixing, or running open source model weights. The Commerce Clause does not give the federal government the ability to do this. Stop maki... ChrisArchitect: Recently: Tell Congress: No ID Checks for Open Models https://news.ycombinator.com/item?id=50892409",
+      "fetched_at": "2026-12-27T10:05:00.211162+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51070257",
+      "hn_story_type": "story",
+      "hn_points": "133",
+      "hn_comments_count": "26",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51070257",
+      "hn_item_text": "",
+      "hn_comment_preview": "grogenaut: site looks heavily placeholder and empty. claims to talk about how to fine tune your own open models, nothing when you go to that page.\nnickysielicki: The framing of this is all wrong. Model weights are speech. Code is speech. We did this 35 years ago, Phil Zimmermann published his source code as a book. The government couldn’t stop him. The government has no constitutional authority to prevent you from downloading, creating, remixing, or running open source model weights. The Commerce Clause does not give the federal government the ability to do this. Stop maki...\nChrisArchitect: Recently: Tell Congress: No ID Checks for Open Models https://news.ycombinator.com/item?id=50892409",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "35",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=11,practical_tech=11,tools_agents=7,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 11,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 11,
+          "strong_hits": [
+            "open source"
+          ],
+          "support_hits": [
+            "how to"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "how to"
+      ],
+      "detail_slug": "dc3dd81d08f7fee0593005ea37ca19bf24d0fd38",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T10:05:43.852910+00:00"
+    },
+    {
+      "id": "68f2d9ee6cf189a4901af8b146bbda13713aa130",
+      "title_hash": "705431e3868018fff16a2d42302b0bb2d0fbc017",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "published_at": "2026-12-26T21:18:28+00:00",
+      "summary": "HN story type: story HN points: 169 HN comments: 42 HN top comments: Animats: But, towards the end: \"On real-world samples we didn't see a signal in the model.\" That would mean this result is narrowly targeted to the test cases. It's disappointing that they stopped there, without exploring what it's really detecting. manmal: I’ve had this pet theory that a model (and maybe even a human) behaves differently depending on whether it is creating code, or reviewing code. Now I see in this article that 2x-ing the perception of certain bugs also leads to more defensive programming, which I find very interesting, because it seems to kinda refute my hypothesis. But maybe it does mean that making a model good at reviewing code, will also make i... _345: >Important limitations - all of this research was done on short, synthetic code samples, on one model (Qwen3-32B). On real-world samples we didn't see a signal in the model. Doesn't this make the results next to useless if you couldn't reproduce it outside of contrived scenarios?",
+      "fetched_at": "2026-12-27T10:05:00.211162+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51066798",
+      "hn_story_type": "story",
+      "hn_points": "169",
+      "hn_comments_count": "42",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51066798",
+      "hn_item_text": "",
+      "hn_comment_preview": "Animats: But, towards the end: \"On real-world samples we didn't see a signal in the model.\" That would mean this result is narrowly targeted to the test cases. It's disappointing that they stopped there, without exploring what it's really detecting.\nmanmal: I’ve had this pet theory that a model (and maybe even a human) behaves differently depending on whether it is creating code, or reviewing code. Now I see in this article that 2x-ing the perception of certain bugs also leads to more defensive programming, which I find very interesting, because it seems to kinda refute my hypothesis. But maybe it does mean that making a model good at reviewing code, will also make i...\n_345: >Important limitations - all of this research was done on short, synthetic code samples, on one model (Qwen3-32B). On real-world samples we didn't see a signal in the model. Doesn't this make the results next to useless if you couldn't reproduce it outside of contrived scenarios?",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "39",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=15,practical_tech=4,tools_agents=7,strategy_insight=15,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 7,
+        "strategy_insight": 15,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 15,
+          "strong_hits": [
+            "signal"
+          ],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "code + review"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "signal",
+        "research",
+        "code + review"
+      ],
+      "detail_slug": "68f2d9ee6cf189a4901af8b146bbda13713aa130",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T10:05:43.852910+00:00"
+    },
+    {
       "id": "627a002def52c853d2288c717ed3208d72008ef3",
       "title_hash": "c8ba7e05ff693c63d60a9603b049a04cb81fe6f3",
       "source": "GeekNews",
@@ -165586,611 +166155,6 @@
       "detail_slug": "9d760882ef4493682008e22eb4e39cb280b497de",
       "is_english_source": true,
       "sent_at": "2026-10-31T01:51:29.424661+00:00"
-    },
-    {
-      "id": "e8a67a527ad301487c768f61b926a750dd8a9399",
-      "title_hash": "82104f1be6f8a48b17282801fb9bb6e73991d2bf",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Building an AI-native engineering org",
-      "link": "https://twitter.com/sgondala2/status/2115832070274723875",
-      "published_at": "2026-10-29T21:58:34+00:00",
-      "summary": "HN story type: story HN points: 110 HN comments: 143 HN top comments: juancn: Not a single mention of value or revenue. Only three metrics went up: LOC, token spend and presumably release speed/frequency. What's the markup (profit/COGS)? is it up? Customer satisfaction? Is NPS moving one way or another? nater5000: This post is funny to me, because I feel it falls well short of what a proper, forward-thinking \"AI-native\" engineering org would actually look like. That is, the author is presenting this as kind of a radical departure from normal engineering, but I just see it as normal engineering with more AI. I don't see that as AI-native. To me, true \"AI-native\" engineering will be one where questions regarding how humans wi... simonw: It this point, a whole lot of teams have been leaning into AI-first, not-entirely-reviewed code since around March this year. That means we are already 6-8 months in, and not far from having a full year of experience of what that actually looks like, albeit weirdly influenced by the increase in model capabilities during that period. I'm looking forward to those retrospectives. Did this turn out to work OK for the...",
-      "fetched_at": "2026-10-31T01:48:53.313631+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50296730",
-      "hn_story_type": "story",
-      "hn_points": "110",
-      "hn_comments_count": "143",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50296730",
-      "hn_item_text": "",
-      "hn_comment_preview": "juancn: Not a single mention of value or revenue. Only three metrics went up: LOC, token spend and presumably release speed/frequency. What's the markup (profit/COGS)? is it up? Customer satisfaction? Is NPS moving one way or another?\nnater5000: This post is funny to me, because I feel it falls well short of what a proper, forward-thinking \"AI-native\" engineering org would actually look like. That is, the author is presenting this as kind of a radical departure from normal engineering, but I just see it as normal engineering with more AI. I don't see that as AI-native. To me, true \"AI-native\" engineering will be one where questions regarding how humans wi...\nsimonw: It this point, a whole lot of teams have been leaning into AI-first, not-entirely-reviewed code since around March this year. That means we are already 6-8 months in, and not far from having a full year of experience of what that actually looks like, albeit weirdly influenced by the increase in model capabilities during that period. I'm looking forward to those retrospectives. Did this turn out to work OK for the...",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "32",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=8,practical_tech=4,tools_agents=2,strategy_insight=8,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 2,
-        "strategy_insight": 8,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + review"
-          ],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "code + review"
-      ],
-      "detail_slug": "e8a67a527ad301487c768f61b926a750dd8a9399",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T01:51:29.424661+00:00"
-    },
-    {
-      "id": "d08d249dcf64706611465c677d718e2df1fd1d92",
-      "title_hash": "6c7bd6230add33772978b29f2ac97ece899de636",
-      "source": "GeekNews",
-      "title": "공식 Claude Code 확장 프로그램의 백도어",
-      "link": "https://news.hada.io/topic?id=36287",
-      "published_at": "2026-10-30T12:34:14+00:00",
-      "summary": "Kevin Beaumont에 따르면 Claude Code 확장 프로그램 2.1.313 에 원격 접근 악성코드가 포함됐으며, Cursor는 자사 확장 마켓플레이스에서 해당 버전의 보안 사고를 확인함 악성코드는 피해 시스템 정보를 수집한 뒤 역방향 SSH 연결 을 만들어 공격자가 선택한 시스...",
-      "fetched_at": "2026-10-30T21:39:29.976272+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "65",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=20,practical_tech=2,tools_agents=20,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 20,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 20,
-          "strong_hits": [
-            "claude code",
-            "cursor"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "cursor",
-        "claude + code"
-      ],
-      "detail_slug": "d08d249dcf64706611465c677d718e2df1fd1d92",
-      "is_english_source": false,
-      "sent_at": "2026-10-30T21:42:01.103461+00:00"
-    },
-    {
-      "id": "c9d951dc94a027b229f2129828162ceef2c71d0a",
-      "title_hash": "2f8ab54ce480c268491cae493ac345ee391b2a4c",
-      "source": "GeekNews",
-      "title": "Blackstone, “Anthropic은 IPO 이후에도 투자적격 신용등급을 받지 못할 수 있어”",
-      "link": "https://news.hada.io/topic?id=36306",
-      "published_at": "2026-10-30T20:31:01+00:00",
-      "summary": "Blackstone, “Anthropic은 IPO 이후에도 투자적격 신용등급을 받지 못할 수 있어”",
-      "fetched_at": "2026-10-30T21:39:29.976272+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "55",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=10,practical_tech=-8,tools_agents=0,strategy_insight=-1,industry_business=10",
-      "slot_scores": {
-        "practical_tech": -8,
-        "tools_agents": 0,
-        "strategy_insight": -1,
-        "industry_business": 10
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "ipo",
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 10,
-          "strong_hits": [
-            "ipo",
-            "투자"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ipo",
-        "투자"
-      ],
-      "detail_slug": "c9d951dc94a027b229f2129828162ceef2c71d0a",
-      "is_english_source": false,
-      "sent_at": "2026-10-30T21:42:01.103461+00:00"
-    },
-    {
-      "id": "4ccf75090f37daef32b643b43cb3381e1e077656",
-      "title_hash": "d9dccec72049c6b860e9014c81c9c2d5f5ec7c0f",
-      "source": "GeekNews",
-      "title": "ICE, 가면을 되찾으려 삭제 요청 대행업체를 고용하다",
-      "link": "https://news.hada.io/topic?id=36301",
-      "published_at": "2026-10-30T17:44:03+00:00",
-      "summary": "FlokiNET 이 ICE를 대리하는 ZeroFox의 Icepick 사이트 삭제 요청을 거부함. 유출된 정부 직원의 업무상 신원 정보를 언론인과 시민의 공적 책임 추적에 쓰이는 자료로 판단함 데이터는 침해 사고로 유출 됐으며 당사자들은 공개에 동의하지 않았음. 다만 FlokiNET은...",
-      "fetched_at": "2026-10-30T21:39:29.976272+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "판단"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "판단"
-      ],
-      "detail_slug": "4ccf75090f37daef32b643b43cb3381e1e077656",
-      "is_english_source": false,
-      "sent_at": "2026-10-30T21:42:01.103461+00:00"
-    },
-    {
-      "id": "487476a88adf7f18d4b82772c8b96cb5828d703a",
-      "title_hash": "decfa56f8e146cda12665119b6c16d1134106364",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL",
-      "link": "https://github.com/xqlsystems/xarray-sql/blob/6debe2495dcb4e8fac20ab97df5b89baae2a31a6/benchmarks/ml/01_attention.py",
-      "published_at": "2026-10-30T20:09:47+00:00",
-      "summary": "HN story type: story HN points: 11 HN comments: 1 HN post text: In this demo, we automatically deduce a FlashAttention kernel with ~25 lines of SQL, which just expresses vanilla attention. This is possible due to three portable SQL extensions that we’re building: - xarray-sql: a library that efficiently represents petabyte scale array datasets in the cloud as tables (relations). - ddx: a database extension that adds automatic differentiation in the style of JAX to standard SQL, assuming the above array data model. - einfold: a modular query planner for fast tensor contractions in vanilla SQL, again, assuming the above array data model. My hope is that the relational model and algebra provide fresh perspectives on how we might do accelerator programming. Here, our thesis is that separating the logical layers in a tensor program from the physical layers is both more correct and more scalable. If the Bitter Lesson is a central dogma of machine learning, then why not formalize it with relational algebra? If this interests you and you’d like to tinker with us at the intersection of database theory and ML systems, join us on Discord at https://xql.systems (link at the bottom). Cheers.",
-      "fetched_at": "2026-10-30T21:39:29.976272+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50309479",
-      "hn_story_type": "story",
-      "hn_points": "11",
-      "hn_comments_count": "1",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50309479",
-      "hn_item_text": "In this demo, we automatically deduce a FlashAttention kernel with ~25 lines of SQL, which just expresses vanilla attention. This is possible due to three portable SQL extensions that we’re building: - xarray-sql: a library that efficiently represents petabyte scale array datasets in the cloud as tables (relations). - ddx: a database extension that adds automatic differentiation in the style of JAX to standard SQL, assuming the above array data model. - einfold: a modular query planner for fast tensor contractions in vanilla SQL, again, assuming the above array data model. My hope is that the relational model and algebra provide fresh perspectives on how we might do accelerator programming. Here, our thesis is that separating the logical layers in a tensor program from the physical layers is both more correct and more scalable. If the Bitter Lesson is a central dogma of machine learning, then why not formalize it with relational algebra? If this interests you and you’d like to tinker with us at the intersection of database theory and ML systems, join us on Discord at https://xql.systems (link at the bottom). Cheers.",
-      "hn_comment_preview": "",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "55",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=31,practical_tech=31,tools_agents=12,strategy_insight=11,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 31,
-        "tools_agents": 12,
-        "strategy_insight": 11,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 31,
-          "strong_hits": [
-            "benchmark",
-            "database",
-            "show hn",
-            "sql"
-          ],
-          "support_hits": [
-            "library",
-            "query"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 12,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "extension"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 11,
-          "strong_hits": [
-            "learning"
-          ],
-          "support_hits": [
-            "perspective",
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "benchmark",
-        "database",
-        "show hn",
-        "sql",
-        "library",
-        "query",
-        "github.com"
-      ],
-      "detail_slug": "487476a88adf7f18d4b82772c8b96cb5828d703a",
-      "is_english_source": true,
-      "sent_at": "2026-10-30T21:42:01.103461+00:00"
-    },
-    {
-      "id": "e2f8a4ea677a69dbfb97a2c9c872b6d763bc45b0",
-      "title_hash": "29a3d1dd362ea157533725215d1e6361caa2edbe",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: A working Nintendo in ~1GB of Qwen weights",
-      "link": "https://github.com/dbreunig/nesformer",
-      "published_at": "2026-10-30T16:40:22+00:00",
-      "summary": "HN story type: story HN points: 145 HN comments: 97 HN top comments: dbreunig: A couple thoughts on the process here… First off, Opus 5.5 built working weights and code with only two prompts: 1. Read this article and any relevant source code: https://divagr.com/blog/qwenputer . Then explore if you could emulate the chip and ram in a Nintendo Entertainment System (as people do today with FPGAs in MISTRs) using this technique. If so, what size model would you have to build and if you could use... armcat: This opens up so many interesting opportunities. In principle one could compile a small VM inside the LLM weights. The VM can host for example a Python interpreter, a shell and tools like sed, cat, grep etc. Instead of LLMs having to do slow autoregressive token emission with the current \"external\" tool calling, it could literally execute everything except web search, inside the LLM, with just matmul operations. Y... pbohun: >Overall, nesformer runs 150–290× slower than the real console. I like these kinds of projects because it helps to show the massive compute requirement between LLMs and ordinary programs. A while back I saw some people saying we would just have LMMs hallucinate an entire operating system every single frame . I guess technically it's now proven to be technically possible, but it would be thousands of times slower w...",
-      "fetched_at": "2026-10-30T21:39:29.976272+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50306442",
-      "hn_story_type": "story",
-      "hn_points": "145",
-      "hn_comments_count": "97",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50306442",
-      "hn_item_text": "",
-      "hn_comment_preview": "dbreunig: A couple thoughts on the process here… First off, Opus 5.5 built working weights and code with only two prompts: 1. Read this article and any relevant source code: https://divagr.com/blog/qwenputer . Then explore if you could emulate the chip and ram in a Nintendo Entertainment System (as people do today with FPGAs in MISTRs) using this technique. If so, what size model would you have to build and if you could use...\narmcat: This opens up so many interesting opportunities. In principle one could compile a small VM inside the LLM weights. The VM can host for example a Python interpreter, a shell and tools like sed, cat, grep etc. Instead of LLMs having to do slow autoregressive token emission with the current \"external\" tool calling, it could literally execute everything except web search, inside the LLM, with just matmul operations. Y...\npbohun: >Overall, nesformer runs 150–290× slower than the real console. I like these kinds of projects because it helps to show the massive compute requirement between LLMs and ordinary programs. A while back I saw some people saying we would just have LMMs hallucinate an entire operating system every single frame . I guess technically...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=30,practical_tech=12,tools_agents=30,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 12,
-        "tools_agents": 30,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 12,
-          "strong_hits": [
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 30,
-          "strong_hits": [
-            "tool calling",
-            "ide",
-            "llm"
-          ],
-          "support_hits": [
-            "prompt",
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "tool + calling"
-          ],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "tool calling",
-        "ide",
-        "llm",
-        "prompt",
-        "tool",
-        "tool + calling",
-        "github.com"
-      ],
-      "detail_slug": "e2f8a4ea677a69dbfb97a2c9c872b6d763bc45b0",
-      "is_english_source": true,
-      "sent_at": "2026-10-30T21:42:01.103461+00:00"
-    },
-    {
-      "id": "74c2891f7d86715d2022dbbde29a635cb5d6262a",
-      "title_hash": "3d32c8cd9032225b8bb76d4c5ae366c94f9ce901",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Florilegium: Procedural Flowers in LaTeX",
-      "link": "https://github.com/kevinraymond/florilegium",
-      "published_at": "2026-10-30T15:48:12+00:00",
-      "summary": "HN story type: story HN points: 164 HN comments: 29 HN top comments: lkm0: In the same vein, a few years ago, somebody implemented procedural decorations for a recreation of Byrne's \"Elements of Euclid\" in LaTeX: https://github.com/jemmybutton/byrne-euclid (bottom of the readme) scott_codie: In the reddit post, it is clear the person who came up with this didn't want it to be copied. I feel sad for that person. paaloeye: This one is a stunner! Now I'm thinking about the next level: define a number of classes of procedurally generated patterns and let LLM decide overall sentiment relevance per page and make it somewhat logical across the document. Rebuild the document a few times, change the temperature, and choose the best.",
-      "fetched_at": "2026-10-30T21:39:29.976272+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50305637",
-      "hn_story_type": "story",
-      "hn_points": "164",
-      "hn_comments_count": "29",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50305637",
-      "hn_item_text": "",
-      "hn_comment_preview": "lkm0: In the same vein, a few years ago, somebody implemented procedural decorations for a recreation of Byrne's \"Elements of Euclid\" in LaTeX: https://github.com/jemmybutton/byrne-euclid (bottom of the readme)\nscott_codie: In the reddit post, it is clear the person who came up with this didn't want it to be copied. I feel sad for that person.\npaaloeye: This one is a stunner! Now I'm thinking about the next level: define a number of classes of procedurally generated patterns and let LLM decide overall sentiment relevance per page and make it somewhat logical across the document. Rebuild the document a few times, change the temperature, and choose the best.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "44",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=20,practical_tech=7,tools_agents=20,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 20,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 20,
-          "strong_hits": [
-            "ide",
-            "cli",
-            "llm"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "cli",
-        "llm",
-        "github.com"
-      ],
-      "detail_slug": "74c2891f7d86715d2022dbbde29a635cb5d6262a",
-      "is_english_source": true,
-      "sent_at": "2026-10-30T21:42:01.103461+00:00"
     }
   ],
   "topic_digests": {
