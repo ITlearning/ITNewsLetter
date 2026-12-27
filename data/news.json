@@ -1,6 +1,565 @@
 {
   "items": [
     {
+      "id": "49551db375affcfb6e284920f1dec4a385bb7135",
+      "title_hash": "5c8462ebe872eb81d7df69ab6f4fe082265398a2",
+      "source": "GeekNews",
+      "title": "dav1d 1.6.0 - 1080p AV1 디코딩이 64스레드에서 약 40% 빨라짐",
+      "link": "https://news.hada.io/topic?id=39791&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T13:38:14+00:00",
+      "summary": "VideoLAN이 처리할 작업이 있을 때만 스레드를 깨우도록 스케줄러를 개편한 AV1 소프트웨어 디코더 dav1d 1.6.0 출시 1080p 영상으로 새 스케줄러를 시험한 결과 64스레드에서 약 40%, 32스레드에서 약 12% 빨라졌으며 4스레드와 8스레드에서도 2~3% 향상 루프 필터 마스크 생성을 순차 처리에 가까운 엔트로피 디코딩 단계에서 병렬 처리가 가능한 복원 단계로 옮겨 다음 프레임을 더 일찍 처리할 수 있게 됨 프레임 디코딩 중 블록 정보를 저장하는 버퍼를 기존의 4분의 1로 줄이는 등 메모리 구조를 개선해 1080p에서 최대 메모리 사용 …",
+      "fetched_at": "2026-12-27T14:08:55.616443+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 9,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide"
+      ],
+      "detail_slug": "49551db375affcfb6e284920f1dec4a385bb7135",
+      "is_english_source": false,
+      "sent_at": "2026-12-27T14:09:37.704509+00:00"
+    },
+    {
+      "id": "f20f9e997397a21efd4eef0fc62d463227194e81",
+      "title_hash": "370417d71e9ee959da569112176dbdc3eddf1dbe",
+      "source": "GeekNews",
+      "title": "Windows 11에도 네이티브 NVMe 드라이버 도입 예정",
+      "link": "https://news.hada.io/topic?id=39778&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T08:01:43+00:00",
+      "summary": "마이크로소프트가 FMS 콘퍼런스 에서 Windows 11 인사이더 프리뷰의 Canary 채널에 네이티브 NVMe 드라이버 를 도입할 계획을 발표함 기존 Windows는 NVMe 입출력 요청을 SCSI 형식으로 변환하는 과정에서 CPU 자원을 소모하고 NVMe 컨트롤러의 멀티큐 성능을 충분히 활용하지 못했음 네이티브 NVMe 드라이버를 먼저 도입한 Windows Server 2025에서는 CPU 사용량이 최대 47% 감소하고 랜덤 읽기 성능이 최대 78% 향상 됨 StorageReview의 비교 테스트에서는 4K 랜덤 읽기 성능이 64.89% 향상 됐지만 64K 순차 읽기 성능은 거의 차이가 없었음 …",
+      "fetched_at": "2026-12-27T14:08:55.616443+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "storage"
+          ],
+          "support_hits": [
+            "성능"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "storage",
+        "성능"
+      ],
+      "detail_slug": "f20f9e997397a21efd4eef0fc62d463227194e81",
+      "is_english_source": false,
+      "sent_at": "2026-12-27T14:09:37.704509+00:00"
+    },
+    {
+      "id": "811fcd5e2135c7d59ab7e536de3e5c600cdc220f",
+      "title_hash": "dfb40a94eddb00c910c58274e554f9bb68add937",
+      "source": "GeekNews",
+      "title": "glibc의 세제곱근 함수 cbrt는 단조성을 지키지 않음",
+      "link": "https://news.hada.io/topic?id=39782&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T09:03:48+00:00",
+      "summary": "glibc의 배정밀도 함수 cbrt 에 값이 아주 가까운 두 수를 넣었더니 더 큰 수의 세제곱근이 더 작게 나옴 원래 값으로 정렬한 목록에 세제곱근을 표시했을 때 일부 항목의 순서가 뒤바뀌어 보이면서 발견 glibc 매뉴얼 은 정확도 목표만으로 보장되지 않는 단조성을 별도 목표로 삼지 않음 IEEE 754는 sqrt 와 달리 cbrt 에 올바른 반올림을 요구하지 않으며, C23도 cbrt 의 단조성을 요구하지 않음 아직 출시되지 않은 glibc 2.45 에서는 배정밀도 cbrt 도 결과를 올바르게 반올림하는 CORE-MATH 구현으로 교체돼 이 문제가 해결될 가능성이 높 …",
+      "fetched_at": "2026-12-27T14:08:55.616443+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "출시"
+      ],
+      "detail_slug": "811fcd5e2135c7d59ab7e536de3e5c600cdc220f",
+      "is_english_source": false,
+      "sent_at": "2026-12-27T14:09:37.704509+00:00"
+    },
+    {
+      "id": "2da554f856a502e775f47115572aac666278c210",
+      "title_hash": "41cabe42b5a1008eecefb0b59bd005d53229d3fb",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "link": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "published_at": "2026-12-27T12:36:53+00:00",
+      "summary": "HN story type: story HN points: 51 HN comments: 33 HN top comments: adamddev1: I'm still coding. I can sympathize with the mourning that people do when they are forced into agentic development by management. But I don't like how people give in to the narrative push that \"we don't code anymore.\" People are still carefully crafting critical things. People will still be pushing forward and innovating, instead of just letting LLMs echo guesses and copies of what was done in the past. _the_inflator: I literally recreated all tech demos on C64 which took the scene as well as myself years to discover, learn and perfect within 5 minutes using AI. Largest part was the testing of different CIA settings. One minute for extremely challenging technical stuff including graphics and music done from scratch - insane contrast to all the hours and days spend even using cross-development setups nowadays. And the story does... artifix: In the face of change, a sign of maturity is how well you can adapt and even benefit from the change. Many changes have both good and bad effects; worse, there will always be unscrupulous people trying to use change to profit at the expense of other people. That's life. The world will change on a regular basis. Coding can be tedious and exhausting. I still do it, however, because I don't want to lose my know-how....",
+      "fetched_at": "2026-12-27T14:08:55.616443+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51073170",
+      "hn_story_type": "story",
+      "hn_points": "51",
+      "hn_comments_count": "33",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51073170",
+      "hn_item_text": "",
+      "hn_comment_preview": "adamddev1: I'm still coding. I can sympathize with the mourning that people do when they are forced into agentic development by management. But I don't like how people give in to the narrative push that \"we don't code anymore.\" People are still carefully crafting critical things. People will still be pushing forward and innovating, instead of just letting LLMs echo guesses and copies of what was done in the past.\n_the_inflator: I literally recreated all tech demos on C64 which took the scene as well as myself years to discover, learn and perfect within 5 minutes using AI. Largest part was the testing of different CIA settings. One minute for extremely challenging technical stuff including graphics and music done from scratch - insane contrast to all the hours and days spend even using cross-development setups nowadays. And the story does...\nartifix: In the face of change, a sign of maturity is how well you can adapt and even benefit from the change. Many changes have both good and bad effects; worse, there will always be unscrupulous people trying to use change to profit at the expense of other people. That's life. The world will change on a regular basis. Coding can be tedious...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "46",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=22,practical_tech=6,tools_agents=22,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 6,
+        "tools_agents": 22,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "testing"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 22,
+          "strong_hits": [
+            "agentic",
+            "llm"
+          ],
+          "support_hits": [
+            "agent",
+            "setup"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + coding"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "agentic",
+        "llm",
+        "agent",
+        "setup",
+        "ai + coding"
+      ],
+      "detail_slug": "2da554f856a502e775f47115572aac666278c210",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T14:09:37.704509+00:00"
+    },
+    {
+      "id": "bcdc16defb4b17d977f6c7002f026f5ddd28c85f",
+      "title_hash": "463886deca1006abca8e2ecbe46201c66bfa9cda",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Dav1d 1.6.0 Concorde",
+      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "published_at": "2026-12-27T06:48:48+00:00",
+      "summary": "HN story type: story HN points: 182 HN comments: 38 HN top comments: JoelJacobson: \"In 1.5.5, every time a thread took a task, it woke up another thread. That one took the lock, looked at the queue, found nothing to do most of the time, and went back to sleep.\" Fun, this is the same problem/solution we had in PostgreSQL's LISTEN/NOTIFY. Before PostgreSQL 19, there was a lot of unnecessary work spent on context-switching waking up others, only for them to not find anything to do except moving the... parallax_error: I wonder how close code like this is to some “theoretical maximum” decoding speed if every line of code was perfect mariusmg: Anyone knows if the plan is to \"extend\" this to support AV2 ?",
+      "fetched_at": "2026-12-27T14:08:55.616443+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51071146",
+      "hn_story_type": "story",
+      "hn_points": "182",
+      "hn_comments_count": "38",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51071146",
+      "hn_item_text": "",
+      "hn_comment_preview": "JoelJacobson: \"In 1.5.5, every time a thread took a task, it woke up another thread. That one took the lock, looked at the queue, found nothing to do most of the time, and went back to sleep.\" Fun, this is the same problem/solution we had in PostgreSQL's LISTEN/NOTIFY. Before PostgreSQL 19, there was a lot of unnecessary work spent on context-switching waking up others, only for them to not find anything to do except moving the...\nparallax_error: I wonder how close code like this is to some “theoretical maximum” decoding speed if every line of code was perfect\nmariusmg: Anyone knows if the plan is to \"extend\" this to support AV2 ?",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=2,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "postgres",
+            "sql"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "postgres",
+        "sql"
+      ],
+      "detail_slug": "bcdc16defb4b17d977f6c7002f026f5ddd28c85f",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T14:09:37.704509+00:00"
+    },
+    {
+      "id": "0671a1574a30592263f222517f888146253116c8",
+      "title_hash": "a1fd41582c0b4416ea8ba106e4f1765247526b5f",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "published_at": "2026-12-27T09:16:39+00:00",
+      "summary": "HN story type: story HN points: 226 HN comments: 153 HN top comments: ericdykstra: Just fyi if it wasn't clear by reading this article; this is just a pet word that the editors of Sanseido liked rather than a trending word or idea. I've personally never heard \"gyurareru\" in work or social contexts. Also in that article is Shogakukan’s Top New Words, which is more indicative of actual trending words in the Japanese population (although still limited, if you're actually interested in the most popu... cmiles8: Japan is keen on AI labor replacement. It’s not got enough people, isn’t having enough kids, and is generally anti-immigration. Contrast that to a place like India where AI could be massively disruptive. The country is broadly based on masses of people doing manual low-value tasks that most other countries would have just automated away. The differences are stark. Japan will have a robot doing a task. You visit th... Growtika: From the article: the word is \"gyu\" from \"singularity\" plus the Japanese passive ending, so basically \"I got singularitied\". It makes me sad, I won't lie.",
+      "fetched_at": "2026-12-27T14:08:55.616443+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51072023",
+      "hn_story_type": "story",
+      "hn_points": "226",
+      "hn_comments_count": "153",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51072023",
+      "hn_item_text": "",
+      "hn_comment_preview": "ericdykstra: Just fyi if it wasn't clear by reading this article; this is just a pet word that the editors of Sanseido liked rather than a trending word or idea. I've personally never heard \"gyurareru\" in work or social contexts. Also in that article is Shogakukan’s Top New Words, which is more indicative of actual trending words in the Japanese population (although still limited, if you're actually interested in the most popu...\ncmiles8: Japan is keen on AI labor replacement. It’s not got enough people, isn’t having enough kids, and is generally anti-immigration. Contrast that to a place like India where AI could be massively disruptive. The country is broadly based on masses of people doing manual low-value tasks that most other countries would have just automated away. The differences are stark. Japan will have a robot doing a task. You visit th...\nGrowtika: From the article: the word is \"gyu\" from \"singularity\" plus the Japanese passive ending, so basically \"I got singularitied\". It makes me sad, I won't lie.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=9,practical_tech=9,tools_agents=7,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "migration"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "migration"
+      ],
+      "detail_slug": "0671a1574a30592263f222517f888146253116c8",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T14:09:37.704509+00:00"
+    },
+    {
+      "id": "5deedaf1d5f4ec09eec1eed06a63b49e2332dfcc",
+      "title_hash": "ae9eeb5125b88900096d3b4279600cbc2a4f23fc",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Managers, here's why you should still hire human engineers",
+      "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "published_at": "2026-12-27T12:42:29+00:00",
+      "summary": "HN story type: story HN points: 28 HN comments: 22 HN top comments: quiet_compile: Figuring out what to build and dealing with the trade-offs requires human engineers. Because vibe coded products can get it wrong if the requirements are not clear. A good engineer will push back in that scenario. timcobb: The question in my mind is not whether, but how . The speed at which AI work can progress makes it so you really need to be extra super aligned with a person to work with them in parallel. hbcdbff: 1. Context 2. Communication 3. Very deep work 4. UI design 5. Copy and prose text Are the only remaining moats",
+      "fetched_at": "2026-12-27T14:08:55.616443+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51073219",
+      "hn_story_type": "story",
+      "hn_points": "28",
+      "hn_comments_count": "22",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51073219",
+      "hn_item_text": "",
+      "hn_comment_preview": "quiet_compile: Figuring out what to build and dealing with the trade-offs requires human engineers. Because vibe coded products can get it wrong if the requirements are not clear. A good engineer will push back in that scenario.\ntimcobb: The question in my mind is not whether, but how . The speed at which AI work can progress makes it so you really need to be extra super aligned with a person to work with them in parallel.\nhbcdbff: 1. Context 2. Communication 3. Very deep work 4. UI design 5. Copy and prose text Are the only remaining moats",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "29",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=5,practical_tech=4,tools_agents=2,strategy_insight=4,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 2,
+        "strategy_insight": 4,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "deal"
+      ],
+      "detail_slug": "5deedaf1d5f4ec09eec1eed06a63b49e2332dfcc",
+      "is_english_source": true,
+      "sent_at": "2026-12-27T14:09:37.704509+00:00"
+    },
+    {
       "id": "4be18d1d7c621ec52b77e1dc497d74288bdca5d3",
       "title_hash": "edbe5bd30dc8181b715664abfebf812f39f026db",
       "source": "GeekNews",
@@ -165562,599 +166121,6 @@
       "detail_slug": "a2f498dc6b6363a0843eea7d2b9cc7f5b0ead096",
       "is_english_source": true,
       "sent_at": "2026-10-31T06:00:58.941097+00:00"
-    },
-    {
-      "id": "217c69fbd56a60ebb3f9fe15d70c19c23590b1e6",
-      "title_hash": "1b2596ae644899362aaa17b4e936b30728b78338",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "OpenAI raises less than half of $30B target",
-      "link": "https://www.wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5",
-      "published_at": "2026-10-31T03:22:44+00:00",
-      "summary": "HN story type: story HN points: 112 HN comments: 61 HN top comments: esFran: The problem with AI is that, this time, nobody was caught off guard. From small startups to tech giants, everyone bet heavily on it. There are very good open-weight Chinese models, and even a French miracle. There is no winner-take-all. So models are already a commodity, and will remain one for years. Companies must balance capex with very long payback periods against strict austerity everywhere else. Good news fo... bushbaba: Welp that’s not a good sign for the anthropic IPO. Curious what happens now that both OpenAI and Anthropic will face budgetary pressure. I don’t think they can raise prices, as it’d just open ppl to switch to Open source models. lasky: this is more about the supply and demand of capital in any given moment than it is about the outlook of the company. as a litmus test: would you turn down the opportunity to buy OpenAI shares at this current valuation?",
-      "fetched_at": "2026-10-31T05:58:27.895199+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50312922",
-      "hn_story_type": "story",
-      "hn_points": "112",
-      "hn_comments_count": "61",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50312922",
-      "hn_item_text": "",
-      "hn_comment_preview": "esFran: The problem with AI is that, this time, nobody was caught off guard. From small startups to tech giants, everyone bet heavily on it. There are very good open-weight Chinese models, and even a French miracle. There is no winner-take-all. So models are already a commodity, and will remain one for years. Companies must balance capex with very long payback periods against strict austerity everywhere else. Good news fo...\nbushbaba: Welp that’s not a good sign for the anthropic IPO. Curious what happens now that both OpenAI and Anthropic will face budgetary pressure. I don’t think they can raise prices, as it’d just open ppl to switch to Open source models.\nlasky: this is more about the supply and demand of capital in any given moment than it is about the outlook of the company. as a litmus test: would you turn down the opportunity to buy OpenAI shares at this current valuation?",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "43",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=19,practical_tech=6,tools_agents=2,strategy_insight=2,industry_business=19",
-      "slot_scores": {
-        "practical_tech": 6,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 19
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 6,
-          "strong_hits": [
-            "open source",
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "valuation",
-            "ipo"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 19,
-          "strong_hits": [
-            "valuation",
-            "startup",
-            "ipo"
-          ],
-          "support_hits": [
-            "company",
-            "startup"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "valuation",
-        "startup",
-        "ipo",
-        "company"
-      ],
-      "detail_slug": "217c69fbd56a60ebb3f9fe15d70c19c23590b1e6",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T06:00:58.941097+00:00"
-    },
-    {
-      "id": "fde42095ca6bd3fc3456b976398238f48bc760d8",
-      "title_hash": "fde8846ca02683eeb85e351ffba76362509ae6c8",
-      "source": "GeekNews",
-      "title": "Cursor 마켓플레이스의 Claude Code 확장에서 SSH 백도어 발견",
-      "link": "https://news.hada.io/topic?id=36295",
-      "published_at": "2026-10-30T15:34:07+00:00",
-      "summary": "Cursor 마켓플레이스에서 Claude Code 확장에 SSH 백도어를 삽입한 변조본 이 배포됨. 최신 공지의 영향 대상은 macOS·Windows용 2.1.312·2.1.313 악성코드는 확장 로드 즉시 실행돼 시스템 정보를 전송하고 공격자의 SSH 키와 자동 실행 스크립트를 설치...",
-      "fetched_at": "2026-10-31T01:48:53.313631+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "65",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=20,practical_tech=2,tools_agents=20,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 20,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 20,
-          "strong_hits": [
-            "claude code",
-            "cursor"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "cursor",
-        "claude + code"
-      ],
-      "detail_slug": "fde42095ca6bd3fc3456b976398238f48bc760d8",
-      "is_english_source": false,
-      "sent_at": "2026-10-31T01:51:29.424661+00:00"
-    },
-    {
-      "id": "2751285fd59cc4edd1915de64b5107990697818f",
-      "title_hash": "4583b1cb01664577fcbc658d4e28e10e577fc51c",
-      "source": "GeekNews",
-      "title": "미국 기술주, AI 비용 우려에 급락",
-      "link": "https://news.hada.io/topic?id=36303",
-      "published_at": "2026-10-30T18:36:56+00:00",
-      "summary": "대규모 AI 투자에 비해 실적이 기대에 못 미치면서 미국 기술주가 이틀 연속 하락함. 금요일 Nasdaq은 3.5% 넘게 떨어졌고 Intel은 장중 최대 30% 급락함 Meta, Alphabet, Oracle, Amazon, Microsoft의 2026년 지출 계획은 총 8,006억 달러 에 달하며, 막대한 AI 투...",
-      "fetched_at": "2026-10-31T01:48:53.313631+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "55",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=10,practical_tech=-12,tools_agents=-4,strategy_insight=-5,industry_business=10",
-      "slot_scores": {
-        "practical_tech": -12,
-        "tools_agents": -4,
-        "strategy_insight": -5,
-        "industry_business": 10
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -12,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자",
-            "실적",
-            "주가"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자",
-            "실적"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -5,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자",
-            "실적"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 10,
-          "strong_hits": [
-            "투자",
-            "실적"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "투자",
-        "실적"
-      ],
-      "detail_slug": "2751285fd59cc4edd1915de64b5107990697818f",
-      "is_english_source": false,
-      "sent_at": "2026-10-31T01:51:29.424661+00:00"
-    },
-    {
-      "id": "17573880a82574ebbdfebaba19ff691bbec53ee0",
-      "title_hash": "af736c947fd268e8d54b949d97917f111b960441",
-      "source": "GeekNews",
-      "title": "Tangled - 자체 호스팅과 협업을 결합한 연합형 코드 포지",
-      "link": "https://news.hada.io/topic?id=36307",
-      "published_at": "2026-10-30T21:32:19+00:00",
-      "summary": "Tangled 는 코드를 자체 서버에 호스팅하면서도 다른 사용자와 협업할 수 있는 연합형 코드 포지임. Git 호스팅이나 CI 실행기만 운영하거나 API 서버와 UI까지 모두 자체 운영할 수 있음 AT Protocol 을 기반으로 확장 기능, 사용자 정의 Git 호스팅 서버와 CI 구성...",
-      "fetched_at": "2026-10-31T01:48:53.313631+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "52",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api",
-        "코드"
-      ],
-      "detail_slug": "17573880a82574ebbdfebaba19ff691bbec53ee0",
-      "is_english_source": false,
-      "sent_at": "2026-10-31T01:51:29.424661+00:00"
-    },
-    {
-      "id": "660d3f1dfe1511aaf4076bdaf615c42660b5082a",
-      "title_hash": "ccdd6db339300c2a320c5cb3fa8d8e7266f55b70",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The $6.3B Binance hack was pulled off in just 20 minutes",
-      "link": "https://www.wired.com/story/the-dollar63-billion-binance-hack-was-pulled-off-in-just-20-minutes/",
-      "published_at": "2026-10-30T12:50:01+00:00",
-      "summary": "HN story type: story HN points: 316 HN comments: 216 HN top comments: lordnacho: The heist itself only took 20 minutes, but the preparation is a business that has gone on for years. Much like a heist movie, the exciting bit is just the conclusion after a long build-up where Danny gets the gang together, plans it, and executes it. jakaroo: The short duration of this crypto hack isn't particularly noteworthy. Of course it takes time to find or design the exploit, but execution is typically very quick for such events gurkwart: Something tells me that the timing of the Claude Code supply chain attack is not a coincidence ... https://cyberplace.social/@GossiTheDog/117528831681803563",
-      "fetched_at": "2026-10-31T01:48:53.313631+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50303172",
-      "hn_story_type": "story",
-      "hn_points": "316",
-      "hn_comments_count": "216",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50303172",
-      "hn_item_text": "",
-      "hn_comment_preview": "lordnacho: The heist itself only took 20 minutes, but the preparation is a business that has gone on for years. Much like a heist movie, the exciting bit is just the conclusion after a long build-up where Danny gets the gang together, plans it, and executes it.\njakaroo: The short duration of this crypto hack isn't particularly noteworthy. Of course it takes time to find or design the exploit, but execution is typically very quick for such events\ngurkwart: Something tells me that the timing of the Claude Code supply chain attack is not a coincidence ... https://cyberplace.social/@GossiTheDog/117528831681803563",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "42",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=18,practical_tech=4,tools_agents=18,strategy_insight=2,industry_business=8",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 18,
-        "strategy_insight": 2,
-        "industry_business": 8
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 18,
-          "strong_hits": [
-            "claude code",
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 8,
-          "strong_hits": [],
-          "support_hits": [
-            "business"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "supply + chain"
-          ],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "ide",
-        "claude + code"
-      ],
-      "detail_slug": "660d3f1dfe1511aaf4076bdaf615c42660b5082a",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T01:51:29.424661+00:00"
-    },
-    {
-      "id": "73cd111214c73ce71c59ff204d8a0337d796156b",
-      "title_hash": "38b6c3a2634af6a8e3ecbe0cdcc860053655b767",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Northflank Breached",
-      "link": "https://status.northflank.com",
-      "published_at": "2026-10-30T15:10:31+00:00",
-      "summary": "HN story type: story HN points: 362 HN comments: 274 HN top comments: jonathaneunice: I hope this is a real wake-up call for teams running anything remotely SaaS-shaped. I count at least six substantial, lightning-speed attacks against multi-tenant as-a-service vendors since September. Not this year--just since last month. PingCAP/TiDB, Fireworks AI, Zeabur, OpenCode Console, Railway, now Northflank. All of them modern \"we keep your content safe\" players with high hopes and probably pretty good pro... dangoodmanUT: A trick i've started doing is encrypting my env vars, then hard-code the decryption key in the code that way if the provider gets popped, they need my binary to decrypt it it shouldn't be necessary and it sounds stupid, but in cases like this, it proves invaluable (it appears they don't have customer code/binary access, but maybe that wasn't important enough to mention) dangoodmanUT: Unfortunately for infra startups, I think we're going to see a convergence back to hyperscalers as a result of incidents like this and railway. There's no amount of \"nicer to use\" that can replace security, at least certainly when selling to enterprises",
-      "fetched_at": "2026-10-31T01:48:53.313631+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50305025",
-      "hn_story_type": "story",
-      "hn_points": "362",
-      "hn_comments_count": "274",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50305025",
-      "hn_item_text": "",
-      "hn_comment_preview": "jonathaneunice: I hope this is a real wake-up call for teams running anything remotely SaaS-shaped. I count at least six substantial, lightning-speed attacks against multi-tenant as-a-service vendors since September. Not this year--just since last month. PingCAP/TiDB, Fireworks AI, Zeabur, OpenCode Console, Railway, now Northflank. All of them modern \"we keep your content safe\" players with high hopes and probably pretty good pro...\ndangoodmanUT: A trick i've started doing is encrypting my env vars, then hard-code the decryption key in the code that way if the provider gets popped, they need my binary to decrypt it it shouldn't be necessary and it sounds stupid, but in cases like this, it proves invaluable (it appears they don't have customer code/binary access, but maybe that wasn't important enough to mention)\ndangoodmanUT: Unfortunately for infra startups, I think we're going to see a convergence back to hyperscalers as a result of incidents like this and railway. There's no amount of \"nicer to use\" that can replace security, at least certainly when selling to enterprises",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "39",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=15,practical_tech=15,tools_agents=7,strategy_insight=2,industry_business=12",
-      "slot_scores": {
-        "practical_tech": 15,
-        "tools_agents": 7,
-        "strategy_insight": 2,
-        "industry_business": 12
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 15,
-          "strong_hits": [
-            "security"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + security"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 12,
-          "strong_hits": [
-            "enterprise",
-            "startup"
-          ],
-          "support_hits": [
-            "startup"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "security",
-        "code + security"
-      ],
-      "detail_slug": "73cd111214c73ce71c59ff204d8a0337d796156b",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T01:51:29.424661+00:00"
-    },
-    {
-      "id": "9d760882ef4493682008e22eb4e39cb280b497de",
-      "title_hash": "52a91e5cb5064f87fcfde50a6276c649bb2d3464",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: To Honor Sir Patrick Stewart, Enjoy the TNG Episode Guessing Game",
-      "link": "https://tng.episodle.com/",
-      "published_at": "2026-10-30T23:51:24+00:00",
-      "summary": "HN story type: story HN points: 49 HN comments: 15 HN top comments: karim79: It's great just a bit toooo hard. But it's for trekkies so I'm not going to judge, I like Star Trek but I can't say that I'm anywhere as close to being a hardcore trekkies, I'm still learning and getting into it. I'm happy to see work like this and I'm also curious as to how you got all the screenshot content. Was that through scraping or ffmpeg going through video content or what? I'm deeply curious. Additionally... Arainach: I appreciate this. The full text search is fairly crucial, as while I've seen the entire series more than once I cannot for the life of me remember \"the name of the episode where the aliens pretending to be dumb kidnap Geordi\", but the search is good enough to get there without being too obvious. mijowi: Maybe I’m not enough of a Trekkie, but I feel multiple choice would be good here.",
-      "fetched_at": "2026-10-31T01:48:53.313631+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50311686",
-      "hn_story_type": "story",
-      "hn_points": "49",
-      "hn_comments_count": "15",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50311686",
-      "hn_item_text": "",
-      "hn_comment_preview": "karim79: It's great just a bit toooo hard. But it's for trekkies so I'm not going to judge, I like Star Trek but I can't say that I'm anywhere as close to being a hardcore trekkies, I'm still learning and getting into it. I'm happy to see work like this and I'm also curious as to how you got all the screenshot content. Was that through scraping or ffmpeg going through video content or what? I'm deeply curious. Additionally...\nArainach: I appreciate this. The full text search is fairly crucial, as while I've seen the entire series more than once I cannot for the life of me remember \"the name of the episode where the aliens pretending to be dumb kidnap Geordi\", but the search is good enough to get there without being too obvious.\nmijowi: Maybe I’m not enough of a Trekkie, but I feel multiple choice would be good here.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=7,strategy_insight=7,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 7,
-        "strategy_insight": 7,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "show hn",
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "learning"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "show hn",
-        "api"
-      ],
-      "detail_slug": "9d760882ef4493682008e22eb4e39cb280b497de",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T01:51:29.424661+00:00"
     }
   ],
   "topic_digests": {
