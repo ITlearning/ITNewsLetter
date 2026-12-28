@@ -1,6 +1,575 @@
 {
   "items": [
     {
+      "id": "e1271ff4130b052deb81377156fb51cb195d25e5",
+      "title_hash": "f6b2032cd0568432198365b1aa1fc83300c88eb5",
+      "source": "GeekNews",
+      "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+      "link": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T21:53:30+00:00",
+      "summary": "코딩 에이전트에서 read , write , edit 를 제거하고 Bash만으로 파일을 다루게 해도 GPT와 Claude 모델 4개가 동일한 과제 120회를 모두 통과함 전용 도구를 함께 제공했을 때와 성공률은 같았으며, Bash만 사용하면 모델별 평균 입력 토큰이 20~38% 감소 네 가지 도구를 모두 제공한 120회 실험에서 파일을 읽는 read 도구는 단 한 번도 호출되지 않음 실제 ytimesy 에이전트 구성에서 GPT-6.3 Astra는 Bash만 사용하자 입력 토큰 59%, 소요 시간 53%, 비용 46% 감소 개발자 본인의 Claude Code 사용 기록에서도 Opus 5.6은 코드 수정에 e …",
+      "fetched_at": "2026-12-28T02:20:50.857694+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "65",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=20,practical_tech=2,tools_agents=20,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 20,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 20,
+          "strong_hits": [
+            "claude code",
+            "에이전트"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "에이전트",
+        "claude + code"
+      ],
+      "detail_slug": "e1271ff4130b052deb81377156fb51cb195d25e5",
+      "is_english_source": false,
+      "sent_at": "2026-12-28T02:21:31.532190+00:00"
+    },
+    {
+      "id": "be2c7b72549baea680866ec9113973dffccec70d",
+      "title_hash": "8e09da509029a33fbf9dfdb8f3edd1831ed82770",
+      "source": "GeekNews",
+      "title": "Rust의 LLM 기여 정책은 제대로 작동하지 않는다",
+      "link": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-28T00:07:58+00:00",
+      "summary": "Rust 프로젝트가 LLM으로 작성한 코드를 제출할 때 미리 리뷰어를 구하도록 한 건 기존 관행을 명문화하는 데 그쳤다는 비판 사전 협의 없이 올라온 변경은 무시되거나 거절되지만, 기여자를 돌려보내기 아쉽거나 변경이 중요하다고 판단하면 제출 후에 리뷰를 자청하는 사람도 있음 정기적으로 리뷰를 맡는 사람 대부분 은 직접 LLM을 즐겨 쓰더라도 LLM이 기여 과정에 미치는 영향에는 부정적이라는 관찰 프로젝트에서 가장 바쁜 구성원 4명에게 정책 논의를 맡기고 만장일치를 요구한 탓에 결정뿐 아니라 논의 자체도 정체됐다는 지적 …",
+      "fetched_at": "2026-12-28T02:20:50.857694+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "53",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=7,tools_agents=4,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단"
+      ],
+      "detail_slug": "be2c7b72549baea680866ec9113973dffccec70d",
+      "is_english_source": false,
+      "sent_at": "2026-12-28T02:21:31.532190+00:00"
+    },
+    {
+      "id": "8628026fb3c067654959dc74177f50c14bf24c1c",
+      "title_hash": "6f9f280fbdb4b4b318f784f881d2b9b7e7f9325f",
+      "source": "GeekNews",
+      "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
+      "link": "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-27T23:32:15+00:00",
+      "summary": "Oracle, Amazon, Nvidia 등 주요 AI 기업의 채무불이행에 대비하는 신용부도스와프(CDS) 프리미엄이 사상 최고치 를 기록함 5년물 CDS 기준으로 채권 1,000만 달러당 보장 비용이 Oracle은 연 42만 달러, CoreWeave는 연 140만 달러 를 넘어섬 AI 기업들이 빚을 내 사들인 설비의 가치는 떨어지는데, AI로 투자비를 회수할 만큼 수익을 낼 수 있을지는 불확실함 채무불이행 우려뿐 아니라 소수 AI 기업에 투자가 집중된 금융사들의 위험 관리 수요도 CDS 가격을 끌어올림 2026년 하이퍼스케일러 관련 CDS의 주간 평균 거래액은 전년의 6배 를 …",
+      "fetched_at": "2026-12-28T02:20:50.857694+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "52",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=7,practical_tech=-4,tools_agents=0,strategy_insight=-1,industry_business=7",
+      "slot_scores": {
+        "practical_tech": -4,
+        "tools_agents": 0,
+        "strategy_insight": -1,
+        "industry_business": 7
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "투자"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 7,
+          "strong_hits": [
+            "투자"
+          ],
+          "support_hits": [
+            "기업"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "투자",
+        "기업"
+      ],
+      "detail_slug": "8628026fb3c067654959dc74177f50c14bf24c1c",
+      "is_english_source": false,
+      "sent_at": "2026-12-28T02:21:31.532190+00:00"
+    },
+    {
+      "id": "e22d3cc246f59f452a27b1b6ac26ad071f602d0e",
+      "title_hash": "fb702bb98a870dedd3bd8b10cb4968c1a65dc8f4",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Open Source Is Broken",
+      "link": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+      "published_at": "2026-12-28T00:25:12+00:00",
+      "summary": "HN story type: story HN points: 24 HN comments: 13 HN top comments: arjie: The great big ideas behind free software in the old days were that all users should be free to re-develop their software. Copying software has zero marginal cost; does not deny you use of your copy; and allows more people access to the same thing. We needed copyleft to hack a layer over copyright that allowed people to self-bind in a useful way that helped their users become participants in the software. It was re... asveikau: > For some reason, AI agents are obsessed with filing bug reports that don’t matter or aren’t real I'm glad to see more people saying this part. I see a lot of people treating the AI bug reports as infallible truths. benatkin: Contributing code in Discourse isn't a bad idea. A lot of projects use Discourse. It's one of the best self-hosted web apps to come alog recently. GitHub added their Discussions feature and Discourse has continued strong. The membership is by signing up, which I think is pretty good for preventing unwanted contributions.",
+      "fetched_at": "2026-12-28T02:20:50.857694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51079836",
+      "hn_story_type": "story",
+      "hn_points": "24",
+      "hn_comments_count": "13",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51079836",
+      "hn_item_text": "",
+      "hn_comment_preview": "arjie: The great big ideas behind free software in the old days were that all users should be free to re-develop their software. Copying software has zero marginal cost; does not deny you use of your copy; and allows more people access to the same thing. We needed copyleft to hack a layer over copyright that allowed people to self-bind in a useful way that helped their users become participants in the software. It was re...\nasveikau: > For some reason, AI agents are obsessed with filing bug reports that don’t matter or aren’t real I'm glad to see more people saying this part. I see a lot of people treating the AI bug reports as infallible truths.\nbenatkin: Contributing code in Discourse isn't a bad idea. A lot of projects use Discourse. It's one of the best self-hosted web apps to come alog recently. GitHub added their Discussions feature and Discourse has continued strong. The membership is by signing up, which I think is pretty good for preventing unwanted contributions.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=14,practical_tech=9,tools_agents=14,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 14,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "open source"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "ai agent",
+            "ide"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ai agent",
+        "ide",
+        "agent"
+      ],
+      "detail_slug": "e22d3cc246f59f452a27b1b6ac26ad071f602d0e",
+      "is_english_source": true,
+      "sent_at": "2026-12-28T02:21:31.532190+00:00"
+    },
+    {
+      "id": "29aaeee518a43353e8b19cfa04ea981c3f43532f",
+      "title_hash": "c5bcc9065644f24ca2249988873fb8564acf1696",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "published_at": "2026-12-27T13:45:12+00:00",
+      "summary": "HN story type: story HN points: 336 HN comments: 67 HN top comments: LanceJones: I used to run a Windows 95 shareware newsletter in 1996-97. Most of the apps were sub 2MB because I was using a 28.8Kbps modem to download them. CNET acquired my newsletter when I hit 120k subscribers. Thanks for the memories! smusamashah: A 1.19MB 3d animation software for windows 98 https://www.anim8or.com/download/index_v098.html New version is 4+ MB ricardobeat: Related: I'm on a quest to make native, sub-1MB apps easy to make again! Check out https://github.com/ricardobeat/milktea . It's primarily a TUI framework, but you can also build them as desktop or mobile apps under 2MB. Still a work in progress, would love to get some feedback on it.",
+      "fetched_at": "2026-12-28T02:20:50.857694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51073734",
+      "hn_story_type": "story",
+      "hn_points": "336",
+      "hn_comments_count": "67",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51073734",
+      "hn_item_text": "",
+      "hn_comment_preview": "LanceJones: I used to run a Windows 95 shareware newsletter in 1996-97. Most of the apps were sub 2MB because I was using a 28.8Kbps modem to download them. CNET acquired my newsletter when I hit 120k subscribers. Thanks for the memories!\nsmusamashah: A 1.19MB 3d animation software for windows 98 https://www.anim8or.com/download/index_v098.html New version is 4+ MB\nricardobeat: Related: I'm on a quest to make native, sub-1MB apps easy to make again! Check out https://github.com/ricardobeat/milktea . It's primarily a TUI framework, but you can also build them as desktop or mobile apps under 2MB. Still a work in progress, would love to get some feedback on it.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=2,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 2,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "framework",
+            "index"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "framework",
+        "index"
+      ],
+      "detail_slug": "29aaeee518a43353e8b19cfa04ea981c3f43532f",
+      "is_english_source": true,
+      "sent_at": "2026-12-28T02:21:31.532190+00:00"
+    },
+    {
+      "id": "15707ca06e1419e27023664792ebdab6b28996d8",
+      "title_hash": "4423f874c82607823dc515739aeedd753f8a04a6",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "link": "https://status.ansible.community",
+      "published_at": "2026-12-28T00:46:43+00:00",
+      "summary": "HN story type: story HN points: 50 HN comments: 11 HN top comments: fencepost: Maybe it’s just me, but I’d rather see a platform widely used for distributing remote automation scripts that get widely used and touch a huge number of systems go unavailable if they suspect problems. Would more communication be better? Absolutely. Is it possible that there’s a situation of “technical people taking immediate action for safety but not authorized to speak publicly and people authorized to speak pub... shric: Links through eventually to [1] which is the “discussion” that consists of people saying it’s unprofessional to not have an ETA and other people countering by telling people to stop complaining. 1. https://forum.ansible.com/t/galaxy-ansible-com-currently-dow... wolttam: Hey, I no longer feel silly for doing all my ansible content in-house",
+      "fetched_at": "2026-12-28T02:20:50.857694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51079983",
+      "hn_story_type": "story",
+      "hn_points": "50",
+      "hn_comments_count": "11",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51079983",
+      "hn_item_text": "",
+      "hn_comment_preview": "fencepost: Maybe it’s just me, but I’d rather see a platform widely used for distributing remote automation scripts that get widely used and touch a huge number of systems go unavailable if they suspect problems. Would more communication be better? Absolutely. Is it possible that there’s a situation of “technical people taking immediate action for safety but not authorized to speak publicly and people authorized to speak pub...\nshric: Links through eventually to [1] which is the “discussion” that consists of people saying it’s unprofessional to not have an ETA and other people countering by telling people to stop complaining. 1. https://forum.ansible.com/t/galaxy-ansible-com-currently-dow...\nwolttam: Hey, I no longer feel silly for doing all my ansible content in-house",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=2,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "automation",
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "automation",
+        "ide"
+      ],
+      "detail_slug": "15707ca06e1419e27023664792ebdab6b28996d8",
+      "is_english_source": true,
+      "sent_at": "2026-12-28T02:21:31.532190+00:00"
+    },
+    {
+      "id": "522b1ebf32473b7c273bf35b25597e18fb29c326",
+      "title_hash": "49b4a3f12e953a980d8928e00cec099cc690728f",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "published_at": "2026-12-28T00:56:44+00:00",
+      "summary": "HN story type: story HN points: 97 HN comments: 43 HN top comments: kbuck: If these numbers hold up, this is an even stronger case for Linux on a MacBook being the best developer laptop, period. Apple already makes the best hardware, and combined with the configurability and power of Linux, this could be a new golden age for power users. Most of my coworkers and I have already switched to MacBooks, since PC laptops are miserable to use. But Apple's design decisions chafe every day. You h... jcims: Learned a similar lesson 30 years ago. I worked in support for a laptop company and we sold 'Winbook' laptops. They shipped with Windows 3.11 and I had just started messing around with Linux. The laptops had no active cooling, just a thin aluminum plate that spread the heat into the chassis. They would get so hot running Windows that we had customers calling with complaints that the chip cover was leaving scorch m... cwaffles: - linux idles at 2.56W vs 4.78W on macOS (46% less, 39h vs 21h of idle battery life) - Zero GPU wakeups for static desktop, background work running on efficiency cores Caveat: tests are run on low brightness, 12-second samples",
+      "fetched_at": "2026-12-28T02:20:50.857694+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51080048",
+      "hn_story_type": "story",
+      "hn_points": "97",
+      "hn_comments_count": "43",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51080048",
+      "hn_item_text": "",
+      "hn_comment_preview": "kbuck: If these numbers hold up, this is an even stronger case for Linux on a MacBook being the best developer laptop, period. Apple already makes the best hardware, and combined with the configurability and power of Linux, this could be a new golden age for power users. Most of my coworkers and I have already switched to MacBooks, since PC laptops are miserable to use. But Apple's design decisions chafe every day. You h...\njcims: Learned a similar lesson 30 years ago. I worked in support for a laptop company and we sold 'Winbook' laptops. They shipped with Windows 3.11 and I had just started messing around with Linux. The laptops had no active cooling, just a thin aluminum plate that spread the heat into the chassis. They would get so hot running Windows that we had customers calling with complaints that the chip cover was leaving scorch m...\ncwaffles: - linux idles at 2.56W vs 4.78W on macOS (46% less, 39h vs 21h of idle battery life) - Zero GPU wakeups for static desktop, background work running on efficiency cores Caveat: tests are run on low brightness, 12-second samples",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "31",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=7",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 2,
+        "strategy_insight": 7,
+        "industry_business": 7
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 7,
+          "strong_hits": [
+            "customers"
+          ],
+          "support_hits": [
+            "company"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "decision"
+      ],
+      "detail_slug": "522b1ebf32473b7c273bf35b25597e18fb29c326",
+      "is_english_source": true,
+      "sent_at": "2026-12-28T02:21:31.532190+00:00"
+    },
+    {
       "id": "4446df26506847043e58a3270fb140ccad90516c",
       "title_hash": "3f01492ef7c9715ebcbd24373c93444b186b044d",
       "source": "GeekNews",
@@ -165559,571 +166128,6 @@
       "detail_slug": "1357dfc8a168729c73871bc5ff23c41b30127165",
       "is_english_source": true,
       "sent_at": "2026-10-31T18:29:51.668202+00:00"
-    },
-    {
-      "id": "e293d62482bc351d2b0a0142dbe47fe3b9676e0d",
-      "title_hash": "471be07d9d6336872a042deba35c08a7482ecfda",
-      "source": "GeekNews",
-      "title": "아니, npm, “estee”는 “testem”의 오타가 아니다",
-      "link": "https://news.hada.io/topic?id=36326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-10-31T12:01:44+00:00",
-      "summary": "Storyteller의 긴 CLI 패키지 이름을 줄이려고 estee 를 npm에 등록하려 했지만, 기존 패키지 testem , espree 와 유사하다는 이유로 타이포스쿼팅 방지 장치에 막힘 차단 결과는 레벤슈타인 거리 2 이하 를 막는 방식으로 보...",
-      "fetched_at": "2026-10-31T14:17:37.766503+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "cli"
-      ],
-      "detail_slug": "e293d62482bc351d2b0a0142dbe47fe3b9676e0d",
-      "is_english_source": false,
-      "sent_at": "2026-10-31T14:20:16.430336+00:00"
-    },
-    {
-      "id": "6dd9ff33da5903619736b872a17375b3b4d43b36",
-      "title_hash": "8c34d9f21e35ba4b14139616884d98eebf068dee",
-      "source": "GeekNews",
-      "title": "AI 네이티브 엔지니어링 조직 만들기",
-      "link": "https://news.hada.io/topic?id=36328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-10-31T12:38:15+00:00",
-      "summary": "FurtherAI는 코드 작성부터 테스트, 리뷰, CI, 버그 접수, 병합까지 개발 과정 전체를 개선 해 1월 이후 엔지니어당 하루 병합 건수를 약 5배 늘렸으며, 변경 되돌림 비율은 0.5% 미만으로 유지함 엔지니어만 알던 규칙을 자동 검사 로 전환하고 테스트와 AI 리뷰를 ...",
-      "fetched_at": "2026-10-31T14:17:37.766503+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=4,practical_tech=2,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [],
-      "detail_slug": "6dd9ff33da5903619736b872a17375b3b4d43b36",
-      "is_english_source": false,
-      "sent_at": "2026-10-31T14:20:16.430336+00:00"
-    },
-    {
-      "id": "50e14d2dd3002676d57ed9a7d1293e9e99f6e778",
-      "title_hash": "605c046783ea3a1c9569e6f422a226e004ae1a17",
-      "source": "GeekNews",
-      "title": "세르비아, 세계에서 가장 명석한 의회를 선출하다",
-      "link": "https://news.hada.io/topic?id=36327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-10-31T12:35:15+00:00",
-      "summary": "세르비아, 세계에서 가장 명석한 의회를 선출하다",
-      "fetched_at": "2026-10-31T14:17:37.766503+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=4,practical_tech=0,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [],
-      "detail_slug": "50e14d2dd3002676d57ed9a7d1293e9e99f6e778",
-      "is_english_source": false,
-      "sent_at": "2026-10-31T14:20:16.430336+00:00"
-    },
-    {
-      "id": "d7f4e79f3563fac51579f122f92bc991e9f1c2e6",
-      "title_hash": "df9089b68330d26611660c38625160c12a2afdff",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Prospero: A new coding harness for a more civilized age",
-      "link": "https://nullprogram.com/blog/2026/10/31/",
-      "published_at": "2026-10-31T11:54:59+00:00",
-      "summary": "HN story type: story HN points: 42 HN comments: 16 HN top comments: OleksandrC: If you're looking for an agent implementation that is light on resources, but prefer to work in a terminal, consider also hax ( https://usehax.dev/ ). Less than 2 MB fully static Linux binary, few MBs of RAM use in runtime. Works great with local models also (auto-detects config from running llama-server), besides the usual cloud providers. bensyverson: There are so many cool harnesses I could use if I didn't have an outrageously subsidized Claude subscription smashed: First time I see a software licensed with the Unlicense. I thought it meant the license was missing on GitHub but, no, it's an actual license called the Unlicense. But then there is the Community and Pro edition so which is which on GitHub? Is the pro version hidden somewhere? Plus a c++ code base in 2026. I think modern c++ can be made quite safe but I need some claims that it's taken seriously which I don't see....",
-      "fetched_at": "2026-10-31T14:17:37.766503+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50315226",
-      "hn_story_type": "story",
-      "hn_points": "42",
-      "hn_comments_count": "16",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50315226",
-      "hn_item_text": "",
-      "hn_comment_preview": "OleksandrC: If you're looking for an agent implementation that is light on resources, but prefer to work in a terminal, consider also hax ( https://usehax.dev/ ). Less than 2 MB fully static Linux binary, few MBs of RAM use in runtime. Works great with local models also (auto-detects config from running llama-server), besides the usual cloud providers.\nbensyverson: There are so many cool harnesses I could use if I didn't have an outrageously subsidized Claude subscription\nsmashed: First time I see a software licensed with the Unlicense. I thought it meant the license was missing on GitHub but, no, it's an actual license called the Unlicense. But then there is the Community and Pro edition so which is which on GitHub? Is the pro version hidden somewhere? Plus a c++ code base in 2026. I think modern c++ can be made quite safe but I need some claims that it's taken seriously which I don't see....",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "53",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=29,practical_tech=22,tools_agents=29,strategy_insight=2,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 22,
-        "tools_agents": 29,
-        "strategy_insight": 2,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 22,
-          "strong_hits": [
-            "runtime",
-            "rag"
-          ],
-          "support_hits": [
-            "implementation"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "local + run"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 29,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "agent",
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code",
-            "ai + coding",
-            "local + agent"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "runtime"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "agent",
-        "local",
-        "claude + code",
-        "ai + coding",
-        "local + agent"
-      ],
-      "detail_slug": "d7f4e79f3563fac51579f122f92bc991e9f1c2e6",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T14:20:16.430336+00:00"
-    },
-    {
-      "id": "d1ff9004deab01ccbdc3ff778fad496076c60fa8",
-      "title_hash": "7afe396d2bb1c177cd9a8b755d0e204eada297fd",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "We Took over ChatGPT Accounts",
-      "link": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-      "published_at": "2026-10-31T10:30:11+00:00",
-      "summary": "HN story type: story HN points: 104 HN comments: 45 HN top comments: yellow_lead: > OpenAI confirmed both frontends rejected the reported messages, resolved the issue, and awarded a total bounty of $5,000. It requires the user to click a link. But I still find this bounty very low. Others may not report them if such a small bounty is given. jareklupinski: > able to take over anyone's account simply by sending them a link dont click links people that'll be $500k for the security training pls usernametaken29: Now what about those millions of lines of code? Wasn’t the agent swarm supposed to take care of it? All jokes aside this is exactly what happens as you build larger monoliths, system complexity and bug surface increases logarithmically… so in all seriousness you want to reduce LOC as much as possible. Maybe this can teach OpenAI a lesson to produce software that’s correct and adhere to established engineering stan...",
-      "fetched_at": "2026-10-31T14:17:37.766503+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50314699",
-      "hn_story_type": "story",
-      "hn_points": "104",
-      "hn_comments_count": "45",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50314699",
-      "hn_item_text": "",
-      "hn_comment_preview": "yellow_lead: > OpenAI confirmed both frontends rejected the reported messages, resolved the issue, and awarded a total bounty of $5,000. It requires the user to click a link. But I still find this bounty very low. Others may not report them if such a small bounty is given.\njareklupinski: > able to take over anyone's account simply by sending them a link dont click links people that'll be $500k for the security training pls\nusernametaken29: Now what about those millions of lines of code? Wasn’t the agent swarm supposed to take care of it? All jokes aside this is exactly what happens as you build larger monoliths, system complexity and bug surface increases logarithmically… so in all seriousness you want to reduce LOC as much as possible. Maybe this can teach OpenAI a lesson to produce software that’s correct and adhere to established engineering stan...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "39",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=15,practical_tech=15,tools_agents=14,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 15,
-        "tools_agents": 14,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 15,
-          "strong_hits": [
-            "security"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + security"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ide",
-            "cli"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "security",
-        "code + security"
-      ],
-      "detail_slug": "d1ff9004deab01ccbdc3ff778fad496076c60fa8",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T14:20:16.430336+00:00"
-    },
-    {
-      "id": "1201f625ec7a0b7e98ef96bdef0b2f80e334fd69",
-      "title_hash": "7b1ddf696c022023f4b7165a2c698471cea057eb",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Switch Lowering in GCC",
-      "link": "https://xoranth.net/gcc-switch/",
-      "published_at": "2026-10-31T08:02:26+00:00",
-      "summary": "HN story type: story HN points: 111 HN comments: 23 HN top comments: rurban: What a shame for clang and gcc! They still don't implement perfect hashes for large sparse switch tables. I did that recently for my rcc C compiler, and it was just a single day of work. Esp. beneficial for unicode work. The LLVM patch was rejected a decade ago. Gcc has several unicode patches sitting in branches, which would also need that LarsKrimi: > The switch in sparse_8 could be simplified by dividing x by eight before the jump. Interestingly, gcc doesn't find this simplification. It could not because that would ensure that 7 values for each case would be handled by function calls instead of the default case - 0/8 is 0, but 3/8 is also 0 Andi: I remember having implemented similar things in JavaScript (by generating code), for immutable Maps and Sets - no significant performance gain in modern engines. For regular expressions of complex unicode ranges, the speedup was around 2x!",
-      "fetched_at": "2026-10-31T14:17:37.766503+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50314085",
-      "hn_story_type": "story",
-      "hn_points": "111",
-      "hn_comments_count": "23",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50314085",
-      "hn_item_text": "",
-      "hn_comment_preview": "rurban: What a shame for clang and gcc! They still don't implement perfect hashes for large sparse switch tables. I did that recently for my rcc C compiler, and it was just a single day of work. Esp. beneficial for unicode work. The LLVM patch was rejected a decade ago. Gcc has several unicode patches sitting in branches, which would also need that\nLarsKrimi: > The switch in sparse_8 could be simplified by dividing x by eight before the jump. Interestingly, gcc doesn't find this simplification. It could not because that would ensure that 7 values for each case would be handled by function calls instead of the default case - 0/8 is 0, but 3/8 is also 0\nAndi: I remember having implemented similar things in JavaScript (by generating code), for immutable Maps and Sets - no significant performance gain in modern engines. For regular expressions of complex unicode ranges, the speedup was around 2x!",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "38",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=2,strategy_insight=2,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "performance",
-            "compiler"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "compiler"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "performance",
-        "compiler"
-      ],
-      "detail_slug": "1201f625ec7a0b7e98ef96bdef0b2f80e334fd69",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T14:20:16.430336+00:00"
-    },
-    {
-      "id": "f24ab6cbf4f6dd30902fa2f1c8f74824cb411076",
-      "title_hash": "0c3c96a17b488e04d2cace31587d4bc54f968543",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "AI startup hacks Anthropic, gains access to employee details, internal messages",
-      "link": "https://www.indiatoday.in/technology/news/story/ai-startup-hacks-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages-3025452-2026-10-26",
-      "published_at": "2026-10-31T13:25:10+00:00",
-      "summary": "HN story type: story HN points: 39 HN comments: 8 HN top comments: karussell: Older discussion with original source (washington post) https://news.ycombinator.com/item?id=50241543 MSN access: https://www.msn.com/en-us/news/other/it-took-just-12-hours-f... ArcHound: That's not something you want to see before IPO. Wonder if it'll have an effect on the potential investors and thus the stock price. Also wonder if it then would have left-over effect on other AI stocks. My popcorn is ready, seems we're up for an interesting week or several. trio8453: Hacker News really living up to its name these past few days.",
-      "fetched_at": "2026-10-31T14:17:37.766503+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50315990",
-      "hn_story_type": "story",
-      "hn_points": "39",
-      "hn_comments_count": "8",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50315990",
-      "hn_item_text": "",
-      "hn_comment_preview": "karussell: Older discussion with original source (washington post) https://news.ycombinator.com/item?id=50241543 MSN access: https://www.msn.com/en-us/news/other/it-took-just-12-hours-f...\nArcHound: That's not something you want to see before IPO. Wonder if it'll have an effect on the potential investors and thus the stock price. Also wonder if it then would have left-over effect on other AI stocks. My popcorn is ready, seems we're up for an interesting week or several.\ntrio8453: Hacker News really living up to its name these past few days.",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "36",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=12,practical_tech=0,tools_agents=2,strategy_insight=2,industry_business=12",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 12
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "ipo"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 12,
-          "strong_hits": [
-            "startup",
-            "ipo"
-          ],
-          "support_hits": [
-            "startup"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "startup",
-        "ipo"
-      ],
-      "detail_slug": "f24ab6cbf4f6dd30902fa2f1c8f74824cb411076",
-      "is_english_source": true,
-      "sent_at": "2026-10-31T14:20:16.430336+00:00"
     }
   ],
   "topic_digests": {
