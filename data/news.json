@@ -1,6 +1,583 @@
 {
   "items": [
     {
+      "id": "ee8599857abfa923252dde8b45b4b67444829120",
+      "title_hash": "9b995486485e20c9cf334bacddf960aca7fd7b21",
+      "source": "GeekNews",
+      "title": "OpenAI용 Amazon Bedrock 관리형 에이전트 (preview)",
+      "link": "https://news.hada.io/topic?id=39919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-29T05:23:42+00:00",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI(BMA)를 사용하면 OpenAI 모델을 사용하는 상태 저장형 장기 실행 에이전트를 구축하고 실행할 수 있습니다. 추론 및 세션 상태는 Amazon Bedrock에 유지되고, 도구 실행은 사용자가 제어하는 ​​컴퓨팅 환경에서 수행되며, 기존 ID 및 권한이 그대로 적용됩니다. 예전 방식 vs BMA에서 달라진 점 에이전트 루프와 하네스: 예전에는 도구 호출·반복·실패 재시도·하위 에이전트 위임을 코드로 직접 관리해야 했지만, BMA는 OpenAI 모델에 맞춘 하네스(Codex 계열 실행 루프)를 돌리고 턴 도중 방 …",
+      "fetched_at": "2026-12-29T06:48:54.741791+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "61",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=16,practical_tech=2,tools_agents=16,strategy_insight=9,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 16,
+        "strategy_insight": 9,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 16,
+          "strong_hits": [
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 9,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "code + review"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "codex",
+        "에이전트",
+        "agent"
+      ],
+      "detail_slug": "ee8599857abfa923252dde8b45b4b67444829120",
+      "is_english_source": false,
+      "sent_at": "2026-12-29T06:49:40.972413+00:00"
+    },
+    {
+      "id": "b1ab041e552634f2b0d1a377c13a99bcff401780",
+      "title_hash": "394f9020f3046429367d3b92799962cf8875e4b3",
+      "source": "GeekNews",
+      "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
+      "link": "https://news.hada.io/topic?id=39904&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-29T00:20:02+00:00",
+      "summary": "Rust 코드로 도형과 텍스트를 배치하고 움직임을 지정해 애니메이션, 차트, 자막, 제품 시연 영상 등을 제작 특정 시간에 도형이 어디에 있고 크기가 얼마인지만 지정하면, 중간 과정은 자동으로 계산 해 자연스럽게 움직이는 영상으로 만들어 줌 SVG 벡터 그래픽과 GPU 셰이더를 조합해 도형 안에 시각 효과를 넣거나 움직이는 배경을 만들 수 있음 실시간 미리보기 에서 타임라인을 앞뒤로 이동하며 결과를 확인하거나, frame 1s 처럼 특정 시점의 한 장만 렌더링 가능 Skia 기반으로 macOS에서는 Metal, Linux에서는 Vulkan을 이용해 GPU …",
+      "fetched_at": "2026-12-29T06:48:54.741791+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "rust"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "rust",
+        "코드"
+      ],
+      "detail_slug": "b1ab041e552634f2b0d1a377c13a99bcff401780",
+      "is_english_source": false,
+      "sent_at": "2026-12-29T06:49:40.972413+00:00"
+    },
+    {
+      "id": "498c5e86d699ba8034733ac1d557cd3682c5ee4f",
+      "title_hash": "31a4d21646ad65bb4770064eb4feb4450775298f",
+      "source": "GeekNews",
+      "title": "Claude Desktop에서 부정 사용 방지용 기기 검사 코드 제거",
+      "link": "https://news.hada.io/topic?id=39920&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-29T05:31:51+00:00",
+      "summary": "Anthropic이 Claude Desktop에서 기기 정보 수집 테스트를 전면 중단 하고 관련 코드를 제거한 업데이트를 배포함 2026년 12월 15일부터 27일까지 Claude Desktop을 사용한 Free, Pro, Max, Ultra 계정의 10% 미만 이 대상이었으며 Team과 Enterprise는 제외됨 하드웨어 일련번호와 보안 칩 공개 키의 해시값, 디스크 암호화 상태, VPN 사용 여부 등을 수집했으며 채팅이나 문서, 사용자가 입력한 내용은 읽지 않음 Anthropic은 검사 코드의 범위가 필요 이상으로 넓어 실제로 수집하지 않은 데이터에도 접근할 여지가 있었다고 인정함 법적 …",
+      "fetched_at": "2026-12-29T06:48:54.741791+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=2,tools_agents=4,strategy_insight=3,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "enterprise"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "enterprise"
+      ],
+      "detail_slug": "498c5e86d699ba8034733ac1d557cd3682c5ee4f",
+      "is_english_source": false,
+      "sent_at": "2026-12-29T06:49:40.972413+00:00"
+    },
+    {
+      "id": "656859779d1009de3b1585b401a718e48f386673",
+      "title_hash": "b6fb0a3788c69a60a7a78d096c47986bdc7ba22c",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "The Mind of a DeepSeek Engineer",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "published_at": "2026-12-28T19:51:59+00:00",
+      "summary": "HN story type: story HN points: 470 HN comments: 240 HN top comments: Xunjin: We need open models to succeed, it's a matter of human resources, when the open source models get good enough to run on local machines for simple tasks to the layman worker. It's when the big corps in this area will fade away. That way we can rely less on big data centers which literary are disrupting small/medium communities. ramblerman: What a beautiful piece, it's so refreshing to see that a hacker at the other side of the world is on my team, that we are divided only by politicians. Also, the language is so metaphorical and visual, not sure if that's his style or a reflection on how chinese is typically spoken. Eextra953: In comparison to what some of the Anthropic engineers are saying on Twitter, this essay is a breath of fresh air. For example, contrast this with the Anthropic engineer saying Claude should be allowed to kill in some cases.",
+      "fetched_at": "2026-12-29T06:48:54.741791+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51093131",
+      "hn_story_type": "story",
+      "hn_points": "470",
+      "hn_comments_count": "240",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51093131",
+      "hn_item_text": "",
+      "hn_comment_preview": "Xunjin: We need open models to succeed, it's a matter of human resources, when the open source models get good enough to run on local machines for simple tasks to the layman worker. It's when the big corps in this area will fade away. That way we can rely less on big data centers which literary are disrupting small/medium communities.\nramblerman: What a beautiful piece, it's so refreshing to see that a hacker at the other side of the world is on my team, that we are divided only by politicians. Also, the language is so metaphorical and visual, not sure if that's his style or a reflection on how chinese is typically spoken.\nEextra953: In comparison to what some of the Anthropic engineers are saying on Twitter, this essay is a breath of fresh air. For example, contrast this with the Anthropic engineer saying Claude should be allowed to kill in some cases.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "39",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=15,practical_tech=15,tools_agents=9,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 15,
+        "tools_agents": 9,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 15,
+          "strong_hits": [
+            "open source"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [
+            "local"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "essay"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "local + run"
+      ],
+      "detail_slug": "656859779d1009de3b1585b401a718e48f386673",
+      "is_english_source": true,
+      "sent_at": "2026-12-29T06:49:40.972413+00:00"
+    },
+    {
+      "id": "7d6e6f7c65744e0c4c9b0d01880a8ba443459c63",
+      "title_hash": "a9f2cdfa997d5b02cb939e1b429b4fbc6a6227e7",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "AI Is Making Everything Sound the Same",
+      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "published_at": "2026-12-29T05:47:47+00:00",
+      "summary": "HN story type: story HN points: 23 HN comments: 2 HN top comments: yieldcrv: > Posted on Dec 7 alright, glad to have found a date, no year, this could have been written in 2023. maybe harnesses can randomly select a personality and writing style, not very different from the other, but subtly. intended: Oh, pleasantly surprised by this one. Argument through analogy, but the analogy serves to illustrate the point effectively. I can only think of the words, because I am still sitting with the implications. If the only reason to think about an LLM is its utility as a code forging tool, then this article is irrelevant. Yes, are very much a social and cultural technology. They are likely a cultural homogenizing force....",
+      "fetched_at": "2026-12-29T06:48:54.741791+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51099528",
+      "hn_story_type": "story",
+      "hn_points": "23",
+      "hn_comments_count": "2",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51099528",
+      "hn_item_text": "",
+      "hn_comment_preview": "yieldcrv: > Posted on Dec 7 alright, glad to have found a date, no year, this could have been written in 2023. maybe harnesses can randomly select a personality and writing style, not very different from the other, but subtly.\nintended: Oh, pleasantly surprised by this one. Argument through analogy, but the analogy serves to illustrate the point effectively. I can only think of the words, because I am still sitting with the implications. If the only reason to think about an LLM is its utility as a code forging tool, then this article is irrelevant. Yes, are very much a social and cultural technology. They are likely a cultural homogenizing force....",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "33",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=9,practical_tech=4,tools_agents=9,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 9,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 9,
+          "strong_hits": [
+            "llm"
+          ],
+          "support_hits": [
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "llm",
+        "tool"
+      ],
+      "detail_slug": "7d6e6f7c65744e0c4c9b0d01880a8ba443459c63",
+      "is_english_source": true,
+      "sent_at": "2026-12-29T06:49:40.972413+00:00"
+    },
+    {
+      "id": "22cc3642a38774c989282d347afdcd415884693f",
+      "title_hash": "0634351b69694256ce264ae485c7935f94824b25",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "OpenRouter for Uncensored Models",
+      "link": "https://openuncensored.com",
+      "published_at": "2026-12-29T01:30:04+00:00",
+      "summary": "HN story type: story HN points: 120 HN comments: 59 HN top comments: rpmisms: Been using this for abliterated deepseek. Very good experience. freakynit: 18 more, in case you are looking for: https://inferences.online/?q=uncensored Seattle3503: Do any uncensored model providers have TEE or something similar? I don't really trust these fly-by-night abliterated model providers of that keep popping up.",
+      "fetched_at": "2026-12-29T06:48:54.741791+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51097527",
+      "hn_story_type": "story",
+      "hn_points": "120",
+      "hn_comments_count": "59",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51097527",
+      "hn_item_text": "",
+      "hn_comment_preview": "rpmisms: Been using this for abliterated deepseek. Very good experience.\nfreakynit: 18 more, in case you are looking for: https://inferences.online/?q=uncensored\nSeattle3503: Do any uncensored model providers have TEE or something similar? I don't really trust these fly-by-night abliterated model providers of that keep popping up.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=7,strategy_insight=7,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 7,
+        "strategy_insight": 7,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "inference",
+            "rust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "trust"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "inference",
+        "rust"
+      ],
+      "detail_slug": "22cc3642a38774c989282d347afdcd415884693f",
+      "is_english_source": true,
+      "sent_at": "2026-12-29T06:49:40.972413+00:00"
+    },
+    {
+      "id": "90a043aa61bbd49c29f8392a4f11a5fc88fcb5e3",
+      "title_hash": "c661e14bba04d5c44f8304a479ed7e8000aba444",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "published_at": "2026-12-28T20:16:25+00:00",
+      "summary": "HN story type: story HN points: 737 HN comments: 349 HN top comments: wqtz: Technical writing, particularly documentation writing (or engineering), as a role was hit the hardest by AI. Like most people I know in the industry were laid off and are having a hard time getting a job. All of them made a hard pivot to put a roof over their head. It is a fairly new thread, and a bunch of folks have already commented, \"AI can do this.\" My point is not pro-AI or anti-AI but a reality. If for-profi... SEJeff: The Linux man-pages project was maintained by Michael Kerrisk from 2004-2021. I had the luck to sent him some procfs patches years ago. Respectfully and expertly, he ripped no nroff up to shreds and then later shipped nicer versions of (for the oom_adj and oom_score bits along with a few others). It was a shame to see him hand it over and even more so to see his successor do so. What a huge loss. To give you an id... jesol: This is a catastrophe. I work with models 12 hours a day, and while I let them write a lot, I never let them write what is meant to be read by people or considered declarative of the design. I have a specific directory named `concepts/` where I define terms (DDD's ubiquitous language) on their own and how they interact with each other. I never let agents write this. I have agents read it multiple times during a se...",
+      "fetched_at": "2026-12-29T06:48:54.741791+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51093501",
+      "hn_story_type": "story",
+      "hn_points": "737",
+      "hn_comments_count": "349",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51093501",
+      "hn_item_text": "",
+      "hn_comment_preview": "wqtz: Technical writing, particularly documentation writing (or engineering), as a role was hit the hardest by AI. Like most people I know in the industry were laid off and are having a hard time getting a job. All of them made a hard pivot to put a roof over their head. It is a fairly new thread, and a bunch of folks have already commented, \"AI can do this.\" My point is not pro-AI or anti-AI but a reality. If for-profi...\nSEJeff: The Linux man-pages project was maintained by Michael Kerrisk from 2004-2021. I had the luck to sent him some procfs patches years ago. Respectfully and expertly, he ripped no nroff up to shreds and then later shipped nicer versions of (for the oom_adj and oom_score bits along with a few others). It was a shame to see him hand it over and even more so to see his successor do so. What a huge loss. To give you an id...\njesol: This is a catastrophe. I work with models 12 hours a day, and while I let them write a lot, I never let them write what is meant to be read by people or considered declarative of the design. I have a specific directory named `concepts/` where I define terms (DDD's ubiquitous language) on their own and how they interact with each oth...",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "31",
+      "priority_signal": "slot=industry_business,boost=24,slot_score=7,practical_tech=0,tools_agents=5,strategy_insight=-2,industry_business=7",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 5,
+        "strategy_insight": -2,
+        "industry_business": 7
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "funding"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 5,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [
+            "funding"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "funding"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 7,
+          "strong_hits": [
+            "funding"
+          ],
+          "support_hits": [
+            "industry"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "funding",
+        "industry"
+      ],
+      "detail_slug": "90a043aa61bbd49c29f8392a4f11a5fc88fcb5e3",
+      "is_english_source": true,
+      "sent_at": "2026-12-29T06:49:40.972413+00:00"
+    },
+    {
       "id": "576947a32aa21551ea410c6cd1ec19f6269b9b88",
       "title_hash": "c869b65273a2776d2dfc7acb20ad840e9f0bd2ec",
       "source": "GeekNews",
@@ -165621,573 +166198,6 @@
       "detail_slug": "1dd52840a27e7efa7e1023dea3ebc1e5fef3aa73",
       "is_english_source": true,
       "sent_at": "2026-11-01T23:34:26.961757+00:00"
-    },
-    {
-      "id": "d9a5a6f86fa9dd1212d0cd92d74bc628e5ab13a9",
-      "title_hash": "eaa6f12e6541f85d1070ba5f608f6b1422b89cb1",
-      "source": "GeekNews",
-      "title": "Anthropic, IPO 이후 정크 등급 중 상위 등급 받을 전망",
-      "link": "https://news.hada.io/topic?id=36407&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-01T18:51:17+00:00",
-      "summary": "Blackstone 은 Anthropic이 IPO 이후 투기등급인 BB 구간 의 신용등급을 받을 것으로 예상함. 아직 신용평가사가 확정한 등급은 아님 기존에는 2027년 이전에 투자적격등급 을 받을 것으로 예상했으나, 이제는 정크 등급의 최상위 구간을 전망함",
-      "fetched_at": "2026-11-01T19:21:36.703519+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "55",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=10,practical_tech=-8,tools_agents=0,strategy_insight=-1,industry_business=10",
-      "slot_scores": {
-        "practical_tech": -8,
-        "tools_agents": 0,
-        "strategy_insight": -1,
-        "industry_business": 10
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "ipo",
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": -1,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "투자"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 10,
-          "strong_hits": [
-            "ipo",
-            "투자"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ipo",
-        "투자"
-      ],
-      "detail_slug": "d9a5a6f86fa9dd1212d0cd92d74bc628e5ab13a9",
-      "is_english_source": false,
-      "sent_at": "2026-11-01T19:23:52.709118+00:00"
-    },
-    {
-      "id": "3019b02eda101a4b3fc37e11f6616da88074f6e3",
-      "title_hash": "e627648838909362897ff31fca3c5c1dca1fefb3",
-      "source": "GeekNews",
-      "title": "Minecraft 속 AI 에이전트 군집, 문명 건설에 실패하고 관료주의에 빠지다",
-      "link": "https://news.hada.io/topic?id=36406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-01T18:48:17+00:00",
-      "summary": "ycombinator와 Olam Labs가 진행한 Civ50 실험에서 에이전트 50개는 3시간 안에 번성하는 문명을 만들라는 과제를 받았지만, 초기 목표를 포기하고 조심스러운 생존과 관료적 절차에 머무름 관료주의 의 대표 사례로, 에이전트 4개가 밀 한 블록에 사용할 뼛가루 하...",
-      "fetched_at": "2026-11-01T19:21:36.703519+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "3019b02eda101a4b3fc37e11f6616da88074f6e3",
-      "is_english_source": false,
-      "sent_at": "2026-11-01T19:23:52.709118+00:00"
-    },
-    {
-      "id": "d60baef1e6c19c5bb94d3852834ce2986cf1ec9c",
-      "title_hash": "098b43bc0d8cf2ff50c362577a6b6097144c77bd",
-      "source": "GeekNews",
-      "title": "JavaScript 프레임워크별 AI 개발 비용 비교",
-      "link": "https://news.hada.io/topic?id=36393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-01T13:39:18+00:00",
-      "summary": "Opus 5.5에 같은 포켓몬 앱을 12개 프레임워크 조합으로 구현 하게 하고, 개발 비용과 시간, 코드량, 성능과 접근성을 비교함 실행당 API 환산 비용 중앙값은 Hono+htmx 2.67달러, Angular 4.97달러 였으며, SvelteKit과 Gracile+Lit도 상대적으로 비쌌음 ...",
-      "fetched_at": "2026-11-01T19:21:36.703519+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=9,practical_tech=9,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [
-            "코드",
-            "성능"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api",
-        "코드",
-        "성능"
-      ],
-      "detail_slug": "d60baef1e6c19c5bb94d3852834ce2986cf1ec9c",
-      "is_english_source": false,
-      "sent_at": "2026-11-01T19:23:52.709118+00:00"
-    },
-    {
-      "id": "d0432738bb063f3ea4cf30c0b4ce182391b0a306",
-      "title_hash": "52f4b685d4ecb84384a0d9d4679f94d005ed5969",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
-      "link": "https://github.com/ivankovic/omnidiff",
-      "published_at": "2026-11-01T13:02:30+00:00",
-      "summary": "HN story type: story HN points: 55 HN comments: 25 HN post text: I have been researching what the ultimate diff tool would look like, based on actual diffs in open source repositories. OmniDiff can diff: code (25 languages), config, images, PDFs, archives, cursors, fonts... It's fast. It can diff C++ files of tens of thousands of lines in under 100ms, on a 2023 ThinkPad T14s. It's open source. AGPLv3. It's based on real diffs. I looked at the 7400 repositories that are listed in Gentoo packages, sampled 2000 diffs and solved them manually to get a good understanding of what is needed, before putting together the diff pipelines for each content type. Incidentally, this also forms the basis of the CI pipeline, so the robustness of the codebase is quite high. I'm still developing it. It's v0.3.0 at this time. But I have been using it daily as my git difftool for months now, and it works well. AI Disclosure: Yes, I do use AI. No, I do not vibecode. HN top comments: nickjj: Delta has a really nice way to show diffs with its diff-so-fancy mode, it's more similar to GitHub's UI where not only the line is colored up differently but there's a different shade of color to highlight the characters. There's a screenshot and video of it here that I wrote a while back: https://nickjanetakis.com/blog/awesome-git-diffs-with-delta-... In OmniDiff's readme and web version I didn't see a way to do... bita_nidir: Wow, I've often wished I had a tool like this. Thanks! Since most people do click-and-run most of the time (based on decades long research, n=1), I'll just add paste the link for more examples: https://ivankovic.github.io/omnidiff/showcase/content.html arkenflame: Really well done, I like this a lot. It produces much more minimal diffs than other tools I've tried. One feature I miss from difftastic is showing diffs side-by-side on wide terminals, and unified when narrow.",
-      "fetched_at": "2026-11-01T19:21:36.703519+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50325253",
-      "hn_story_type": "story",
-      "hn_points": "55",
-      "hn_comments_count": "25",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50325253",
-      "hn_item_text": "I have been researching what the ultimate diff tool would look like, based on actual diffs in open source repositories. OmniDiff can diff: code (25 languages), config, images, PDFs, archives, cursors, fonts... It's fast. It can diff C++ files of tens of thousands of lines in under 100ms, on a 2023 ThinkPad T14s. It's open source. AGPLv3. It's based on real diffs. I looked at the 7400 repositories that are listed in Gentoo packages, sampled 2000 diffs and solved them manually to get a good understanding of what is needed, before putting together the diff pipelines for each content type. Incidentally, this also forms the basis of the CI pipeline, so the robustness of the codebase is quite high. I'm still developing it. It's v0.3.0 at this time. But I have been using it daily as my git difftool for months now, and it works well. AI Disclosure: Yes, I do use AI. No, I do not vibecode.",
-      "hn_comment_preview": "nickjj: Delta has a really nice way to show diffs with its diff-so-fancy mode, it's more similar to GitHub's UI where not only the line is colored up differently but there's a different shade of color to highlight the characters. There's a screenshot and video of it here that I wrote a while back: https://nickjanetakis.com/blog/awesome-git-diffs-with-delta-... In OmniDiff's readme and web version I didn't see a way to do...\nbita_nidir: Wow, I've often wished I had a tool like this. Thanks! Since most people do click-and-run most of the time (based on decades long research, n=1), I'll just add paste the link for more examples: https://ivankovic.github.io/omnidiff/showcase/content.html\narkenflame: Really well done, I like this a lot. It produces much more minimal diffs than other tools I've tried. One feature I miss from difftastic is showing diffs side-by-side on wide terminals, and unified when narrow.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "46",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=22,practical_tech=22,tools_agents=22,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 22,
-        "tools_agents": 22,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 22,
-          "strong_hits": [
-            "open source",
-            "show hn",
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 22,
-          "strong_hits": [
-            "cursor",
-            "ide",
-            "cli"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "research"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "show hn",
-        "rust",
-        "github.com"
-      ],
-      "detail_slug": "d0432738bb063f3ea4cf30c0b4ce182391b0a306",
-      "is_english_source": true,
-      "sent_at": "2026-11-01T19:23:52.709118+00:00"
-    },
-    {
-      "id": "daa8c083b8674a24774bcbb424cd29496f77134a",
-      "title_hash": "fce1bccef1b8e9e3dd5277cb7410b184f485ed89",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Patrick Stewart taught us what good men do with power",
-      "link": "https://www.vox.com/politics/508526/patrick-stewart-jean-luc-picard-star-trek-liberalism",
-      "published_at": "2026-11-01T17:28:16+00:00",
-      "summary": "HN story type: story HN points: 157 HN comments: 109 HN top comments: dabinat: The danger is that we give good leaders too much power, and they’re then replaced by someone who abuses it. And that’s why we need to be careful how much power we give someone, even if we’re sure they will use it wisely. tomaytotomato: I should do a write-up but my Claude Code and Pi have been personalised to assume the persona of Jean-Luc Picard, I find the output generated to be more useful. I also enjoy the occasional salted phrase in responses of \"Tea, Earl Grey, hot!\" when I have been Claude'ing too much. Here is a gist of my Claude.md file if anyone is interested: https://gist.github.com/tomaytotomato/87d83265be1a22ba96454f... vigilantpuma: Big fan of Star Trek and Picard is my captain forever, but this credit seems more due to Gene Roddenberry.",
-      "fetched_at": "2026-11-01T19:21:36.703519+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50327650",
-      "hn_story_type": "story",
-      "hn_points": "157",
-      "hn_comments_count": "109",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50327650",
-      "hn_item_text": "",
-      "hn_comment_preview": "dabinat: The danger is that we give good leaders too much power, and they’re then replaced by someone who abuses it. And that’s why we need to be careful how much power we give someone, even if we’re sure they will use it wisely.\ntomaytotomato: I should do a write-up but my Claude Code and Pi have been personalised to assume the persona of Jean-Luc Picard, I find the output generated to be more useful. I also enjoy the occasional salted phrase in responses of \"Tea, Earl Grey, hot!\" when I have been Claude'ing too much. Here is a gist of my Claude.md file if anyone is interested: https://gist.github.com/tomaytotomato/87d83265be1a22ba96454f...\nvigilantpuma: Big fan of Star Trek and Picard is my captain forever, but this credit seems more due to Gene Roddenberry.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "37",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=13,practical_tech=4,tools_agents=13,strategy_insight=4,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 13,
-        "strategy_insight": 4,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 13,
-          "strong_hits": [
-            "claude code"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "claude + code"
-      ],
-      "detail_slug": "daa8c083b8674a24774bcbb424cd29496f77134a",
-      "is_english_source": true,
-      "sent_at": "2026-11-01T19:23:52.709118+00:00"
-    },
-    {
-      "id": "38aa3d81bc7cdb5be81cbee59ee52b9ea2678910",
-      "title_hash": "bfc77f5fc9723103db4d6ae0cf0dbe9800865b5d",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-      "link": "https://hackerbooks.org",
-      "published_at": "2026-11-01T15:58:28+00:00",
-      "summary": "HN story type: story HN points: 406 HN comments: 115 HN post text: Saw Karpathy's HackerTube and wanted the same thing for books. So I had Claude build one (Opus 5.5). It's ~16.5k books that at least two different HN commenters brought up, from 2007 till now. Each book links back to the comments that mentioned it. Data is downloadable from the about page. To be clear: Claude wrote almost all of it, including the data pipeline and the site. I mostly steered and made calls, bought the domain name, etc. It counts mentions, so it's not perfect (praising a book and trashing it both count). If your favourite book is missing or matched to the wrong thing, tell me. HN top comments: jll29: Now, all we need is diff-book-order(1), a command which takes as input your personal \"library.bib\" file and it orders all books mentioned on the parent's site that are not already part of the personal library. bita_nidir: > I mostly steered and made calls, bought the domain name, etc. Correct move on handling the financial aspect yourself. I asked my mine to do everything but forgot to give it some dough. It sorted it all out but ended up with $6.3B on its account and I think it might have done something dodgy. 361994752: I remember there were multiple such websites before being shared in HN. I bookmarked them, and a couple years later when I finally wanted to find a book, the only thing I got is 404. I hope this one lives longer.",
-      "fetched_at": "2026-11-01T19:21:36.703519+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50326821",
-      "hn_story_type": "story",
-      "hn_points": "406",
-      "hn_comments_count": "115",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50326821",
-      "hn_item_text": "Saw Karpathy's HackerTube and wanted the same thing for books. So I had Claude build one (Opus 5.5). It's ~16.5k books that at least two different HN commenters brought up, from 2007 till now. Each book links back to the comments that mentioned it. Data is downloadable from the about page. To be clear: Claude wrote almost all of it, including the data pipeline and the site. I mostly steered and made calls, bought the domain name, etc. It counts mentions, so it's not perfect (praising a book and trashing it both count). If your favourite book is missing or matched to the wrong thing, tell me.",
-      "hn_comment_preview": "jll29: Now, all we need is diff-book-order(1), a command which takes as input your personal \"library.bib\" file and it orders all books mentioned on the parent's site that are not already part of the personal library.\nbita_nidir: > I mostly steered and made calls, bought the domain name, etc. Correct move on handling the financial aspect yourself. I asked my mine to do everything but forgot to give it some dough. It sorted it all out but ended up with $6.3B on its account and I think it might have done something dodgy.\n361994752: I remember there were multiple such websites before being shared in HN. I bookmarked them, and a couple years later when I finally wanted to find a book, the only thing I got is 404. I hope this one lives longer.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "35",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=11,practical_tech=11,tools_agents=2,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 11,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 11,
-          "strong_hits": [
-            "show hn"
-          ],
-          "support_hits": [
-            "library"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "show hn",
-        "library"
-      ],
-      "detail_slug": "38aa3d81bc7cdb5be81cbee59ee52b9ea2678910",
-      "is_english_source": true,
-      "sent_at": "2026-11-01T19:23:52.709118+00:00"
-    },
-    {
-      "id": "619b6d0e38eda07790d299735337fc946328a6fb",
-      "title_hash": "fb62c4d88f60df288a67537a9dea35be50dac011",
-      "source": "GeekNews",
-      "title": "Anthropic, 비디오 게임 재구현 단속에 나서다",
-      "link": "https://news.hada.io/topic?id=36384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-01T11:37:08+00:00",
-      "summary": "게시물에 따르면 Claude Code 에 특정 기존 게임의 재현을 금지하는 새 규칙이 10월 27일경 추가됐음 해당 규칙은 Anthropic 서버에서 tengu_heron_brook 이라는 플래그로 전달됨 독창적인 게임 , 특정 장르...",
-      "fetched_at": "2026-11-01T15:12:34.884247+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "60",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=15,practical_tech=0,tools_agents=15,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 15,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 15,
-          "strong_hits": [
-            "claude code"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "claude + code"
-      ],
-      "detail_slug": "619b6d0e38eda07790d299735337fc946328a6fb",
-      "is_english_source": false,
-      "sent_at": "2026-11-01T15:14:56.994314+00:00"
     }
   ],
   "topic_digests": {
