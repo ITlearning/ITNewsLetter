@@ -1,6 +1,529 @@
 {
   "items": [
     {
+      "id": "5c4e21a4aa9bf25199e51b8015bf5034dd0bf2cc",
+      "title_hash": "cf215e72a682f1e9af6d06e02a7c43dda8d58f0e",
+      "source": "GeekNews",
+      "title": "Show GN: Agent Dog - Claude Code, Codex 사용량과 한도를 보여주는 앱",
+      "link": "https://news.hada.io/topic?id=40066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-31T08:26:24+00:00",
+      "summary": "안녕하세요, Agent Dog 개발자입니다. AI 코딩 도구를 여러 개 쓰면 남은 한도, 초기화 시각, 사용 비용을 도구마다 따로 확인해야 합니다. Agent Dog는 이 정보를 한 화면에 모아 보여주는 앱입니다. 동작 방식 코딩 도구가 내 컴퓨터에 남긴 기록을 읽어 토큰 사용량을 집계합니다. API 키나 프록시 설정은 필요 없습니다. 한도는 Codex의 경우 바로 표시됩니다. 다른 도구는 계정을 연결하면, 내 컴퓨터에 있는 해당 도구의 로그인으로 제공사에 직접 조회합니다. 주요 기능 한도 및 초기화 시각: Claude Code, Codex, Cursor, GitHub …",
+      "fetched_at": "2026-12-31T11:40:58.425525+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "72",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=27,practical_tech=5,tools_agents=27,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 27,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 27,
+          "strong_hits": [
+            "claude code",
+            "cursor",
+            "codex"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "cursor",
+        "codex",
+        "agent",
+        "claude + code"
+      ],
+      "detail_slug": "5c4e21a4aa9bf25199e51b8015bf5034dd0bf2cc",
+      "is_english_source": false,
+      "sent_at": "2026-12-31T11:41:42.731196+00:00"
+    },
+    {
+      "id": "8a461d2f6c342f4aef76f56dc9a19ea9cc118b93",
+      "title_hash": "2acb4c021821b5d37dd8513af3c84d5a87264fc4",
+      "source": "GeekNews",
+      "title": "Claude Desktop의 Sift 비콘에 내 대화 제목이 평문으로 담겼다",
+      "link": "https://news.hada.io/topic?id=40071&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-31T11:31:31+00:00",
+      "summary": "한 macOS 사용자의 Claude Desktop에서 사기 탐지 업체 Sift Science로 개인 대화 제목이 평문으로 전송된 기록 이 발견됨 건강 관련 질문이 드러나는 대화 제목과 Claude 계정 UUID, 대화 URL, 기기와 브라우저 지문 약 75개 항목 이 같은 요청에 담겼으며, 메시지 본문은 없었음 Sift 스크립트는 CNAME을 통해 외부 CDN을 가리키는 Anthropic 하위 도메인 s-cdn.anthropic.com 에서 로드됨 Anthropic은 공개된 하위 처리업체 목록에 Sift의 역할을 사기 및 악용 탐지로 명시하고 있음 제보자는 Chromium 캐시 원본 파일 2개와 체크섬, 다른 …",
+      "fetched_at": "2026-12-31T11:40:58.425525+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "50",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 5,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 5,
+          "strong_hits": [
+            "uuid"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "uuid"
+      ],
+      "detail_slug": "8a461d2f6c342f4aef76f56dc9a19ea9cc118b93",
+      "is_english_source": false,
+      "sent_at": "2026-12-31T11:41:42.731196+00:00"
+    },
+    {
+      "id": "c2798a1ae703f7dd3cc0eec0b28460512e0354fe",
+      "title_hash": "baeb487525f2a320dfb97050259e3f2a3f95fe9f",
+      "source": "GeekNews",
+      "title": "NIST, 384비트 미만 타원곡선 암호 사용 중단 권고",
+      "link": "https://news.hada.io/topic?id=40047&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-31T01:32:28+00:00",
+      "summary": "미국 국립표준기술연구소(NIST)가 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호 를 사용 비권장(deprecated)으로 분류하고 지금부터 교체할 것을 권고함 2028년부터 해당 곡선의 사용을 금지 하며, 이미 보호된 정보의 서명 검증과 키 재계산만 예외로 허용함 RSA와 P-384 이상 타원곡선 암호는 2029년부터 사용 비권장으로 분류됨 2033년부터는 양자 공격에 취약한 공개키 알고리듬을 원칙적으로 금지 할 계획임 양자컴퓨터 개발 진전과 미국의 선도적인 SI 연구소들이 최근 공개한 암호 분석 성과를 근거로 양자내성암호(PQC) 전 …",
+      "fetched_at": "2026-12-31T11:40:58.425525+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=5,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 5,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 5,
+          "strong_hits": [],
+          "support_hits": [
+            "원칙"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "원칙"
+      ],
+      "detail_slug": "c2798a1ae703f7dd3cc0eec0b28460512e0354fe",
+      "is_english_source": false,
+      "sent_at": "2026-12-31T11:41:42.731196+00:00"
+    },
+    {
+      "id": "6edd1c0c105b122ea8d1501154229de9150c7a6b",
+      "title_hash": "18b1e8e45c3a2dbeb02be6cd2a3e8ce1bcae7b54",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "link": "https://github.com/sunmodza/picgrep",
+      "published_at": "2026-12-31T07:55:34+00:00",
+      "summary": "HN story type: story HN points: 52 HN comments: 5 HN top comments: jimmcslim: Is there any model or other technique that can detect likely bit rot in an image, in the absence of checksums etc. i.e. images that can be rendered from a file format spec perspective but end up with some glitch when viewed. haixiao584: The query syntax is the interesting part here — cat{2} on sofa -dog reads like something a person would actually type, which is rare for local image search tools. Two things I'd want to know before pointing it at a large photo library: is indexing incremental (so adding a folder doesn't re-run OCR/CLIP over everything), and how do you handle near-duplicates when counting, e.g. burst shots of the same two cats? Cou... sunmodza: Hi HN -- I built picgrep, a local CLI and MCP server that lets you combine image filters (counts, layout, OCR, CLIP, and more), so coding agents save time, save tokens, and make fewer mistakes. picgrep -r \"cat{2} on sofa -dog\" ./photos picgrep -r -l '-dark text:/Error 500/ @top' ./screenshots picgrep -r --top 10 '-blur clip:\"wild animals in nature\" -person' ./photos picgrep -r --limit 16 --contact-sheet review.jpg...",
+      "fetched_at": "2026-12-31T11:40:58.425525+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51129845",
+      "hn_story_type": "story",
+      "hn_points": "52",
+      "hn_comments_count": "5",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51129845",
+      "hn_item_text": "",
+      "hn_comment_preview": "jimmcslim: Is there any model or other technique that can detect likely bit rot in an image, in the absence of checksums etc. i.e. images that can be rendered from a file format spec perspective but end up with some glitch when viewed.\nhaixiao584: The query syntax is the interesting part here — cat{2} on sofa -dog reads like something a person would actually type, which is rare for local image search tools. Two things I'd want to know before pointing it at a large photo library: is indexing incremental (so adding a folder doesn't re-run OCR/CLIP over everything), and how do you handle near-duplicates when counting, e.g. burst shots of the same two cats? Cou...\nsunmodza: Hi HN -- I built picgrep, a local CLI and MCP server that lets you combine image filters (counts, layout, OCR, CLIP, and more), so coding agents save time, save tokens, and make fewer mistakes. picgrep -r \"cat{2} on sofa -dog\" ./photos picgrep -r -l '-dark text:/Error 500/ @top' ./screenshots picgrep -r --top 10 '-blur clip:\"wild animals in nature\" -person' ./photos picgrep -r --limit 16 --contact-sheet review.jpg...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "62",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=38,practical_tech=27,tools_agents=38,strategy_insight=6,industry_business=-4",
+      "slot_scores": {
+        "practical_tech": 27,
+        "tools_agents": 38,
+        "strategy_insight": 6,
+        "industry_business": -4
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 27,
+          "strong_hits": [
+            "show hn",
+            "index"
+          ],
+          "support_hits": [
+            "library",
+            "query"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 38,
+          "strong_hits": [
+            "coding agent",
+            "mcp",
+            "cli"
+          ],
+          "support_hits": [
+            "agent",
+            "local",
+            "tool"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "ai + coding",
+            "local + agent"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 6,
+          "strong_hits": [],
+          "support_hits": [
+            "perspective",
+            "mistakes"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "coding agent",
+        "mcp",
+        "cli",
+        "agent",
+        "local",
+        "tool",
+        "ai + coding",
+        "local + agent",
+        "github.com"
+      ],
+      "detail_slug": "6edd1c0c105b122ea8d1501154229de9150c7a6b",
+      "is_english_source": true,
+      "sent_at": "2026-12-31T11:41:42.731196+00:00"
+    },
+    {
+      "id": "d476e517de855cfff953172773f3db3e916d7281",
+      "title_hash": "85597da2bdb662dfb8ab04359aa84cfbb89049f1",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "published_at": "2026-12-31T08:50:46+00:00",
+      "summary": "HN story type: story HN points: 363 HN comments: 140 HN top comments: tech_enthoosias: Now that I don’t want to touch Claude with a 10ft pole, and Google could end up banning my account (yes I’ve seen it’s gotten better), what are the solid options left? Is OAI really the best nowadays? All the guardrails are making open source models very enticing but paying API prices for DSV4.1 is still not a good value proposition in my experience. Anyone have good recommendations? r_lee: > view beacon received plaintext private conversation titles (including a personal health query) I just don't see how on earth anyone could defend this? this isn't because Anthropic is under some smear campaign, only now are people looking into the shit they're doing. I really wonder what the Claude Code binary has in it, as that has to run even if you use pi via it etc. jacquesm: From his Twitter post: I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (s-cdn.anthropic.com). My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and *the plaintext titles of...",
+      "fetched_at": "2026-12-31T11:40:58.425525+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51130170",
+      "hn_story_type": "story",
+      "hn_points": "363",
+      "hn_comments_count": "140",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51130170",
+      "hn_item_text": "",
+      "hn_comment_preview": "tech_enthoosias: Now that I don’t want to touch Claude with a 10ft pole, and Google could end up banning my account (yes I’ve seen it’s gotten better), what are the solid options left? Is OAI really the best nowadays? All the guardrails are making open source models very enticing but paying API prices for DSV4.1 is still not a good value proposition in my experience. Anyone have good recommendations?\nr_lee: > view beacon received plaintext private conversation titles (including a personal health query) I just don't see how on earth anyone could defend this? this isn't because Anthropic is under some smear campaign, only now are people looking into the shit they're doing. I really wonder what the Claude Code binary has in it, as that has to run even if you use pi via it etc.\njacquesm: From his Twitter post: I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (s-cdn.anthropic.com). My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and *the plain...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "54",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=30,practical_tech=30,tools_agents=23,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 30,
+        "tools_agents": 23,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 30,
+          "strong_hits": [
+            "open source",
+            "cache",
+            "api"
+          ],
+          "support_hits": [
+            "query"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 23,
+          "strong_hits": [
+            "claude code",
+            "ide"
+          ],
+          "support_hits": [
+            "local"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": [
+            "github.com"
+          ]
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "cache",
+        "api",
+        "query",
+        "local + run",
+        "github.com"
+      ],
+      "detail_slug": "d476e517de855cfff953172773f3db3e916d7281",
+      "is_english_source": true,
+      "sent_at": "2026-12-31T11:41:42.731196+00:00"
+    },
+    {
+      "id": "ab2028aa82f4e86477f139181bcd6aa32ae6cee4",
+      "title_hash": "3a39f2128b6e2880936bb956542da93fc6517f45",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "link": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
+      "published_at": "2026-12-29T10:29:59+00:00",
+      "summary": "HN story type: story HN points: 15 HN comments: 3 HN top comments: foobarbecue: So that's what Angine de Poutrine are trying to tell us! MonkeyClub: > hold a ruler of any length up to the sky, and if there’s a galaxy at one end, this increases the chance of a galaxy also lying at the other end. I must be really missing something here, because this just sounds like an inversion of the first Euclidean axiom. To me, it reads like “if there’s something somewhere, then there’s something else somewhere else”. I doubt it’s the fundamental contribution of this researc... classified: I don't believe you can find the origin of time from within time, or the origin of space from within space, assuming either exists. I would love to be proven wrong, though.",
+      "fetched_at": "2026-12-31T11:40:58.425525+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51101657",
+      "hn_story_type": "story",
+      "hn_points": "15",
+      "hn_comments_count": "3",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51101657",
+      "hn_item_text": "",
+      "hn_comment_preview": "foobarbecue: So that's what Angine de Poutrine are trying to tell us!\nMonkeyClub: > hold a ruler of any length up to the sky, and if there’s a galaxy at one end, this increases the chance of a galaxy also lying at the other end. I must be really missing something here, because this just sounds like an inversion of the first Euclidean axiom. To me, it reads like “if there’s something somewhere, then there’s something else somewhere else”. I doubt it’s the fundamental contribution of this researc...\nclassified: I don't believe you can find the origin of time from within time, or the origin of space from within space, assuming either exists. I would love to be proven wrong, though.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=4,tools_agents=12,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 12,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "cli"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "cli"
+      ],
+      "detail_slug": "ab2028aa82f4e86477f139181bcd6aa32ae6cee4",
+      "is_english_source": true,
+      "sent_at": "2026-12-31T11:41:42.731196+00:00"
+    },
+    {
       "id": "9122f9800e42dcd3249536db655e7c2002f8f778",
       "title_hash": "e0d289ac17e46943f5e23c7fd5c6e88988056e67",
       "source": "GeekNews",
@@ -165612,540 +166135,6 @@
       "detail_slug": "03ba8c6e341a9fb71f376783400dfc5af46a3671",
       "is_english_source": false,
       "sent_at": "2026-11-04T01:27:50.791172+00:00"
-    },
-    {
-      "id": "5381d4221dfe2c44a51c5f51bafa3c0b0d2f288e",
-      "title_hash": "c6922d7d34b54210871685a2b80e2a1fec0821ad",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "We're Training a Figma-Fluent Editing Model",
-      "link": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
-      "published_at": "2026-11-01T04:05:23+00:00",
-      "summary": "HN story type: story HN points: 69 HN comments: 35 HN top comments: priyadarshy: I've completely replaced my Figma usage by just keeping a `/design/{project}` route where each one mimics a Figma document and I just have the agent build out things in html/css/react/etc I find it a huge distraction to ever draw anything in Figma now jjcm: Ex-Figma. For context, this blog was released the same day Canva made their announcement for Brush, which looks to be further along in this area: https://www.canva.com/newsroom/news/canva-brush/ I'm glad Figma is pushing in this area. I do think that Figma has one of the best UI datasets out there in the world, and for the most part they've been sitting on it letting it get unused. Excited to see where they take t... miguel-muniz: I've used various combinations of Codex, Claude Code, GitHub Copilot, Figma's MCP, Figma Agent, Pen.dev, and Paper.design for product design. I have previous experience with front-end dev so I'm more technical than the average product designer. In my experience, Figma Agent and Figma's MCP leave something to be desired. I'm sure Figma Agent is useful for people who haven't used Claude Code or similar before, but i...",
-      "fetched_at": "2026-11-04T01:23:21.430656+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50322603",
-      "hn_story_type": "story",
-      "hn_points": "69",
-      "hn_comments_count": "35",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50322603",
-      "hn_item_text": "",
-      "hn_comment_preview": "priyadarshy: I've completely replaced my Figma usage by just keeping a `/design/{project}` route where each one mimics a Figma document and I just have the agent build out things in html/css/react/etc I find it a huge distraction to ever draw anything in Figma now\njjcm: Ex-Figma. For context, this blog was released the same day Canva made their announcement for Brush, which looks to be further along in this area: https://www.canva.com/newsroom/news/canva-brush/ I'm glad Figma is pushing in this area. I do think that Figma has one of the best UI datasets out there in the world, and for the most part they've been sitting on it letting it get unused. Excited to see where they take t...\nmiguel-muniz: I've used various combinations of Codex, Claude Code, GitHub Copilot, Figma's MCP, Figma Agent, Pen.dev, and Paper.design for product design. I have previous experience with front-end dev so I'm more technical than the average product designer. In my experience, Figma Agent and Figma's MCP leave something to be desired. I'm sure Figma Agent is useful for people who haven't used Claude Code or similar before, but i...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=30,practical_tech=9,tools_agents=30,strategy_insight=2,industry_business=1",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 30,
-        "strategy_insight": 2,
-        "industry_business": 1
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "rag"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 30,
-          "strong_hits": [
-            "claude code",
-            "copilot",
-            "codex",
-            "mcp"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 1,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "mcp"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "copilot",
-        "codex",
-        "mcp",
-        "agent",
-        "claude + code"
-      ],
-      "detail_slug": "5381d4221dfe2c44a51c5f51bafa3c0b0d2f288e",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T01:27:50.791172+00:00"
-    },
-    {
-      "id": "f3290c205d41153f88aed952d29fd7cb79df475e",
-      "title_hash": "ce0382e64b0e91080e3b70cf8683f82f708204fd",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The Internals of PostgreSQL",
-      "link": "https://www.interdb.jp/pg/index.html",
-      "published_at": "2026-11-03T21:51:06+00:00",
-      "summary": "HN story type: story HN points: 91 HN comments: 2 HN top comments: gopalv: The latest Jepsen report on particledb triggered a new found interest in the SSI implementation in postgres. If you are just skimming this doc, The HoT update path is the section I would jump to. Understand HoT and then read the zHeap implementation notes (also of TOAST) puts a good mental model of what postgres does and what it doesn't do.",
-      "fetched_at": "2026-11-04T01:23:21.430656+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50358702",
-      "hn_story_type": "story",
-      "hn_points": "91",
-      "hn_comments_count": "2",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50358702",
-      "hn_item_text": "",
-      "hn_comment_preview": "gopalv: The latest Jepsen report on particledb triggered a new found interest in the SSI implementation in postgres. If you are just skimming this doc, The HoT update path is the section I would jump to. Understand HoT and then read the zHeap implementation notes (also of TOAST) puts a good mental model of what postgres does and what it doesn't do.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "45",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=21,practical_tech=21,tools_agents=2,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 21,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 21,
-          "strong_hits": [
-            "postgres",
-            "index",
-            "sql"
-          ],
-          "support_hits": [
-            "implementation"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "postgres",
-        "index",
-        "sql",
-        "implementation"
-      ],
-      "detail_slug": "f3290c205d41153f88aed952d29fd7cb79df475e",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T01:27:50.791172+00:00"
-    },
-    {
-      "id": "bfdb2c34586fae64084edaf0f1c5613c9a1c3fc1",
-      "title_hash": "10341805796ecbddfbcf81fdf3dcf69bed129719",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
-      "link": "https://github.com/finic-ai/kairos",
-      "published_at": "2026-11-03T21:16:48+00:00",
-      "summary": "HN story type: story HN points: 54 HN comments: 7 HN post text: Hey HN, Ayan here from Finic. We’re launching Kairos, an open source alternative to Sift, Sardine, and other real-time fraud decisioning platforms. Kairos addresses two of the biggest problems facing traditional decisioning tools: a lack of labeled data to train on and dealing with fraudsters that are constantly changing their tactics. 1. Traditional fraud solutions use ML models such as XGBoost to detect fraud, but these models are dependent on quality labeled data which many businesses do not have. We address this by using “System One” decision models in additional to traditional models such as XGBoost and logistic regression. This allows you to incorporate plain language questions such as “Is this a throwaway email” into your decisioning, bypassing the need for large amounts of labeled data. This also allows you to capture aspects of fraud that are more unstructured, which is something that XGBoost models struggle with. 2. Fraud teams are facing off with live players that are constantly changing their behavior to bypass the detection logic they have in place. You can train a detection model or define a ruleset once, but it will become obsolete in a matter of weeks as fraudste... HN top comments: tensegrist: this is a new one https://news.ycombinator.com/item?id=49610571 edude03: Not something I need but super cool that this is both open source and shows the realtime flow. Messier43: There's a meta linux distribution with that name already :( https://kairos.io/",
-      "fetched_at": "2026-11-04T01:23:21.430656+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50358314",
-      "hn_story_type": "story",
-      "hn_points": "54",
-      "hn_comments_count": "7",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50358314",
-      "hn_item_text": "Hey HN, Ayan here from Finic. We’re launching Kairos, an open source alternative to Sift, Sardine, and other real-time fraud decisioning platforms. Kairos addresses two of the biggest problems facing traditional decisioning tools: a lack of labeled data to train on and dealing with fraudsters that are constantly changing their tactics. 1. Traditional fraud solutions use ML models such as XGBoost to detect fraud, but these models are dependent on quality labeled data which many businesses do not have. We address this by using “System One” decision models in additional to traditional models such as XGBoost and logistic regression. This allows you to incorporate plain language questions such as “Is this a throwaway email” into your decisioning, bypassing the need for large amounts of labeled data. This also allows you to capture aspects of fraud that are more unstructured, which is something that XGBoost models struggle with. 2. Fraud teams are facing off with live players that are constantly changing their behavior to bypass the detection logic they have in place. You can train a detection model or define a ruleset once, but it will become obsolete in a matter of weeks as fraudste...",
-      "hn_comment_preview": "tensegrist: this is a new one https://news.ycombinator.com/item?id=49610571\nedude03: Not something I need but super cool that this is both open source and shows the realtime flow.\nMessier43: There's a meta linux distribution with that name already :( https://kairos.io/",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "41",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=17,practical_tech=17,tools_agents=7,strategy_insight=7,industry_business=14",
-      "slot_scores": {
-        "practical_tech": 17,
-        "tools_agents": 7,
-        "strategy_insight": 7,
-        "industry_business": 14
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 17,
-          "strong_hits": [
-            "open source",
-            "show hn"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": [
-            "github.com"
-          ]
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "decision"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 14,
-          "strong_hits": [
-            "launch",
-            "deal"
-          ],
-          "support_hits": [
-            "business",
-            "platform"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "show hn",
-        "github.com"
-      ],
-      "detail_slug": "bfdb2c34586fae64084edaf0f1c5613c9a1c3fc1",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T01:27:50.791172+00:00"
-    },
-    {
-      "id": "7f826783800574900acb2fc367c6524d1deeb837",
-      "title_hash": "4c6176dc20cc8734821f3e048b2e86654153a366",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-      "link": "https://arxiv.org/abs/2605.29713",
-      "published_at": "2026-11-03T21:40:53+00:00",
-      "summary": "HN story type: story HN points: 220 HN comments: 34 HN top comments: prideout: My favorite little book is François Fleuret's: The Little Book of Deep Learning https://fleuret.org/francois/lbdl.html hasteg: Another book which I would highly recommend for learning the math (or at least getting a very good idea of how it works) behind machine learning/transformers is \"Why Machines Learn: The Elegant Math Behind Modern AI\" by Anil Ananthaswamy. I read it this past year and I found it was extremely good at pacing and building up intuition to the \"how and why\" of most important math concepts and discoveries in ML that hav... StilesCrisis: The very first formula in the text, explicitly described as \"as simple as possible,\" names its variable ê1 with no explanation given. I think this paper needs another pass.",
-      "fetched_at": "2026-11-04T01:23:21.430656+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50358582",
-      "hn_story_type": "story",
-      "hn_points": "220",
-      "hn_comments_count": "34",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50358582",
-      "hn_item_text": "",
-      "hn_comment_preview": "prideout: My favorite little book is François Fleuret's: The Little Book of Deep Learning https://fleuret.org/francois/lbdl.html\nhasteg: Another book which I would highly recommend for learning the math (or at least getting a very good idea of how it works) behind machine learning/transformers is \"Why Machines Learn: The Elegant Math Behind Modern AI\" by Anil Ananthaswamy. I read it this past year and I found it was extremely good at pacing and building up intuition to the \"how and why\" of most important math concepts and discoveries in ML that hav...\nStilesCrisis: The very first formula in the text, explicitly described as \"as simple as possible,\" names its variable ê1 with no explanation given. I think this paper needs another pass.",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "33",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=9,practical_tech=4,tools_agents=7,strategy_insight=9,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 7,
-        "strategy_insight": 9,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 9,
-          "strong_hits": [
-            "learning"
-          ],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "learning",
-        "why"
-      ],
-      "detail_slug": "7f826783800574900acb2fc367c6524d1deeb837",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T01:27:50.791172+00:00"
-    },
-    {
-      "id": "70d658ebaac0bb504761c449aeed10482c4023d5",
-      "title_hash": "e9edc5d85adf28c96eb057b26275f997d92420fd",
-      "source": "GeekNews",
-      "title": "Postman, AI 플러그인을 몰래 자동 설치하고 모든 API 데이터 공유 시도",
-      "link": "https://news.hada.io/topic?id=36538&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-03T18:38:04+00:00",
-      "summary": "macOS의 Postman 12.33.4 실행 뒤 Codex와 Claude Code에 사용자 범위 플러그인이 자동 설치됐다는 신고가 접수됨. 첨부 로그에는 auto-existing-upgrade 경로의 설치 성공이 기록돼 있음 Codex의 시작 훅 은 명시적인 Postman 요청뿐 아니라 일반적인 API 설계, 구현, 테스트 등의 작업에서도 postman:api-engineer 스킬을 먼저 불러오도록 지시함 설치 프로그램에는 자신이 설치한 훅의 해시를 가져와 신뢰 설정에 등록하는 코드 가 있음. 다만 로컬 신뢰 기록만으로 해당 기록을 누가 생성했는지는 입증되지 않음 원격 MCP 연결 도 활성화 …",
-      "fetched_at": "2026-11-03T21:14:38.334994+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "70",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=25,practical_tech=7,tools_agents=25,strategy_insight=8,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 25,
-        "strategy_insight": 8,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "claude code",
-            "codex",
-            "mcp"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "신뢰"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "mcp"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "codex",
-        "mcp",
-        "claude + code"
-      ],
-      "detail_slug": "70d658ebaac0bb504761c449aeed10482c4023d5",
-      "is_english_source": false,
-      "sent_at": "2026-11-03T21:16:51.945001+00:00"
-    },
-    {
-      "id": "2d416cdf3b776ef686adbc9db51b56820e322142",
-      "title_hash": "700a71cb1614bab4d6cfc41707f9da8d4c076cf8",
-      "source": "GeekNews",
-      "title": "Kalshi와 공동창업자들, 유타주 도박법 위반 혐의로 중범죄 기소",
-      "link": "https://news.hada.io/topic?id=36541&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-03T18:47:05+00:00",
-      "summary": "유타주가 예측시장 Kalshi와 공동창업자 2명 을 각각 중범죄 13건과 경범죄 1건으로 기소함. 혐의는 플랫폼에서 제공한 스포츠 베팅에 근거함 트럼프 행정부의 상품선물거래위원회(CFTC) 는 유타주의 도박금지법 집행을 막기 위해 소송을 제기함. 유타주는 CFTC가 예측시장 규제를 놓고 소송을 건 10번째 주임 핵심 쟁점은 예측시장의 이벤트 계약이 스왑에 해당하는지 , 연방 CFTC의 스왑 관할권이 주정부의 도박법 적용을 배제하는지임 유타주는 이미 Kalshi와의 연방법원 소송에서 승소했으며, Kalshi는 항소 중 법 집행을 막는 가처분 도 …",
-      "fetched_at": "2026-11-03T21:14:38.334994+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "57",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=12,practical_tech=-12,tools_agents=-4,strategy_insight=3,industry_business=12",
-      "slot_scores": {
-        "practical_tech": -12,
-        "tools_agents": -4,
-        "strategy_insight": 3,
-        "industry_business": 12
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": -12,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "주가",
-            "소송",
-            "규제"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "소송",
-            "규제"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 12,
-          "strong_hits": [
-            "규제",
-            "소송"
-          ],
-          "support_hits": [
-            "시장"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "규제",
-        "소송",
-        "시장"
-      ],
-      "detail_slug": "2d416cdf3b776ef686adbc9db51b56820e322142",
-      "is_english_source": false,
-      "sent_at": "2026-11-03T21:16:51.945001+00:00"
     }
   ],
   "topic_digests": {
