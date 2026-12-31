@@ -1,6 +1,589 @@
 {
   "items": [
     {
+      "id": "9ee610f4a91297e9bcaa3c42631a05587e1db10b",
+      "title_hash": "909c450c7d1ad2a7f5fe23a7936b21032bde8577",
+      "source": "GeekNews",
+      "title": "GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기",
+      "link": "https://news.hada.io/topic?id=40046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-31T01:01:49+00:00",
+      "summary": "양자내성 SSH 키를 아직 만들 수 없다면 P-384를 우선 고려 하고, 사용 중인 도구가 P-384를 지원하지 않으면 RSA-4096을 대안으로 쓸 수 있음 GitHub의 SSH 키 생성 가이드 도 2026년 12월 9일 기준 같은 순서로 권장함 ssh-add -L 로 SSH 에이전트에 등록된 키 유형을 확인하고 ssh -Q key 로 ML-DSA 지원 여부를 점검할 수 있음 GitHub는 P-384를 지원했지만 1Password에서 P-384 키를 가져올 수 없어 RSA-4096을 선택함 IdentitiesOnly 설정으로 새 키만 사용해 GitHub 인증과 Git 작업을 확인한 뒤 기존 키를 제거함 양자내성 암호로 전 …",
+      "fetched_at": "2026-12-31T03:32:59.851527+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "59",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=14,practical_tech=0,tools_agents=14,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 14,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "에이전트",
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "에이전트",
+        "ide"
+      ],
+      "detail_slug": "9ee610f4a91297e9bcaa3c42631a05587e1db10b",
+      "is_english_source": false,
+      "sent_at": "2026-12-31T03:33:45.702567+00:00"
+    },
+    {
+      "id": "a4a8d46218908da594c1f76af787fba996558265",
+      "title_hash": "9202b68fc572d7ce6bfb5fd0371f2a2af66e5918",
+      "source": "GeekNews",
+      "title": "GitHub을 떠납니다, 회사 일은 빼고요",
+      "link": "https://news.hada.io/topic?id=40042&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-31T00:07:05+00:00",
+      "summary": "2027년 1월 1일부터 GitHub은 업무에만 쓰고 개인 작업은 Tangled 로 옮길 예정 수년간 업무에 GitHub을 써 본 경험에 비춰 보면 코드 리뷰와 이슈 관리 등 핵심 기능 은 잘해야 제자리걸음이라는 판단 저장소부터 CI/CD와 릴리스까지 한곳에 모여 있어 장애 한 번에 개발 전반이 멈출 수 있음 대규모 코드 변경 내역을 보는 데 지나치게 오래 걸리고, 강제 푸시를 하면 기존 리뷰 댓글과 코드의 연결이 끊겨 리베이스 대신 병합 커밋을 쓰게 됨 개인 개발자와 오픈소스 재단, 기업의 요구가 서로 달라 GitHub Projects처럼 개인에게는 불필 …",
+      "fetched_at": "2026-12-31T03:32:59.851527+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "58",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=13,practical_tech=2,tools_agents=4,strategy_insight=13,industry_business=-2",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 4,
+        "strategy_insight": 13,
+        "industry_business": -2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 13,
+          "strong_hits": [
+            "코드 리뷰",
+            "판단"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -2,
+          "strong_hits": [],
+          "support_hits": [
+            "기업"
+          ],
+          "negative_hits": [
+            "코드 리뷰"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "코드 리뷰",
+        "판단"
+      ],
+      "detail_slug": "a4a8d46218908da594c1f76af787fba996558265",
+      "is_english_source": false,
+      "sent_at": "2026-12-31T03:33:45.702567+00:00"
+    },
+    {
+      "id": "e5d5b88178a654e55506cb92435c3bccac912bdb",
+      "title_hash": "0532d3d6ac420d4f52d2ba0cc3ddce2cdad50388",
+      "source": "GeekNews",
+      "title": "Gleam v1.20.0 - v0 패키지 배포는 차단하고 SemVer 위반은 경고",
+      "link": "https://news.hada.io/topic?id=40041&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2026-12-31T00:04:05+00:00",
+      "summary": "Gleam v1.20.0 부터 gleam publish 로 Hex 패키지 저장소에 v1 이상인 패키지만 배포 할 수 있음 gleam publish 가 공개 API를 이전 버전과 비교해 변경 내용과 버전 번호가 맞지 않으면 경고 하고 적절한 버전을 제안함 프로토타입과 실험용 코드는 v1로 올려 배포하는 대신, 실제 사용 준비가 끝날 때까지 Git 의존성으로 공유 하도록 권장 Erlang 디버거 edb 를 지원해 Gleam 소스 코드에 중단점을 설정하고 디버깅할 수 있음 새 gleam audit 명령으로 보안 권고가 있거나 사용 중단으로 표시된 의존성 버전을 CI에서도 감지할 수 있음 v0 패 …",
+      "fetched_at": "2026-12-31T03:32:59.851527+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "52",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 7,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 7,
+          "strong_hits": [
+            "api"
+          ],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "api",
+        "코드"
+      ],
+      "detail_slug": "e5d5b88178a654e55506cb92435c3bccac912bdb",
+      "is_english_source": false,
+      "sent_at": "2026-12-31T03:33:45.702567+00:00"
+    },
+    {
+      "id": "1730813453e5b34b15dfebceec95445db40cc4aa",
+      "title_hash": "5578e3f0d2e0016255c6edb7a9f5c18256ce8f1f",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Why I love Julia",
+      "link": "https://blog.ofdisorder.de/blogs/006.html",
+      "published_at": "2026-12-30T09:22:20+00:00",
+      "summary": "HN story type: story HN points: 73 HN comments: 26 HN top comments: polalavik: Got into it recently for juliac because I’m building cross platform binaries. It’s nice to have high level implementation and analysis, notebooks, and then if I architect it right I can compile it down plopping in as a compiled library of the same algorithms stn8188: I'm no skilled programmer, but I absolutely love Julia. My EE background gave me Matlab and C/C++, but during my grad school work on neural networks I discovered Julia and never looked back. It's so much less verbose than the Python ML frameworks and the built in GPU support was great. Very fast and easy to use (even in the Pre-AI era). Now as a result of that experience, I reach for Julia whenever I possibly can. hatmatrix: The use of Julia in place of awk was a bit of a stretch but otherwise nice summary of its advantages for HPC. Use of \"end\" in place of curly brace spam is an aesthetic choice (but a little computational as parsers have to do more work) and the difference with CPP, aside from the indexing, will largely disappear as you try to squeeze more performance. As you try to make those gains, you have to preallocate and muta...",
+      "fetched_at": "2026-12-31T03:32:59.851527+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51116563",
+      "hn_story_type": "story",
+      "hn_points": "73",
+      "hn_comments_count": "26",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51116563",
+      "hn_item_text": "",
+      "hn_comment_preview": "polalavik: Got into it recently for juliac because I’m building cross platform binaries. It’s nice to have high level implementation and analysis, notebooks, and then if I architect it right I can compile it down plopping in as a compiled library of the same algorithms\nstn8188: I'm no skilled programmer, but I absolutely love Julia. My EE background gave me Matlab and C/C++, but during my grad school work on neural networks I discovered Julia and never looked back. It's so much less verbose than the Python ML frameworks and the built in GPU support was great. Very fast and easy to use (even in the Pre-AI era). Now as a result of that experience, I reach for Julia whenever I possibly can.\nhatmatrix: The use of Julia in place of awk was a bit of a stretch but otherwise nice summary of its advantages for HPC. Use of \"end\" in place of curly brace spam is an aesthetic choice (but a little computational as parsers have to do more work) and the difference with CPP, aside from the indexing, will largely disappear as you try to squeeze more performance. As you try to make those gains, you have to preallocate and muta...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "47",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=23,practical_tech=23,tools_agents=7,strategy_insight=4,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 23,
+        "tools_agents": 7,
+        "strategy_insight": 4,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 23,
+          "strong_hits": [
+            "performance",
+            "framework",
+            "index"
+          ],
+          "support_hits": [
+            "implementation",
+            "library"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "performance",
+        "framework",
+        "index",
+        "implementation",
+        "library"
+      ],
+      "detail_slug": "1730813453e5b34b15dfebceec95445db40cc4aa",
+      "is_english_source": true,
+      "sent_at": "2026-12-31T03:33:45.702567+00:00"
+    },
+    {
+      "id": "62d063fbe710fd66e730a0981f48893862d6ca67",
+      "title_hash": "c406d05667a282884c6d9d169761f28ad7bdd765",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "published_at": "2026-12-30T22:37:27+00:00",
+      "summary": "HN story type: story HN points: 50 HN comments: 34 HN top comments: t1234s: I had the pleasure of using NT4 as my daily-driver in the 90's. One of Microsoft's greatest hits. CursedSilicon: \"I had an AI code the necessary firmware and software for this. Yeah yeah, I know, just get over it\" Have to admit I lost interest there. But I appreciate them being up-front and transparent about it pinknews: This is really cool to see! Thanks for sharing. I recently grabbed an allegedly broken PlayStation for dirt cheap; was just a corroded disc drive ribbon cable. I had similar ideas to you I think: getting some strange OS running on the PS2. Initially I thought of IRIX given it's a MIPS CPU, but the endianness is an issue. Either Gemini or Claude suggested Windows NT which I considered. In the end I've been having t...",
+      "fetched_at": "2026-12-31T03:32:59.851527+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51125610",
+      "hn_story_type": "story",
+      "hn_points": "50",
+      "hn_comments_count": "34",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51125610",
+      "hn_item_text": "",
+      "hn_comment_preview": "t1234s: I had the pleasure of using NT4 as my daily-driver in the 90's. One of Microsoft's greatest hits.\nCursedSilicon: \"I had an AI code the necessary firmware and software for this. Yeah yeah, I know, just get over it\" Have to admit I lost interest there. But I appreciate them being up-front and transparent about it\npinknews: This is really cool to see! Thanks for sharing. I recently grabbed an allegedly broken PlayStation for dirt cheap; was just a corroded disc drive ribbon cable. I had similar ideas to you I think: getting some strange OS running on the PS2. Initially I thought of IRIX given it's a MIPS CPU, but the endianness is an issue. Either Gemini or Claude suggested Windows NT which I considered. In the end I've been having t...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "37",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=13,practical_tech=4,tools_agents=13,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 13,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 13,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "claude + code"
+      ],
+      "detail_slug": "62d063fbe710fd66e730a0981f48893862d6ca67",
+      "is_english_source": true,
+      "sent_at": "2026-12-31T03:33:45.702567+00:00"
+    },
+    {
+      "id": "4db790cbbcd15809a544ac499d6eb14d873bfcef",
+      "title_hash": "92bc38cf18b3335f633d3c5602ddef801b9be048",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Oooops they did it again [video]",
+      "link": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "published_at": "2026-12-30T00:04:58+00:00",
+      "summary": "HN story type: story HN points: 69 HN comments: 28 HN top comments: NikxDa: The talk is really interesting but the way its presented seems very lazy. It's clearly a Claude script just being read out with little intonation. We even have \"not x, not y, but z\" twice, and \"load-bearing\" as a bonus, within the first 5 minutes. I find it really hard to listen to. I really wish we could go back to communicating as humans. Especially in talks, where I always really value the personal perspectives... ZoneZealot: Martha did a good job investigating. But her talk's script is clearly LLM generated, I just couldn't stop thinking about how poorly it's written. Same goes for most slide text. embedding-shape: I spent like a whole of 3 minutes figuring out the best title for this talk, only to be redirected here where the very non-informative title from the talk itself is being repeated, as guidelines asks, to be fair. Anyway, in hope of not loosing these 3 minutes forever, here is the more descriptive title I came up with: > Hacker dressed as Pink Power Ranger wiped a site selling spycam videos of women",
+      "fetched_at": "2026-12-31T03:32:59.851527+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51112272",
+      "hn_story_type": "story",
+      "hn_points": "69",
+      "hn_comments_count": "28",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51112272",
+      "hn_item_text": "",
+      "hn_comment_preview": "NikxDa: The talk is really interesting but the way its presented seems very lazy. It's clearly a Claude script just being read out with little intonation. We even have \"not x, not y, but z\" twice, and \"load-bearing\" as a bonus, within the first 5 minutes. I find it really hard to listen to. I really wish we could go back to communicating as humans. Especially in talks, where I always really value the personal perspectives...\nZoneZealot: Martha did a good job investigating. But her talk's script is clearly LLM generated, I just couldn't stop thinking about how poorly it's written. Same goes for most slide text.\nembedding-shape: I spent like a whole of 3 minutes figuring out the best title for this talk, only to be redirected here where the very non-informative title from the talk itself is being repeated, as guidelines asks, to be fair. Anyway, in hope of not loosing these 3 minutes forever, here is the more descriptive title I came up with: > Hacker dressed as Pink Power Ranger wiped a site selling spycam videos of women",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "36",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=11,tools_agents=12,strategy_insight=4,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 11,
+        "tools_agents": 12,
+        "strategy_insight": 4,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 11,
+          "strong_hits": [
+            "embedding"
+          ],
+          "support_hits": [
+            "guide"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "perspective"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "ide",
+        "llm"
+      ],
+      "detail_slug": "4db790cbbcd15809a544ac499d6eb14d873bfcef",
+      "is_english_source": true,
+      "sent_at": "2026-12-31T03:33:45.702567+00:00"
+    },
+    {
+      "id": "71ec736078299ba8f3cb282315398fcc482f6c0e",
+      "title_hash": "47ed474b54f7686466f55e5a35467b391137cfe4",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "RSS is the modern web at a more sensible pace",
+      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "published_at": "2026-12-30T20:12:23+00:00",
+      "summary": "HN story type: story HN points: 348 HN comments: 134 HN top comments: RajT88: > I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race. Facebook, MySpace back around ~2005 were actually pretty good. The biggest problem is the engagement algorithms, and general design which prioritizes any engagement over actually staying in tou... abe_m: The that seems to always be overlooked in the \"replace walled gardens with open internet\" is that a lot of people want control over who sees their posts, comments, and responses. The big social media sites (or the Meta ones anyway) give that seamlessly, while trying to publish on the open internet doesn't have an equivalent system. Until you can have a seamless, yet restricted way to share with people you want to... nntwozz: Any information with a signal to noise ratio needs a filter to make sense. That's RSS. On a tangent I use feedrinse to filter out posts I'm not interested in (e.g. Macrumors ad posts) but NetNewsWire is working on content-based filtering. A filter for the filter, can't wait :)",
+      "fetched_at": "2026-12-31T03:32:59.851527+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51123718",
+      "hn_story_type": "story",
+      "hn_points": "348",
+      "hn_comments_count": "134",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51123718",
+      "hn_item_text": "",
+      "hn_comment_preview": "RajT88: > I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race. Facebook, MySpace back around ~2005 were actually pretty good. The biggest problem is the engagement algorithms, and general design which prioritizes any engagement over actually staying in tou...\nabe_m: The that seems to always be overlooked in the \"replace walled gardens with open internet\" is that a lot of people want control over who sees their posts, comments, and responses. The big social media sites (or the Meta ones anyway) give that seamlessly, while trying to publish on the open internet doesn't have an equivalent system. Until you can have a seamless, yet restricted way to share with people you want to...\nnntwozz: Any information with a signal to noise ratio needs a filter to make sense. That's RSS. On a tangent I use feedrinse to filter out posts I'm not interested in (e.g. Macrumors ad posts) but NetNewsWire is working on content-based filtering. A filter for the filter, can't wait :)",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "44",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=20,practical_tech=4,tools_agents=7,strategy_insight=20,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 7,
+        "strategy_insight": 20,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 20,
+          "strong_hits": [
+            "signal",
+            "noise"
+          ],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "signal + noise"
+          ],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "signal",
+        "noise",
+        "why",
+        "signal + noise"
+      ],
+      "detail_slug": "71ec736078299ba8f3cb282315398fcc482f6c0e",
+      "is_english_source": true,
+      "sent_at": "2026-12-31T03:33:45.702567+00:00"
+    },
+    {
       "id": "42544b8e783b238783061aa53cb0c73b1ccf276c",
       "title_hash": "b5b65673c5bf78db7e1bf4794f0d31bf80b7c2a2",
       "source": "GeekNews",
@@ -165621,574 +166204,6 @@
       "detail_slug": "35db8dabd3fb598910be9bdc42363881b6edc12f",
       "is_english_source": false,
       "sent_at": "2026-11-03T17:08:10.644495+00:00"
-    },
-    {
-      "id": "a3d5708b8c465c14022f4c02b1d35aed2246a6d6",
-      "title_hash": "e28f95c6ff5cddc59b681b108ff080ca6f7a327e",
-      "source": "GeekNews",
-      "title": "AI 시대, 자아를 내려놓는 수학",
-      "link": "https://news.hada.io/topic?id=36524&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-03T12:33:42+00:00",
-      "summary": "수학의 가치를 개인의 성과나 능력 증명 이 아니라 진리의 이해 에 둔다면, AI의 발견이 인간의 탐구 목적을 위협할 필요는 없음 플라톤주의 관점 에서는 수학적 진리가 인간과 독립적으로 존재하며, 새로운 언어와 이론을 만드는 창의성은 그 진리를 발견하는 수단이 됨 올바른 추론과 의미의 이해 는 다름. 더 긴 추론을 수행하는 능력만으로는 무엇을 탐구할 가치가 있는지, 왜 그것을 알아야 하는지 결정할 수 없음 논문, 인용, 수상 같은 성과 지표 로 지적 활동의 가치를 규정하면 AI에 대한 대체 불안이 자연스러워짐. 창의성이나 직관 …",
-      "fetched_at": "2026-11-03T17:05:53.617568+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=5,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 5,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 5,
-          "strong_hits": [],
-          "support_hits": [
-            "관점"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "관점"
-      ],
-      "detail_slug": "a3d5708b8c465c14022f4c02b1d35aed2246a6d6",
-      "is_english_source": false,
-      "sent_at": "2026-11-03T17:08:10.644495+00:00"
-    },
-    {
-      "id": "d9273e39e31ae5b834389da0013468fbd6fde384",
-      "title_hash": "5b7dfe3ec8f49bc31b11fda94d52634c082d9e88",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
-      "link": "https://news.ycombinator.com/item?id=50352757",
-      "published_at": "2026-11-03T14:53:41+00:00",
-      "summary": "HN story type: story HN points: 90 HN comments: 31 HN post text: My company is pretty paranoid about leaking IP to the frontier labs through prompts, so we've all been diligent about disabling data sharing in Codex/Claude Code/etc. But yesterday my coworkers and I noticed that the setting had been silently reenabled in Codex. None of us knowingly opted back in. You can check your settings here: https://chatgpt.com/settings/data-controls. Look for \"Improve the model for everyone\". Curious if this is an isolated issue or something more widespread. EDIT: looks like this has been noted before https://news.ycombinator.com/item?id=49643556 EDIT: apparently you can also turn off data sharing here: https://privacy.openai.com/policies?modal=take-control HN top comments: monster_truck: If your company actually cared about this they would be running their own inference instead of leaving fate to a couple of checkboxes. 1239715: Disabling \"improve the model\" is one thing. Even if you disable that, they could maliciously comply and just store all conversations in a database to be searched like web searches that all modern models rely on. Then the model would not be improved (not trained on the data), but they would still use your IP. Given that it is impossible to really delete emails from providers, I would have little hope even with a ze... apt-apt-apt-apt: Or my other favorite move, the quiet new little guy in settings. E.g. \"Allow ABC to transmit, log, and track your every move? ON\" Hey, when did this little guy get here!",
-      "fetched_at": "2026-11-03T17:05:53.617568+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50352757",
-      "hn_story_type": "story",
-      "hn_points": "90",
-      "hn_comments_count": "31",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50352757",
-      "hn_item_text": "My company is pretty paranoid about leaking IP to the frontier labs through prompts, so we've all been diligent about disabling data sharing in Codex/Claude Code/etc. But yesterday my coworkers and I noticed that the setting had been silently reenabled in Codex. None of us knowingly opted back in. You can check your settings here: https://chatgpt.com/settings/data-controls. Look for \"Improve the model for everyone\". Curious if this is an isolated issue or something more widespread. EDIT: looks like this has been noted before https://news.ycombinator.com/item?id=49643556 EDIT: apparently you can also turn off data sharing here: https://privacy.openai.com/policies?modal=take-control",
-      "hn_comment_preview": "monster_truck: If your company actually cared about this they would be running their own inference instead of leaving fate to a couple of checkboxes.\n1239715: Disabling \"improve the model\" is one thing. Even if you disable that, they could maliciously comply and just store all conversations in a database to be searched like web searches that all modern models rely on. Then the model would not be improved (not trained on the data), but they would still use your IP. Given that it is impossible to really delete emails from providers, I would have little hope even with a ze...\napt-apt-apt-apt: Or my other favorite move, the quiet new little guy in settings. E.g. \"Allow ABC to transmit, log, and track your every move? ON\" Hey, when did this little guy get here!",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "49",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=25,practical_tech=14,tools_agents=25,strategy_insight=2,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 14,
-        "tools_agents": 25,
-        "strategy_insight": 2,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 14,
-          "strong_hits": [
-            "inference",
-            "database"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 25,
-          "strong_hits": [
-            "claude code",
-            "codex",
-            "ide"
-          ],
-          "support_hits": [
-            "prompt"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "company"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "codex",
-        "ide",
-        "prompt",
-        "claude + code"
-      ],
-      "detail_slug": "d9273e39e31ae5b834389da0013468fbd6fde384",
-      "is_english_source": true,
-      "sent_at": "2026-11-03T17:08:10.644495+00:00"
-    },
-    {
-      "id": "11cb8090bc1fb889f63c8e48e6dc7206b84988ec",
-      "title_hash": "86ad52dea761702f2ebaa53bdd4b215fe7990786",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Gitbook Breached",
-      "link": "https://news.ycombinator.com/item?id=50354336",
-      "published_at": "2026-11-03T16:45:49+00:00",
-      "summary": "HN story type: story HN points: 10 HN comments: 1 HN post text: We opened a ticket with support about Gitbook availability issues and got this in reply. We have yet to see any official customer communication or breach notification. Apologies for the formatting, did the best I could as it's a mobile paste. Update: GitBook security incident update Hey , The GitBook app, the GitBook API, and published docs are available again. A few services may still be degraded as we finish restoring everything to full performance. *What happened* GitBook has been the target of a sophisticated, highly targeted attack using AI agents. At 19:00 CET, November 2, the attacker gained unauthorized access to some of our infrastructure credentials. We detected the attack immediately and acted swiftly to block further impact. To make sure our infrastructure was fully secure, we then took the GitBook app and authenticated docs sites offline. We kept publicly published content live for as long as possible, using cached data. *What we did immediately* * Blocked the attacker and closed the vulnerabilities involved * Replaced every credential and secret across our infrastructure * Brought services back only once we were confident they were secure * Invalidated every custom... HN top comments: punchmesan: Oof that formatting is rougher than I thought. Will try to clean it up after I'm done reconfiguring gitbook...",
-      "fetched_at": "2026-11-03T17:05:53.617568+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50354336",
-      "hn_story_type": "story",
-      "hn_points": "10",
-      "hn_comments_count": "1",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50354336",
-      "hn_item_text": "We opened a ticket with support about Gitbook availability issues and got this in reply. We have yet to see any official customer communication or breach notification. Apologies for the formatting, did the best I could as it's a mobile paste. Update: GitBook security incident update Hey , The GitBook app, the GitBook API, and published docs are available again. A few services may still be degraded as we finish restoring everything to full performance. *What happened* GitBook has been the target of a sophisticated, highly targeted attack using AI agents. At 19:00 CET, November 2, the attacker gained unauthorized access to some of our infrastructure credentials. We detected the attack immediately and acted swiftly to block further impact. To make sure our infrastructure was fully secure, we then took the GitBook app and authenticated docs sites offline. We kept publicly published content live for as long as possible, using cached data. *What we did immediately* * Blocked the attacker and closed the vulnerabilities involved * Replaced every credential and secret across our infrastructure * Brought services back only once we were confident they were secure * Invalidated every custom...",
-      "hn_comment_preview": "punchmesan: Oof that formatting is rougher than I thought. Will try to clean it up after I'm done reconfiguring gitbook...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "48",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=24,practical_tech=24,tools_agents=14,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 24,
-        "tools_agents": 14,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 24,
-          "strong_hits": [
-            "performance",
-            "security",
-            "cache",
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 14,
-          "strong_hits": [
-            "ai agent",
-            "ide"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "performance",
-        "security",
-        "cache",
-        "api"
-      ],
-      "detail_slug": "11cb8090bc1fb889f63c8e48e6dc7206b84988ec",
-      "is_english_source": true,
-      "sent_at": "2026-11-03T17:08:10.644495+00:00"
-    },
-    {
-      "id": "552b5ccef393da5c5dfe3388504ba18d3cf78d1f",
-      "title_hash": "622c30c9bde5f5850b22eaef7c888404eb0c6c40",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Antimony: CAD Software Evolved from Lisp Machines and Not Drafting Tables",
-      "link": "https://www.mattkeeter.com/projects/antimony/3/",
-      "published_at": "2026-11-02T08:29:40+00:00",
-      "summary": "HN story type: story HN points: 33 HN comments: 7 HN top comments: mkeeter: This could use a (2015) label :) I've been tapering off maintenance since 2016 or so, but it has a more actively-maintained fork over at https://github.com/nsfm/stibium (albeit with heavy LLM assistance, because it's 2026!) YMMV – I haven't used it or closely inspected the changes, but have corresponded with the author, who seems genuinely dedicated in the success of the project. WillAdams: This probably merits noting that the whole Code CAD thing is getting pushed very hard lately with many new AI-driven projects. I will note the following projects which have made recent advancements: - OpenSCAD --- the hopefully final Release Candidate for the long-awaited update is now available: https://openscad.org/downloads.html#rc - PythonSCAD --- for folks who want variables which change and so forth: https:/... badlibrarian: To anyone else who had to parse early KiCad file formats, where the parentheses and quoting on S-expressions was more of a guideline than a rule, I salute you.",
-      "fetched_at": "2026-11-03T17:05:53.617568+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50334363",
-      "hn_story_type": "story",
-      "hn_points": "33",
-      "hn_comments_count": "7",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50334363",
-      "hn_item_text": "",
-      "hn_comment_preview": "mkeeter: This could use a (2015) label :) I've been tapering off maintenance since 2016 or so, but it has a more actively-maintained fork over at https://github.com/nsfm/stibium (albeit with heavy LLM assistance, because it's 2026!) YMMV – I haven't used it or closely inspected the changes, but have corresponded with the author, who seems genuinely dedicated in the success of the project.\nWillAdams: This probably merits noting that the whole Code CAD thing is getting pushed very hard lately with many new AI-driven projects. I will note the following projects which have made recent advancements: - OpenSCAD --- the hopefully final Release Candidate for the long-awaited update is now available: https://openscad.org/downloads.html#rc - PythonSCAD --- for folks who want variables which change and so forth: https:/...\nbadlibrarian: To anyone else who had to parse early KiCad file formats, where the parentheses and quoting on S-expressions was more of a guideline than a rule, I salute you.",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "36",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=12,practical_tech=6,tools_agents=12,strategy_insight=2,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 6,
-        "tools_agents": 12,
-        "strategy_insight": 2,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "guide"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 12,
-          "strong_hits": [
-            "ide",
-            "llm"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "llm"
-      ],
-      "detail_slug": "552b5ccef393da5c5dfe3388504ba18d3cf78d1f",
-      "is_english_source": true,
-      "sent_at": "2026-11-03T17:08:10.644495+00:00"
-    },
-    {
-      "id": "661ebe0ba8d67eb21fd55055d2d91d539d14eb0e",
-      "title_hash": "f66f8edc6e117e16e1bc15ce42c0070876bdb54f",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Ashby (YC W19) Is Hiring EMs",
-      "link": "https://www.ashbyhq.com/careers?ashby_jid=695b1ce6-c375-4fad-94ef-61b50a3fbd28&utm_source=hn",
-      "published_at": "2026-11-03T17:00:53+00:00",
-      "summary": "HN story type: job HN points: 1 HN comments: 0",
-      "fetched_at": "2026-11-03T17:05:53.617568+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50354582",
-      "hn_story_type": "job",
-      "hn_points": "1",
-      "hn_comments_count": "0",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50354582",
-      "hn_item_text": "",
-      "hn_comment_preview": "",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "31",
-      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 2,
-        "strategy_insight": 7,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "career"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "career"
-      ],
-      "detail_slug": "661ebe0ba8d67eb21fd55055d2d91d539d14eb0e",
-      "is_english_source": true,
-      "sent_at": "2026-11-03T17:08:10.644495+00:00"
-    },
-    {
-      "id": "5acee3a6bf4fe2b1d18e643a1a4c400a21e32cb9",
-      "title_hash": "e610ccd55f277b5505660f887a6964cc8b4fa1b3",
-      "source": "GeekNews",
-      "title": "자영업자나 1인 사업자인가요? NIST가 맞춤형 사이버보안 가이드를 공개함",
-      "link": "https://news.hada.io/topic?id=36509&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-03T04:36:45+00:00",
-      "summary": "NIST 가 1인 사업자를 위한 사이버보안 가이드를 공개함. 보안 기초를 익히고 사업에 맞는 위험 완화 전략을 실행하도록 돕는 자료임 NIST Cybersecurity Framework 2.0 의 조치 중 1인 사업에 적합한 항목을 골라 우선순위를 정하고 실행할 수 있도록 구성함 사전 보안 지식이 없는 독자 를 대상으로 쉬운 언어를 사용하며, 많은 조치를 제한된 기술 지식이나 최소한의 비용으로 직접 실행할 수 있음 각 조치에 실행 이유와 단계별 실행 방법 을 제공하며, 정기적인 데이터 백업과 소프트웨어 업데이트 등을 첫 단계로 권장함 자산 목록과 실 …",
-      "fetched_at": "2026-11-03T12:56:23.686985+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "55",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=10,practical_tech=10,tools_agents=4,strategy_insight=5,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 10,
-        "tools_agents": 4,
-        "strategy_insight": 5,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 10,
-          "strong_hits": [
-            "framework",
-            "security"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 5,
-          "strong_hits": [],
-          "support_hits": [
-            "전략"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "framework",
-        "security"
-      ],
-      "detail_slug": "5acee3a6bf4fe2b1d18e643a1a4c400a21e32cb9",
-      "is_english_source": false,
-      "sent_at": "2026-11-03T12:58:58.922506+00:00"
-    },
-    {
-      "id": "09832d203da078a2ba6b83690d2a234781b1b73c",
-      "title_hash": "c523304fd8bb4dd8d377c752061f208979f44097",
-      "source": "GeekNews",
-      "title": "DiscImageStudio: CD, DVD, Blu-ray 디스크에 눈에 보이는 그림을 굽는 도구",
-      "link": "https://news.hada.io/topic?id=36518&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-03T08:32:08+00:00",
-      "summary": "DiscImageStudio 는 이미지를 광디스크의 물리 계층 제약에 맞는 데이터로 변환해, 기록 후 디스크 표면에 육안으로 보이는 무늬를 만드는 도구임 Windows 데스크톱 앱 에서 이미지 배치, 색조 조정, 미리보기와 기록을 지원하며, Linux와 macOS에서는 실험적 CLI로 디스크 이미지를 오프라인 생성할 수 있음 CD, DVD와 단층 BD-R 25GB 를 지원하며, 그림뿐 아니라 파일을 함께 저장하고 파일 영역을 디스크 안쪽이나 바깥쪽에 배치할 수 있음 보조 교정 으로 디스크의 물리적 매개변수를 조정하며, 일정한 트랙 간격 때문에 휘어지던 방사형 …",
-      "fetched_at": "2026-11-03T12:56:23.686985+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=0,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "cli"
-      ],
-      "detail_slug": "09832d203da078a2ba6b83690d2a234781b1b73c",
-      "is_english_source": false,
-      "sent_at": "2026-11-03T12:58:58.922506+00:00"
     }
   ],
   "topic_digests": {
