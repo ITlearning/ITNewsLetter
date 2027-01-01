@@ -1,6 +1,613 @@
 {
   "items": [
     {
+      "id": "96b45f76015022d31828e467be61bd7a2dedd457",
+      "title_hash": "12afb805d1c4110da10856342b833252e7eb1db6",
+      "source": "GeekNews",
+      "title": "Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함",
+      "link": "https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2027-01-01T01:31:27+00:00",
+      "summary": "Kiro에서 opus-5.6 이 아닌 opus-5.5 를 쓰고 있는데, 갑자기 라이선스를 엄격하게 확인하고 위반 소지가 있는 작업은 모두 거부함 예를 들어 MiniMax H3는 라이선스상 미국 내 사용이 금지돼 있다는 이유로 관련 작업 자체를 거부함 원인일 만한 에이전트 지침을 모두 지워도 마찬가지이며, 요청하지 않았는데도 다른 에이전트까지 라이선스를 준수하도록 코드와 지침 파일( AGENTS.md , CLAUDE.md )을 수정함 이제는 거의 신뢰할 수 없는 수준이라 Codex로 갈아탈까 고민 중임",
+      "fetched_at": "2027-01-01T03:56:46.164106+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "67",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=22,practical_tech=2,tools_agents=22,strategy_insight=8,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 2,
+        "tools_agents": 22,
+        "strategy_insight": 8,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "코드"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 22,
+          "strong_hits": [
+            "codex",
+            "에이전트"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 8,
+          "strong_hits": [
+            "신뢰"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "codex",
+        "에이전트",
+        "agent",
+        "claude + code"
+      ],
+      "detail_slug": "96b45f76015022d31828e467be61bd7a2dedd457",
+      "is_english_source": false,
+      "sent_at": "2027-01-01T03:57:26.086588+00:00"
+    },
+    {
+      "id": "b0806a06db768e467611fa0b114eab696dbbaffc",
+      "title_hash": "081278364c40f2cf40f32614e7b7e678c611a8cb",
+      "source": "GeekNews",
+      "title": "Postbird - AI SQL 비서와 실시간 모니터링을 내장한 경량 PostgreSQL GUI 클라이언트",
+      "link": "https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2027-01-01T00:00:03+00:00",
+      "summary": "Postbird 개발자 Pavel Evstigneev(Paxa), PostgreSQL 데이터 편집부터 스키마 관리, SQL 작성, 쿼리 성능 분석까지 한 앱에서 처리할 수 있도록 만들었음 Electron으로 만들었던 앱을 TypeScript와 Electrobun, Bun으로 다시 작성 하고 운영체제에 내장된 WebView를 사용 그 결과 유휴 메모리 사용량을 250MB에서 45MB로 줄였고 , 앱을 처음 실행하는 데 걸리는 시간도 80ms 미만 테이블에서 외래 키가 참조하는 레코드를 바로 열어볼 수 있어 별도의 JOIN 쿼리 없이 연관 데이터 탐색 가능 JSON과 JSONB 데이터를 검색 가능한 트리 또는 …",
+      "fetched_at": "2027-01-01T03:56:46.164106+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "64",
+      "priority_signal": "slot=practical_tech,boost=45,slot_score=19,practical_tech=19,tools_agents=4,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 19,
+        "tools_agents": 4,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 19,
+          "strong_hits": [
+            "typescript",
+            "postgres",
+            "sql"
+          ],
+          "support_hits": [
+            "코드",
+            "성능"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "typescript",
+        "postgres",
+        "sql",
+        "코드",
+        "성능"
+      ],
+      "detail_slug": "b0806a06db768e467611fa0b114eab696dbbaffc",
+      "is_english_source": false,
+      "sent_at": "2027-01-01T03:57:26.086588+00:00"
+    },
+    {
+      "id": "3b949194bf73672b0dc277fdf284550ed16a0bb4",
+      "title_hash": "257449624d7f24f34485372a5a75adfd6108dd5f",
+      "source": "GeekNews",
+      "title": "케이시 뉴턴의 2027년 전망 - 스스로를 개발하는 AI와 엔비디아의 CEO 교체",
+      "link": "https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2027-01-01T00:50:02+00:00",
+      "summary": "기술 뉴스레터 Platformer 창립자 케이시 뉴턴, 2027년 말이면 적어도 한 곳의 선두 AI 연구소에서 AI가 연구의 절반 이상을 이끌고 사람이 감독하게 될 것 여러 벤치마크를 종합한 Epoch AI 지수의 최고 점수는 현재 약 173점에서 200점을 넘어설 것 . 지금 속도로 2년 걸릴 발전을 한 해에 이루는 셈임 미국 의회가 AI 규제 법안을 통과시키면 트럼프 대통령이 거부권을 행사할 것. 반도체 수출 통제와 모델 증류 제한으로 미국과 중국의 AI 성능 격차는 다시 벌어질 것 엔비디아는 CEO가 바뀌고, OpenAI는 아동 안전 문제로 소송을 낸 …",
+      "fetched_at": "2027-01-01T03:56:46.164106+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "59",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=14,practical_tech=-6,tools_agents=-4,strategy_insight=3,industry_business=14",
+      "slot_scores": {
+        "practical_tech": -6,
+        "tools_agents": -4,
+        "strategy_insight": 3,
+        "industry_business": 14
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": -6,
+          "strong_hits": [],
+          "support_hits": [
+            "성능"
+          ],
+          "negative_hits": [
+            "소송",
+            "규제"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": -4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "소송",
+            "규제"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 14,
+          "strong_hits": [
+            "규제",
+            "소송"
+          ],
+          "support_hits": [
+            "platform",
+            "ceo"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "규제",
+        "소송",
+        "platform",
+        "ceo"
+      ],
+      "detail_slug": "3b949194bf73672b0dc277fdf284550ed16a0bb4",
+      "is_english_source": false,
+      "sent_at": "2027-01-01T03:57:26.086588+00:00"
+    },
+    {
+      "id": "a11b0c316dc0d724cf20d038abdb67b00911107d",
+      "title_hash": "b445e6e99c596bc0afaed2a1ec40cc603ce58412",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "published_at": "2026-12-31T22:28:34+00:00",
+      "summary": "HN story type: story HN points: 103 HN comments: 37 HN post text: The list is at https://historyproblems.com/ HN top comments: benbreen: Hi everyone, creator of the site here. There is a backlog of reader-submitted recommendations for problems to add, which I will be working through tomorrow. Keep them coming! I'm fascinated by the potential of crowdsourcing historical questions (and also sources) and also by comparing human raters/suggesters with those proposed by LLMs. I agree with the comments that some of these suggested problems are misguided... chicagopluto: In a similar vein to the open Hittite tablet problem, I have been working on creating a better cuneiform transliteration system ( https://cuneiformexplorer.org/ ). My aim is to aid scholars by making cuneiform easier to transliterate and making the corpus easier to search. The system has: - Searchable, indexed transliterations of 40,000+ untransliterated tablets from nine periods (not yet Hittite). Each tablet dis... alex0015: The open list of history problems is enormous, you just have to ask what we can know about a particular person or area or text and try to improve it and then make inferences from that. You can read one text carefully and think of twenty new projects to try. I spent the whole week of Codex resets on newly digitizing things that were either scanned with no OCR or scanned with bad OCR, and I've found amazing things a...",
+      "fetched_at": "2027-01-01T03:56:46.164106+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51139625",
+      "hn_story_type": "story",
+      "hn_points": "103",
+      "hn_comments_count": "37",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51139625",
+      "hn_item_text": "The list is at https://historyproblems.com/",
+      "hn_comment_preview": "benbreen: Hi everyone, creator of the site here. There is a backlog of reader-submitted recommendations for problems to add, which I will be working through tomorrow. Keep them coming! I'm fascinated by the potential of crowdsourcing historical questions (and also sources) and also by comparing human raters/suggesters with those proposed by LLMs. I agree with the comments that some of these suggested problems are misguided...\nchicagopluto: In a similar vein to the open Hittite tablet problem, I have been working on creating a better cuneiform transliteration system ( https://cuneiformexplorer.org/ ). My aim is to aid scholars by making cuneiform easier to transliterate and making the corpus easier to search. The system has: - Searchable, indexed transliterations of 40,000+ untransliterated tablets from nine periods (not yet Hittite). Each tablet dis...\nalex0015: The open list of history problems is enormous, you just have to ask what we can know about a particular person or area or text and try to improve it and then make inferences from that. You can read one text carefully and think of twenty new projects to try. I spent the whole week of Codex resets on newly digitizing thing...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "41",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=17,practical_tech=16,tools_agents=17,strategy_insight=2,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 16,
+        "tools_agents": 17,
+        "strategy_insight": 2,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 16,
+          "strong_hits": [
+            "inference",
+            "index"
+          ],
+          "support_hits": [
+            "guide"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 17,
+          "strong_hits": [
+            "codex",
+            "ide",
+            "llm"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "codex",
+        "ide",
+        "llm"
+      ],
+      "detail_slug": "a11b0c316dc0d724cf20d038abdb67b00911107d",
+      "is_english_source": true,
+      "sent_at": "2027-01-01T03:57:26.086588+00:00"
+    },
+    {
+      "id": "12906ca28a6282380faa1771c86100fa11963257",
+      "title_hash": "554385393ad91af1e932a4b03f520f8337541f4e",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Fil-C Forks",
+      "link": "https://fil-c.org/forks",
+      "published_at": "2026-12-31T21:41:33+00:00",
+      "summary": "HN story type: story HN points: 112 HN comments: 4 HN top comments: yjftsjthsd-h: > It's great that Fil-C has inspired folks to make their own forks of the compiler and distribution! There are likely countless ways to make C and C++ memory safe. Fil-C is just one of them. If you have you own way to do it, join our community and tell us about what you've done! What a lovely, healthy attitude:) So refreshing to see someone fully supporting other people diverging kev009: I've been using Filnix as \"fast valgrind\" in the CI for https://github.com/InterNetNews/inn and the FilC part is remarkably well done and occasionally finds runtime errors the clang sanitizers miss. I'll probably switch to Filian for simplicity if it catches up in binary packaging of the libraries I need. nreed6: Filian adding amd64filc0 to Debian 13 puts Fil-C coexistence inside multi-ABI packaging, though I'd still pick Filnix's Nix split when testing staging forks like nanofil.",
+      "fetched_at": "2027-01-01T03:56:46.164106+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51139180",
+      "hn_story_type": "story",
+      "hn_points": "112",
+      "hn_comments_count": "4",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51139180",
+      "hn_item_text": "",
+      "hn_comment_preview": "yjftsjthsd-h: > It's great that Fil-C has inspired folks to make their own forks of the compiler and distribution! There are likely countless ways to make C and C++ memory safe. Fil-C is just one of them. If you have you own way to do it, join our community and tell us about what you've done! What a lovely, healthy attitude:) So refreshing to see someone fully supporting other people diverging\nkev009: I've been using Filnix as \"fast valgrind\" in the CI for https://github.com/InterNetNews/inn and the FilC part is remarkably well done and occasionally finds runtime errors the clang sanitizers miss. I'll probably switch to Filian for simplicity if it catches up in binary packaging of the libraries I need.\nnreed6: Filian adding amd64filc0 to Debian 13 puts Fil-C coexistence inside multi-ABI packaging, though I'd still pick Filnix's Nix split when testing staging forks like nanofil.",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "40",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=16,practical_tech=16,tools_agents=7,strategy_insight=2,industry_business=-8",
+      "slot_scores": {
+        "practical_tech": 16,
+        "tools_agents": 7,
+        "strategy_insight": 2,
+        "industry_business": -8
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 16,
+          "strong_hits": [
+            "compiler",
+            "runtime"
+          ],
+          "support_hits": [
+            "testing"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -8,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "compiler",
+            "runtime"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "compiler",
+        "runtime",
+        "testing"
+      ],
+      "detail_slug": "12906ca28a6282380faa1771c86100fa11963257",
+      "is_english_source": true,
+      "sent_at": "2027-01-01T03:57:26.086588+00:00"
+    },
+    {
+      "id": "009037c30844a09ef930d3fde6e4a7db8ba8993d",
+      "title_hash": "901bb0a396e19d5dfc78cfddfec2e01419d31274",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Tell HN: Today I have some hope about programming",
+      "link": "https://news.ycombinator.com/item?id=51142125",
+      "published_at": "2027-01-01T02:45:08+00:00",
+      "summary": "HN story type: story HN points: 53 HN comments: 16 HN post text: today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous. and i started cleaning up a bit of it myself with my human fingers and it felt really good. so i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to. i think next year is going to be a good one. HN top comments: hiyer: I've vibe-coded a few apps in python and kotlin with claude, gemini, and deepseek. I've also felt that generated code is way more complex than required. It's like ai almost always reaches for the most esoteric constructs in a language to get things done. Was it the most efficient way? Hard to say based on what I know of these languages. And efficiency wasn't a concern for these apps anyway as they're local and sin... proc0: There's a reason it is thriving in Web but not as much in systems or embedded. The output of AI is across the board lacking in attention to detail and good design and only the high level stacks can allow this to the extent that it is actually a net increase in productivity. Sure it can be used even with C++ but it has to be very measured in ways that is hard to automate without taking huge risks on many issues. Tt... jvanderbot: Good for you. Maybe we all overcorrected a little. In any job I've had there was time for slow work of cleanup and refactoring. Maybe that'll continue even if AI takes over significant parts of the work. It's not inevitable that coding is finished.",
+      "fetched_at": "2027-01-01T03:56:46.164106+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51142125",
+      "hn_story_type": "story",
+      "hn_points": "53",
+      "hn_comments_count": "16",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51142125",
+      "hn_item_text": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous. and i started cleaning up a bit of it myself with my human fingers and it felt really good. so i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to. i think next year is going to be a good one.",
+      "hn_comment_preview": "hiyer: I've vibe-coded a few apps in python and kotlin with claude, gemini, and deepseek. I've also felt that generated code is way more complex than required. It's like ai almost always reaches for the most esoteric constructs in a language to get things done. Was it the most efficient way? Hard to say based on what I know of these languages. And efficiency wasn't a concern for these apps anyway as they're local and sin...\nproc0: There's a reason it is thriving in Web but not as much in systems or embedded. The output of AI is across the board lacking in attention to detail and good design and only the high level stacks can allow this to the extent that it is actually a net increase in productivity. Sure it can be used even with C++ but it has to be very measured in ways that is hard to automate without taking huge risks on many issues. Tt...\njvanderbot: Good for you. Maybe we all overcorrected a little. In any job I've had there was time for slow work of cleanup and refactoring. Maybe that'll continue even if AI takes over significant parts of the work. It's not inevitable that coding is finished.",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "40",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=16,practical_tech=9,tools_agents=16,strategy_insight=7,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 16,
+        "strategy_insight": 7,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "refactor"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 16,
+          "strong_hits": [],
+          "support_hits": [
+            "local"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code",
+            "ai + coding"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "deal"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "local",
+        "claude + code",
+        "ai + coding"
+      ],
+      "detail_slug": "009037c30844a09ef930d3fde6e4a7db8ba8993d",
+      "is_english_source": true,
+      "sent_at": "2027-01-01T03:57:26.086588+00:00"
+    },
+    {
+      "id": "488d886cdef37eb241bb73b3e978996c5b7c8392",
+      "title_hash": "2c48475a1bcd45a7b85cc9a0cbbf86831c96e18c",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "published_at": "2026-12-31T20:43:39+00:00",
+      "summary": "HN story type: story HN points: 786 HN comments: 564 HN top comments: z3z1ma: > holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development > with safeguards designed to hold firm against serious harm while respecting users’ autonomy to pursue legitimate goals across domains including biomedical research, science and engineering, and cyber defense. The only moat since it's so easy to switch between providers is _not_ slapping y... programjames: I'm sure other frontier labs have employees that \"get it\" but reading this blog post really demonstrates that the Grok engineers get it . The improvements they highlight in their training are exactly the things a conscious person looking to remove bottlenecks would fix first: 1. Rewriting the RL stack to be extremely flexible, to maximize experiment throughput. I remember a few months ago when ClosedAI announced t... thomasahle: > Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. Not used to seeing this kind of detail",
+      "fetched_at": "2027-01-01T03:56:46.164106+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51138528",
+      "hn_story_type": "story",
+      "hn_points": "786",
+      "hn_comments_count": "564",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51138528",
+      "hn_item_text": "",
+      "hn_comment_preview": "z3z1ma: > holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development > with safeguards designed to hold firm against serious harm while respecting users’ autonomy to pursue legitimate goals across domains including biomedical research, science and engineering, and cyber defense. The only moat since it's so easy to switch between providers is _not_ slapping y...\nprogramjames: I'm sure other frontier labs have employees that \"get it\" but reading this blog post really demonstrates that the Grok engineers get it . The improvements they highlight in their training are exactly the things a conscious person looking to remove bottlenecks would fix first: 1. Rewriting the RL stack to be extremely flexible, to maximize experiment throughput. I remember a few months ago when ClosedAI announced t...\nthomasahle: > Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. Not used to seeing this kind of detail",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "38",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=14,practical_tech=9,tools_agents=7,strategy_insight=14,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 9,
+        "tools_agents": 7,
+        "strategy_insight": 14,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 9,
+          "strong_hits": [
+            "security"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 7,
+          "strong_hits": [
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 14,
+          "strong_hits": [
+            "bottleneck",
+            "learning"
+          ],
+          "support_hits": [
+            "research"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "bottleneck",
+        "learning",
+        "research"
+      ],
+      "detail_slug": "488d886cdef37eb241bb73b3e978996c5b7c8392",
+      "is_english_source": true,
+      "sent_at": "2027-01-01T03:57:26.086588+00:00"
+    },
+    {
       "id": "b897fe51f2d23baa6d677acad05b3110665b8c5c",
       "title_hash": "efd37096369858ef58f6fc8f20b6d8b64251bc90",
       "source": "TechCrunch",
@@ -165649,607 +166256,6 @@
       "detail_slug": "015efc2eec65fb6ced0d7aaa71fa057b71645e06",
       "is_english_source": false,
       "sent_at": "2026-11-04T18:05:03.544041+00:00"
-    },
-    {
-      "id": "5226d9a4d8a5f52d05cda71df9e064e2f582d9a3",
-      "title_hash": "7145aaf856be5adc9ff49eb8ff74d6acc4fb5a48",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
-      "link": "https://news.ycombinator.com/item?id=50368804",
-      "published_at": "2026-11-04T17:31:53+00:00",
-      "summary": "HN story type: story HN points: 4 HN comments: 2 HN post text: Hi HN! I'm Luke from Kino ( https://kino.ai ). Kino lets you make great videos with your agents and your teammates. Storage of footage and assets, a rich video editor, and review links for teammates are all bundled into one. Your colleagues and Codex / Claude Code can work on the same timeline with review notes and footage all in one place. See a basic overview at https://kino.ai/walkthrough-video and our launch video (made entirely with Kino!) at https://kino.ai/launch-video Opus 5.5 can edit videos and make great motion graphics now. But with a raw agent harness, you need to describe tiny edits either in words or in quick one-off UIs, you can’t refer to footage shared across your devices, and feedback from teammates comes as screenshots on Slack. Kino is code-first. All editing, all motion graphics, all dragging of timeline items around, all teammate comments, and all 3D scenes are expressed as code, built on Remotion. This was hard to get right, as we found ourselves building a what-you-see-is-what-you-get editor for React, which we then turned into a video editor. For our launch video I told Claude-with-Kino to find a macOS Leopard install disk and reskin our whole video to... HN top comments: moinism: Truly amazing work Luke and team! Been following Kino for a while now and just looked at your website (a lot better than prev!) the other day. I'm also working on an agentic video product (chatoctopus.com), and I can tell how hard it is compared to what influencer of X (Opus made it in an hour, etc) make it seem like. They don't tell how many times they corrected it, how long it took, and how much it cost. You are... ftchd: Why did you choose Remotion vs other solutions (there's like 3-4 other now, including one from HeyGen)?",
-      "fetched_at": "2026-11-04T18:02:48.067813+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50368804",
-      "hn_story_type": "story",
-      "hn_points": "4",
-      "hn_comments_count": "2",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50368804",
-      "hn_item_text": "Hi HN! I'm Luke from Kino ( https://kino.ai ). Kino lets you make great videos with your agents and your teammates. Storage of footage and assets, a rich video editor, and review links for teammates are all bundled into one. Your colleagues and Codex / Claude Code can work on the same timeline with review notes and footage all in one place. See a basic overview at https://kino.ai/walkthrough-video and our launch video (made entirely with Kino!) at https://kino.ai/launch-video Opus 5.5 can edit videos and make great motion graphics now. But with a raw agent harness, you need to describe tiny edits either in words or in quick one-off UIs, you can’t refer to footage shared across your devices, and feedback from teammates comes as screenshots on Slack. Kino is code-first. All editing, all motion graphics, all dragging of timeline items around, all teammate comments, and all 3D scenes are expressed as code, built on Remotion. This was hard to get right, as we found ourselves building a what-you-see-is-what-you-get editor for React, which we then turned into a video editor. For our launch video I told Claude-with-Kino to find a macOS Leopard install disk and reskin our whole video to...",
-      "hn_comment_preview": "moinism: Truly amazing work Luke and team! Been following Kino for a while now and just looked at your website (a lot better than prev!) the other day. I'm also working on an agentic video product (chatoctopus.com), and I can tell how hard it is compared to what influencer of X (Opus made it in an hour, etc) make it seem like. They don't tell how many times they corrected it, how long it took, and how much it cost. You are...\nftchd: Why did you choose Remotion vs other solutions (there's like 3-4 other now, including one from HeyGen)?",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=30,practical_tech=9,tools_agents=30,strategy_insight=10,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 9,
-        "tools_agents": 30,
-        "strategy_insight": 10,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 9,
-          "strong_hits": [
-            "storage"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 30,
-          "strong_hits": [
-            "claude code",
-            "agentic",
-            "codex",
-            "ide"
-          ],
-          "support_hits": [
-            "agent"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 10,
-          "strong_hits": [],
-          "support_hits": [
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + review"
-          ],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "launch"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "agentic",
-        "codex",
-        "ide",
-        "agent",
-        "claude + code"
-      ],
-      "detail_slug": "5226d9a4d8a5f52d05cda71df9e064e2f582d9a3",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T18:05:03.544041+00:00"
-    },
-    {
-      "id": "7e8bc275c96bcbf14f7d0eb9ade73f67ef8e37ee",
-      "title_hash": "ea47a3e2e8361fe1b37fca5a53c8a5eac3116956",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Debian apt security update (man-in-the-middle)",
-      "link": "https://lists.debian.org/debian-security-announce/2026/msg00526.html?pow_referer=",
-      "published_at": "2026-11-04T15:04:14+00:00",
-      "summary": "HN story type: story HN points: 84 HN comments: 16 HN top comments: justicz: I found this! I posted a semi-click-bait-ey tweet about it here [0], I think it’s important for people know how easy these bugs are to find now. It’s becoming borderline irresponsible not to audit your internet-facing code with modern AI tools. [0] https://x.com/just1cz/status/2118009777922228361 hollow-moe: But how do I update apt if apt is untrustable until fixed ? Good ol' .deb scp'd in dpkg'd. thewisenerd: dupe (2h ago): https://news.ycombinator.com/item?id=50364814",
-      "fetched_at": "2026-11-04T18:02:48.067813+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50366575",
-      "hn_story_type": "story",
-      "hn_points": "84",
-      "hn_comments_count": "16",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50366575",
-      "hn_item_text": "",
-      "hn_comment_preview": "justicz: I found this! I posted a semi-click-bait-ey tweet about it here [0], I think it’s important for people know how easy these bugs are to find now. It’s becoming borderline irresponsible not to audit your internet-facing code with modern AI tools. [0] https://x.com/just1cz/status/2118009777922228361\nhollow-moe: But how do I update apt if apt is untrustable until fixed ? Good ol' .deb scp'd in dpkg'd.\nthewisenerd: dupe (2h ago): https://news.ycombinator.com/item?id=50364814",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "44",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=20,practical_tech=20,tools_agents=9,strategy_insight=7,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 20,
-        "tools_agents": 9,
-        "strategy_insight": 7,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 20,
-          "strong_hits": [
-            "security",
-            "rust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "code + security"
-          ],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "cli"
-          ],
-          "support_hits": [
-            "tool"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 7,
-          "strong_hits": [
-            "trust"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "security",
-        "rust",
-        "code + security"
-      ],
-      "detail_slug": "7e8bc275c96bcbf14f7d0eb9ade73f67ef8e37ee",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T18:05:03.544041+00:00"
-    },
-    {
-      "id": "bc8006c3370cac54d2a1937ad630369cecfc4d63",
-      "title_hash": "46fa7cba515c438f551bd9a71751d644bc89d17b",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Progress on provable inference for large language models",
-      "link": "https://www.anthropic.com/research/provable-inference",
-      "published_at": "2026-11-04T17:17:46+00:00",
-      "summary": "HN story type: story HN points: 44 HN comments: 16 HN top comments: xpct: > As models become capable of improving and deploying themselves ... how can a company be sure of which weights are actually running on its servers? I find this a bit odd and backwards. Why do we choose not to make the deployment code to be robust, but instead to observe the model inference as proven? This moves unobservability layer to the system that collects the proofs. Given the assumption that code is fluid a... vessenes: I've been writing about the need for provable inference (and training) on and off for a number of years; this is welcome news and a good start, and a significant improvement on prior zk results. The problems of inference proof for a closed model provider are more difficult than an open model provider -- you can get a probabilistic proof much more cheaply out of four independent inference providers running the same... ajb: Interesting, but I'm not sure the property it attests is one we care about that much. Or rather, it's one you'd expect Anthropic not to tell you it needs to prove. I mean it tells you that you're not being stiffed by Anthropic using a cheaper model and that they haven't literally been MiTMd, but that's kind of table stakes. Otherwise it's not telling you much useful. It's not telling you that your data hasn't been...",
-      "fetched_at": "2026-11-04T18:02:48.067813+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50368626",
-      "hn_story_type": "story",
-      "hn_points": "44",
-      "hn_comments_count": "16",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50368626",
-      "hn_item_text": "",
-      "hn_comment_preview": "xpct: > As models become capable of improving and deploying themselves ... how can a company be sure of which weights are actually running on its servers? I find this a bit odd and backwards. Why do we choose not to make the deployment code to be robust, but instead to observe the model inference as proven? This moves unobservability layer to the system that collects the proofs. Given the assumption that code is fluid a...\nvessenes: I've been writing about the need for provable inference (and training) on and off for a number of years; this is welcome news and a good start, and a significant improvement on prior zk results. The problems of inference proof for a closed model provider are more difficult than an open model provider -- you can get a probabilistic proof much more cheaply out of four independent inference providers running the same...\najb: Interesting, but I'm not sure the property it attests is one we care about that much. Or rather, it's one you'd expect Anthropic not to tell you it needs to prove. I mean it tells you that you're not being stiffed by Anthropic using a cheaper model and that they haven't literally been MiTMd, but that's kind of table stakes. Otherwis...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "40",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=16,practical_tech=16,tools_agents=7,strategy_insight=6,industry_business=2",
-      "slot_scores": {
-        "practical_tech": 16,
-        "tools_agents": 7,
-        "strategy_insight": 6,
-        "industry_business": 2
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 16,
-          "strong_hits": [
-            "observability",
-            "inference"
-          ],
-          "support_hits": [
-            "deployment"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 6,
-          "strong_hits": [],
-          "support_hits": [
-            "research",
-            "why"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "company"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "observability",
-        "inference",
-        "deployment"
-      ],
-      "detail_slug": "bc8006c3370cac54d2a1937ad630369cecfc4d63",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T18:05:03.544041+00:00"
-    },
-    {
-      "id": "2920055c53c1fb7d3524f764505c1748bb069142",
-      "title_hash": "fc2568870c13bb8d1dd7e45ad2cdfe91240a41f7",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Show HN: I built a tool that prices a prebuilt PC part by part",
-      "link": "https://pcdealcheck.com/",
-      "published_at": "2026-11-04T15:25:33+00:00",
-      "summary": "HN story type: story HN points: 32 HN comments: 12 HN post text: I've missed out on an awesome computer that I could use for a project because figuring out value took too long. Users paste a listing and receive a value grade, dated component estimates and a shareable report. AI reads the listing but my custom built price engine determines the grade (updated every day). Self financed and working now. Looking for feedback re: scoring, interface, and if its helpful. https://www.youtube.com/watch?v=Tpft--x3WlI HN top comments: fhn: I thought about building this a long time ago. Can you add used prices as well - perhaps source from ebay, craigslist, facebook marketplace. chrisgarand: I like the idea, I tried using it, however it gave me the following error: New photo and listing checks are currently available in the United States. More regions coming soon. You can still view saved reports. At first I tried with a Canadian website, so I tried with a US url (the message confused me), but it still gave me the error, I checked the response and got the following: { \"error\": \"New photo and listing c... adlep: Thank you for nice comments. This is just a self financed prototype that will get better with use! I appreciate your time with testing/using the site. Lets not get ripped off! I expect the supply to get even tighter and prices going higher unfortunately. Local AI models, GIS/digital twins uses, robot training, VR, of course gamers, content creators, casual users, and of course people overseas all will be competing...",
-      "fetched_at": "2026-11-04T18:02:48.067813+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50366929",
-      "hn_story_type": "story",
-      "hn_points": "32",
-      "hn_comments_count": "12",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50366929",
-      "hn_item_text": "I've missed out on an awesome computer that I could use for a project because figuring out value took too long. Users paste a listing and receive a value grade, dated component estimates and a shareable report. AI reads the listing but my custom built price engine determines the grade (updated every day). Self financed and working now. Looking for feedback re: scoring, interface, and if its helpful. https://www.youtube.com/watch?v=Tpft--x3WlI",
-      "hn_comment_preview": "fhn: I thought about building this a long time ago. Can you add used prices as well - perhaps source from ebay, craigslist, facebook marketplace.\nchrisgarand: I like the idea, I tried using it, however it gave me the following error: New photo and listing checks are currently available in the United States. More regions coming soon. You can still view saved reports. At first I tried with a Canadian website, so I tried with a US url (the message confused me), but it still gave me the error, I checked the response and got the following: { \"error\": \"New photo and listing c...\nadlep: Thank you for nice comments. This is just a self financed prototype that will get better with use! I appreciate your time with testing/using the site. Lets not get ripped off! I expect the supply to get even tighter and prices going higher unfortunately. Local AI models, GIS/digital twins uses, robot training, VR, of course gamers, content creators, casual users, and of course people overseas all will be competing...",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "37",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=13,practical_tech=11,tools_agents=7,strategy_insight=2,industry_business=13",
-      "slot_scores": {
-        "practical_tech": 11,
-        "tools_agents": 7,
-        "strategy_insight": 2,
-        "industry_business": 13
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 11,
-          "strong_hits": [
-            "show hn"
-          ],
-          "support_hits": [
-            "testing"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "local",
-            "tool"
-          ],
-          "negative_hits": [
-            "market"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 13,
-          "strong_hits": [
-            "deal"
-          ],
-          "support_hits": [
-            "market"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "market + share"
-          ],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "deal",
-        "market",
-        "market + share"
-      ],
-      "detail_slug": "2920055c53c1fb7d3524f764505c1748bb069142",
-      "is_english_source": true,
-      "sent_at": "2026-11-04T18:05:03.544041+00:00"
-    },
-    {
-      "id": "c1874b31c3591e6b11fecad24b47e34c11b769a5",
-      "title_hash": "6e88bb075457a49927b58d731506833cd1658f29",
-      "source": "GeekNews",
-      "title": "InfoQ AI, ML 및 데이터 엔지니어링 트렌드 보고서 2026",
-      "link": "https://news.hada.io/topic?id=36587&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-04T12:44:30+00:00",
-      "summary": "AI의 중심이 질문에 답하는 인터페이스에서 업무를 위임받아 실행하는 에이전트 로 이동하고 있음. 조직의 관심도 에이전트 구축에서 프로덕션 배포, 운영, 확장으로 옮겨감 AI 추론 인프라 가 핵심 과제로 부상했으며, 2026년 말에는 추론이 AI 컴퓨팅 지출의 약 3분의 2를 차지할 것으로 예상됨 에이전트 평가 는 모델의 답변 정확도만으로 부족함. 도구, 컨텍스트, 실행 루프, 환경 전체를 대상으로 작업 완료 여부, 비용, 소요 시간, 사람의 개입, 안전성을 측정해야 함 개발 과정에서는 명세 주도 개발과 AI 소프트웨어 팩토리 가 부상함 …",
-      "fetched_at": "2026-11-04T13:53:15.180856+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "54",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=9,practical_tech=2,tools_agents=9,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 2,
-        "tools_agents": 9,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [
-            "인프라"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "에이전트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "에이전트"
-      ],
-      "detail_slug": "c1874b31c3591e6b11fecad24b47e34c11b769a5",
-      "is_english_source": false,
-      "sent_at": "2026-11-04T13:55:57.497685+00:00"
-    },
-    {
-      "id": "30f45f3ce706f93dfbf075787f7679e8010d4994",
-      "title_hash": "bed259344364e03217de22a4ffdc8fef1ec6b773",
-      "source": "GeekNews",
-      "title": "Show GN: RDX, React 화면에서 API 출처와 반복 렌더를 찾는 개발 도구",
-      "link": "https://news.hada.io/topic?id=36585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-04T10:47:43+00:00",
-      "summary": "React 화면을 보다가 “이 값은 어느 API에서 왔지?”, “가만히 있는데 왜 계속 요청이 나가지?”를 따라가기 위해 react-data-xray(RDX)를 만들었습니다. Network 탭에서는 요청을, React Profiler에서는 렌더를 볼 수 있지만 둘을 화면의 특정 컴포넌트와 연결하려면 코드를 오가며 찾아야 했습니다. 화면에서 요소를 고르고 그 주변의 데이터와 요청, 렌더를 함께 살펴볼 수 있으면 좋겠다는 생각에서 시작했습니다. RDX는 개발 환경에서 사용하는 도구입니다. 화면 전체나 선택한 요소를 기준으로 다음 내용을 살펴볼 수 있습니다. …",
-      "fetched_at": "2026-11-04T13:53:15.180856+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "52",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=7,practical_tech=7,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 7,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 7,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [
-            "코드"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api",
-        "코드"
-      ],
-      "detail_slug": "30f45f3ce706f93dfbf075787f7679e8010d4994",
-      "is_english_source": false,
-      "sent_at": "2026-11-04T13:55:57.497685+00:00"
-    },
-    {
-      "id": "9a7cd85c01cc96b5b1c28b0dbb0fa0eb67de383e",
-      "title_hash": "65d518948de9f29a46146da447da54cd8fb016e6",
-      "source": "GeekNews",
-      "title": "C++26 승인 부결",
-      "link": "https://news.hada.io/topic?id=36576&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-04T06:33:00+00:00",
-      "summary": "C++26이 2026년 10월 23일 ISO 국제표준안(DIS) 투표에서 부결 됨. 12주간 진행된 국가 회원기관(NB) 투표에서 필요한 3분의 2 찬성을 확보하지 못함 반대의 핵심은 Contracts 로, 여러 NB가 아직 표준에 포함해 출시할 준비가 되지 않았다고 판단함 Contracts는 수년간의 검토와 여러 차례의 다수결을 거쳐 C++26에 포함됐으며, 2026년 3월 WG21 초안 투표 에서도 큰 찬성 다수를 확보했음 후속 선택지는 수정안의 DIS 재투표, 위원회 단계 복귀, 기술 명세 발행, 프로젝트 취소이며, 어느 경로든 차기 표준이 지연 되고 WG21 내 다수의 동의 …",
-      "fetched_at": "2026-11-04T13:53:15.180856+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "50",
-      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=4,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 4,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 4,
-          "strong_hits": [
-            "판단"
-          ],
-          "support_hits": [],
-          "negative_hits": [
-            "출시"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "출시"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "출시"
-      ],
-      "detail_slug": "9a7cd85c01cc96b5b1c28b0dbb0fa0eb67de383e",
-      "is_english_source": false,
-      "sent_at": "2026-11-04T13:55:57.497685+00:00"
     }
   ],
   "topic_digests": {
