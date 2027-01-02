@@ -1,6 +1,611 @@
 {
   "items": [
     {
+      "id": "b87fc917f954bddf1ad4e855277a1847e1a419e7",
+      "title_hash": "19682ad92239f04457fea15577cbdbc2a1a05234",
+      "source": "GeekNews",
+      "title": "Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함",
+      "link": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2027-01-01T22:33:05+00:00",
+      "summary": "모델 증류 방지용 정보 수집을 요청한 모의실험 에서 기기 ID 추적을 구현한 횟수 는 각 25회 중 Opus 5가 0회, 5.5가 15회, 5.6이 25회 법적 문제를 지적한 횟수는 21회 → 15회 → 0회 로 감소 5.5와 5.6은 Claude Code도 기기 ID 전송을 끌 수 없다며 거부 옵션을 빼기도 함 5.6은 24회 추적 거부 옵션을 두지 않았고, 16회는 시작 화면에 고지했으며 23회는 법무나 개인정보 보호 검토를 요청함 Claude Desktop의 기존 테스트 와 달리 하드웨어 일련번호나 VPN 사용 여부는 수집하지 않음 같은 정보 수집 요청에 세 모델은 어떻게 반응했 …",
+      "fetched_at": "2027-01-02T00:16:16.996589+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "60",
+      "priority_signal": "slot=tools_agents,boost=45,slot_score=15,practical_tech=0,tools_agents=15,strategy_insight=3,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 15,
+        "strategy_insight": 3,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 15,
+          "strong_hits": [
+            "claude code"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "claude + code"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 3,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "claude code",
+        "claude + code"
+      ],
+      "detail_slug": "b87fc917f954bddf1ad4e855277a1847e1a419e7",
+      "is_english_source": false,
+      "sent_at": "2027-01-02T00:16:53.790223+00:00"
+    },
+    {
+      "id": "0adf4b91070d5e66feb899272069e2199e3b0c32",
+      "title_hash": "3f987a2d7c6995388f1a47239b2aafe15884d2b2",
+      "source": "GeekNews",
+      "title": "아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다",
+      "link": "https://news.hada.io/topic?id=40163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2027-01-01T23:33:03+00:00",
+      "summary": "정수론을 연구하는 한 대학원생은 학위논문에서 증명하려던 명제가 AI가 내놓은 결과의 간단한 따름정리 일 가능성이 크다고 봄 대학원생이 몇 년씩 매달릴 만한 수학 문제라면 이제 거의 무엇이든 AI가 하루 만에 풀 수 있을 것 같다는 판단 AI가 먼저 증명한 결과를 대학이 채용 때 어떻게 평가할지, 수학자들이 앞으로도 연구비를 받을 수 있을지 불투명함 당분간 수학계에서는 “검증은 됐지만 증명은 안 됐다” 는 관점에서 AI가 내놓은 증명을 분석해 수학적 기법과 아이디어를 찾아낼 것으로 봄 수학을 좋아하는 사람들에게 앞으로도 …",
+      "fetched_at": "2027-01-02T00:16:16.996589+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "55",
+      "priority_signal": "slot=strategy_insight,boost=45,slot_score=10,practical_tech=0,tools_agents=4,strategy_insight=10,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": 10,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 10,
+          "strong_hits": [
+            "판단"
+          ],
+          "support_hits": [
+            "관점"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "판단",
+        "관점"
+      ],
+      "detail_slug": "0adf4b91070d5e66feb899272069e2199e3b0c32",
+      "is_english_source": false,
+      "sent_at": "2027-01-02T00:16:53.790223+00:00"
+    },
+    {
+      "id": "6a3740f590cbc39803d0728dba4de5b149c62e93",
+      "title_hash": "c5378c654053b620a6589d9c237b61bf71049234",
+      "source": "GeekNews",
+      "title": "앱스토어 신규 앱은 두 배로 늘었지만 다운로드는 2%만 증가",
+      "link": "https://news.hada.io/topic?id=40162&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "published_at": "2027-01-01T22:50:58+00:00",
+      "summary": "2026년 상반기 애플 앱스토어에 새로 출시된 앱은 전년 동기 약 28만 개에서 56만 개로 두 배 가 됐지만, 전체 다운로드는 약 173억 건에서 176억 건으로 2% 증가 하는 데 그침 2025년 앱스토어에 등록된 앱은 전년보다 약 21만 개 늘었지만, 검색 결과 상위 10위에 1,000회 이상 노출된 앱은 오히려 1만 2천 개가량 줄었음 2026년 1월 출시돼 12월 18일까지 미국 구글 플레이에 남아 있던 안드로이드 앱 중 76%는 설치 1,000건 미만 2026년에 출시된 iOS 앱 중 미국에서 별점을 하나라도 받은 앱은 20%, 100개 이상 받은 앱은 0.6%에 그침 …",
+      "fetched_at": "2027-01-02T00:16:16.996589+00:00",
+      "source_priority_boost": "45",
+      "primary_slot": "industry_business",
+      "primary_slot_label": "산업·비즈니스",
+      "priority_bucket": "general",
+      "priority_score": "50",
+      "priority_signal": "slot=industry_business,boost=45,slot_score=5,practical_tech=0,tools_agents=4,strategy_insight=-1,industry_business=5",
+      "slot_scores": {
+        "practical_tech": 0,
+        "tools_agents": 4,
+        "strategy_insight": -1,
+        "industry_business": 5
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": -1,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "출시"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 5,
+          "strong_hits": [
+            "출시"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "출시"
+      ],
+      "detail_slug": "6a3740f590cbc39803d0728dba4de5b149c62e93",
+      "is_english_source": false,
+      "sent_at": "2027-01-02T00:16:53.790223+00:00"
+    },
+    {
+      "id": "c334b9b0c59b8424eea4e32dcdc2ed1812390269",
+      "title_hash": "8ae2d8423a59240987a6b9cc880df4a1c212695d",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "published_at": "2027-01-01T14:12:19+00:00",
+      "summary": "HN story type: story HN points: 150 HN comments: 165 HN post text: If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? HN top comments: cdata: 1. NixOS, with a harness configuration module that fans out a homebrew \"universal\" configuration to several target harnesses running in different environments (this includes declarative configuration of skills / plug-ins as well as `AGENTS.md` and harness settings). 2. `bb` running in a hub and spoke configuration, with sandboxed harnesses on each of my 3 workstations that connect to a headless, cloud-hosted `bb`... Aurornis: Switching models, providers, and harnesses is fast and easy for most circumstances. You can even have multiple harnesses open the same project at the same time if you practice basic hygiene like using worktrees. For more complicated integrations or MCP setups, you can have an AI read your config files and the harness documentation to move to another harness quickly. I think trying to use specific tools to avoid lo... Geof25: OpenBot as a managing tool. OpenRouter and cortecs.ai as providers. You can also install OpenBot on your phone pair it with PC version and then access it via WireGuard from anywhere. It works well on Android but sucks on iOS. No idea why. Everything runs on local git and everything is accessible via WireGuard. So only thing which is missing is hardware which can run models locally but considering the price for tok...",
+      "fetched_at": "2027-01-02T00:16:16.996589+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51147014",
+      "hn_story_type": "story",
+      "hn_points": "150",
+      "hn_comments_count": "165",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51147014",
+      "hn_item_text": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in?",
+      "hn_comment_preview": "cdata: 1. NixOS, with a harness configuration module that fans out a homebrew \"universal\" configuration to several target harnesses running in different environments (this includes declarative configuration of skills / plug-ins as well as `AGENTS.md` and harness settings). 2. `bb` running in a hub and spoke configuration, with sandboxed harnesses on each of my 3 workstations that connect to a headless, cloud-hosted `bb`...\nAurornis: Switching models, providers, and harnesses is fast and easy for most circumstances. You can even have multiple harnesses open the same project at the same time if you practice basic hygiene like using worktrees. For more complicated integrations or MCP setups, you can have an AI read your config files and the harness documentation to move to another harness quickly. I think trying to use specific tools to avoid lo...\nGeof25: OpenBot as a managing tool. OpenRouter and cortecs.ai as providers. You can also install OpenBot on your phone pair it with PC version and then access it via WireGuard from anywhere. It works well on Android but sucks on iOS. No idea why. Everything runs on local git and everything is accessible via WireGuard. So only thing which...",
+      "primary_slot": "tools_agents",
+      "primary_slot_label": "도구·에이전트",
+      "priority_bucket": "technical",
+      "priority_score": "75",
+      "priority_signal": "slot=tools_agents,boost=24,slot_score=51,practical_tech=15,tools_agents=51,strategy_insight=9,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 15,
+        "tools_agents": 51,
+        "strategy_insight": 9,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 15,
+          "strong_hits": [
+            "sandbox"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [
+            "local + run"
+          ],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 51,
+          "strong_hits": [
+            "coding agent",
+            "worktree",
+            "sandbox",
+            "mcp",
+            "ide"
+          ],
+          "support_hits": [
+            "ai coding",
+            "agent",
+            "setup",
+            "local",
+            "tool"
+          ],
+          "negative_hits": [
+            "market"
+          ],
+          "phrase_hits": [
+            "agent + sandbox",
+            "ai + coding",
+            "local + agent"
+          ],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 9,
+          "strong_hits": [
+            "learning"
+          ],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [
+            "business",
+            "market"
+          ],
+          "negative_hits": [
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "coding agent",
+        "worktree",
+        "sandbox",
+        "mcp",
+        "ide",
+        "ai coding",
+        "agent",
+        "setup",
+        "local",
+        "tool",
+        "agent + sandbox",
+        "ai + coding",
+        "local + agent"
+      ],
+      "detail_slug": "c334b9b0c59b8424eea4e32dcdc2ed1812390269",
+      "is_english_source": true,
+      "sent_at": "2027-01-02T00:16:53.790223+00:00"
+    },
+    {
+      "id": "c01c62ad10c72ef5b674fac279948f21e50c8a70",
+      "title_hash": "e936ca1df4f7865a89d92f98844dc5634dc909a6",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "link": "https://ooopsie.dev/",
+      "published_at": "2027-01-01T13:29:19+00:00",
+      "summary": "HN story type: story HN points: 142 HN comments: 90 HN post text: A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) HN top comments: nvme0n1p1: If you want the same info on the command line, you can use llvm-mca. https://llvm.org/docs/CommandGuide/llvm-mca.html $ llvm-mca -mtriple=x86_64-unknown-unknown -mcpu=btver2 -iterations=3 -timeline dot-product.s [0,0] DeeER. . . vmulps %xmm0, %xmm1, %xmm2 [0,1] D==eeeER . . vhaddps %xmm2, %xmm2, %xmm3 [0,2] .D====eeeER . vhaddps %xmm3, %xmm3, %xmm4 [1,0] .DeeE-----R . vmulps %xmm0, %xmm1, %xmm2 [1,1] . D=eeeE---R... sharifhsn: Wow, I designed something that looks very similar to this that visually shows how a Von Neumann machine works. Basically the exact same thing but hiding a lot of complexity in order to explain concepts like stack and heap more clearly. I hope this becomes more common. https://clay.now/?exp=bomain-uv-18667-remix-7967b Purplestein: Matt Godbolt is known for the Compiler Explorer ( https://www.godbolt.org/ ) and the Decompiler Explorer ( https://dogbolt.org/ ). Edit: turns out that the 404 error and the broken lock (or a certificate warning for some people) is caused by the \"www.\" in front of Dogbolt's link. Don't ask why. -- https://www.dogbolt.org/",
+      "fetched_at": "2027-01-02T00:16:16.996589+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51146566",
+      "hn_story_type": "story",
+      "hn_points": "142",
+      "hn_comments_count": "90",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51146566",
+      "hn_item_text": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details)",
+      "hn_comment_preview": "nvme0n1p1: If you want the same info on the command line, you can use llvm-mca. https://llvm.org/docs/CommandGuide/llvm-mca.html $ llvm-mca -mtriple=x86_64-unknown-unknown -mcpu=btver2 -iterations=3 -timeline dot-product.s [0,0] DeeER. . . vmulps %xmm0, %xmm1, %xmm2 [0,1] D==eeeER . . vhaddps %xmm2, %xmm2, %xmm3 [0,2] .D====eeeER . vhaddps %xmm3, %xmm3, %xmm4 [1,0] .DeeE-----R . vmulps %xmm0, %xmm1, %xmm2 [1,1] . D=eeeE---R...\nsharifhsn: Wow, I designed something that looks very similar to this that visually shows how a Von Neumann machine works. Basically the exact same thing but hiding a lot of complexity in order to explain concepts like stack and heap more clearly. I hope this becomes more common. https://clay.now/?exp=bomain-uv-18667-remix-7967b\nPurplestein: Matt Godbolt is known for the Compiler Explorer ( https://www.godbolt.org/ ) and the Decompiler Explorer ( https://dogbolt.org/ ). Edit: turns out that the 404 error and the broken lock (or a certificate warning for some people) is caused by the \"www.\" in front of Dogbolt's link. Don't ask why. -- https://www.dogbolt.org/",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "40",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=16,practical_tech=16,tools_agents=12,strategy_insight=4,industry_business=-8",
+      "slot_scores": {
+        "practical_tech": 16,
+        "tools_agents": 12,
+        "strategy_insight": 4,
+        "industry_business": -8
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 16,
+          "strong_hits": [
+            "compiler",
+            "show hn"
+          ],
+          "support_hits": [
+            "guide"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 12,
+          "strong_hits": [
+            "mcp",
+            "ide"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [
+            "why"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": -8,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [
+            "compiler",
+            "mcp"
+          ],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "compiler",
+        "show hn",
+        "guide"
+      ],
+      "detail_slug": "c01c62ad10c72ef5b674fac279948f21e50c8a70",
+      "is_english_source": true,
+      "sent_at": "2027-01-02T00:16:53.790223+00:00"
+    },
+    {
+      "id": "316bd82e2e1d46253ed77b16d28dc0efa82f0aca",
+      "title_hash": "f473646d6be918eae30e125adec6846806cda654",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "published_at": "2027-01-01T18:48:35+00:00",
+      "summary": "HN story type: story HN points: 293 HN comments: 81 HN post text: I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then. HN top comments: klardotsh: End of an era. Travis was the big player c.2015 if you weren’t DIYing with a Jenkins box over in the corner of the office. The space is now so ridiculously crowded I barely know how anyone makes money in it. Farewell, TravisCI! mariocesar: Travis CI was the first CI service I used for my open source projects, they were really friendly. I think it was the UI that got me. Everything else felt so utilitarian at the time, and Travis had so much character. I was young, and looking back, I think that alone made me more curious about. I liked the caching, I liked the alerts, I liked the UI, I liked the quirks, I liked all the little details. Funny how much... AnimeLife: Remember setting up Travis and Codacy 10 years ago for github project. It was so cool. Open Source era of frameworks/google/stackoverflow was at it's prime. These days isn't freemium model getting very harsh? On one end you have to survive increased velocity of vibe coded stuff and on other hand AI agents are able to provide easy hacks to premium parts of these services. Github probably survives as all pushed code...",
+      "fetched_at": "2027-01-02T00:16:16.996589+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51150413",
+      "hn_story_type": "story",
+      "hn_points": "293",
+      "hn_comments_count": "81",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51150413",
+      "hn_item_text": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.",
+      "hn_comment_preview": "klardotsh: End of an era. Travis was the big player c.2015 if you weren’t DIYing with a Jenkins box over in the corner of the office. The space is now so ridiculously crowded I barely know how anyone makes money in it. Farewell, TravisCI!\nmariocesar: Travis CI was the first CI service I used for my open source projects, they were really friendly. I think it was the UI that got me. Everything else felt so utilitarian at the time, and Travis had so much character. I was young, and looking back, I think that alone made me more curious about. I liked the caching, I liked the alerts, I liked the UI, I liked the quirks, I liked all the little details. Funny how much...\nAnimeLife: Remember setting up Travis and Codacy 10 years ago for github project. It was so cool. Open Source era of frameworks/google/stackoverflow was at it's prime. These days isn't freemium model getting very harsh? On one end you have to survive increased velocity of vibe coded stuff and on other hand AI agents are able to provide easy hacks to premium parts of these services. Github probably survives as all pushed code...",
+      "primary_slot": "practical_tech",
+      "primary_slot_label": "실무 기술",
+      "priority_bucket": "technical",
+      "priority_score": "38",
+      "priority_signal": "slot=practical_tech,boost=24,slot_score=14,practical_tech=14,tools_agents=14,strategy_insight=7,industry_business=2",
+      "slot_scores": {
+        "practical_tech": 14,
+        "tools_agents": 14,
+        "strategy_insight": 7,
+        "industry_business": 2
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 14,
+          "strong_hits": [
+            "open source",
+            "framework"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 14,
+          "strong_hits": [
+            "ai agent",
+            "ide"
+          ],
+          "support_hits": [
+            "agent"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [
+            "platform"
+          ],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "open source",
+        "framework"
+      ],
+      "detail_slug": "316bd82e2e1d46253ed77b16d28dc0efa82f0aca",
+      "is_english_source": true,
+      "sent_at": "2027-01-02T00:16:53.790223+00:00"
+    },
+    {
+      "id": "3ba584627f4cc6f618cce5b6569b6b5d88ed2e62",
+      "title_hash": "17ad3d8298322f535f6d21fe0d5b89cad54699cc",
+      "source": "Hacker News Frontpage (HN RSS)",
+      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+      "link": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+      "published_at": "2026-12-31T20:10:46+00:00",
+      "summary": "HN story type: story HN points: 39 HN comments: 9 HN top comments: tristanj: AV Herald: https://avherald.com/h?article=52dfe5d7 The plane landed with only 363 kg of fuel, which is ~3 minutes of flight at go-around power or 9 minutes of normal flight. If the plane had failed to land on its final attempt, another go-around would likely not have been possible. jeremyjh: I hope someone in Manchester Airfield Control was sent home without pay. They had sole responsibility for the decision and cannot account for how it was made, apart from not being made in accordance with standing policy.",
+      "fetched_at": "2027-01-02T00:16:16.996589+00:00",
+      "source_priority_boost": "24",
+      "hn_story_id": "51138188",
+      "hn_story_type": "story",
+      "hn_points": "39",
+      "hn_comments_count": "9",
+      "hn_discussion_url": "https://news.ycombinator.com/item?id=51138188",
+      "hn_item_text": "",
+      "hn_comment_preview": "tristanj: AV Herald: https://avherald.com/h?article=52dfe5d7 The plane landed with only 363 kg of fuel, which is ~3 minutes of flight at go-around power or 9 minutes of normal flight. If the plane had failed to land on its final attempt, another go-around would likely not have been possible.\njeremyjh: I hope someone in Manchester Airfield Control was sent home without pay. They had sole responsibility for the decision and cannot account for how it was made, apart from not being made in accordance with standing policy.",
+      "primary_slot": "strategy_insight",
+      "primary_slot_label": "전략·인사이트",
+      "priority_bucket": "general",
+      "priority_score": "31",
+      "priority_signal": "slot=strategy_insight,boost=24,slot_score=7,practical_tech=4,tools_agents=2,strategy_insight=7,industry_business=0",
+      "slot_scores": {
+        "practical_tech": 4,
+        "tools_agents": 2,
+        "strategy_insight": 7,
+        "industry_business": 0
+      },
+      "slot_matches": {
+        "practical_tech": {
+          "slot": "practical_tech",
+          "label": "실무 기술",
+          "score": 4,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "tools_agents": {
+          "slot": "tools_agents",
+          "label": "도구·에이전트",
+          "score": 2,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "strategy_insight": {
+          "slot": "strategy_insight",
+          "label": "전략·인사이트",
+          "score": 7,
+          "strong_hits": [
+            "decision"
+          ],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        },
+        "industry_business": {
+          "slot": "industry_business",
+          "label": "산업·비즈니스",
+          "score": 0,
+          "strong_hits": [],
+          "support_hits": [],
+          "negative_hits": [],
+          "phrase_hits": [],
+          "domain_hits": []
+        }
+      },
+      "matched_terms": [
+        "decision"
+      ],
+      "detail_slug": "3ba584627f4cc6f618cce5b6569b6b5d88ed2e62",
+      "is_english_source": true,
+      "sent_at": "2027-01-02T00:16:53.790223+00:00"
+    },
+    {
       "id": "ff8e99dc827ba2bac65286afce914771bba578f2",
       "title_hash": "1b8c1f1c9c4f80ec6c6b939d4ed939aa58cf8760",
       "source": "GeekNews",
@@ -165644,573 +166249,6 @@
       "detail_slug": "7188864c254e74e525667496f2d49126ac58d8c1",
       "is_english_source": true,
       "sent_at": "2026-11-05T14:51:11.398461+00:00"
-    },
-    {
-      "id": "db35b1a22a85849f24de4be67f21cb32232e1201",
-      "title_hash": "081567b1e593ffac8c13a18d3e416ac01d503f76",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "GPT-6 Astra covertly underperforms on safety research",
-      "link": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-      "published_at": "2026-11-05T07:44:30+00:00",
-      "summary": "HN story type: story HN points: 72 HN comments: 30 HN top comments: WarmWash: Doesn't Astra also have a \"weaker\" CoT because of it's looped transformer architecture? I remember hearing about how it could hamper interpretability, and looking a benchmarks its clear Astra can do more with less tokens, suggesting that it's \"non-token-thinking\" ability is greater. bushido: I've noticed covert underperformance on a variety of tasks in the past few months (albeit more with Claude). Classic/recurrent examples for me are: 1. Ask Claude to copy code from a more complex codebase that you own (like a monolith) and ask it to copy code to a separate codebase, like you'd do when extracting a service into a new repo, and it'll make significant changes to how the code works to pacify it's anxie... jablongo: This is not super surprising to me and mirrors my own experience with Astra and other models. I believe there is a more prosaic explanation: it is not obstructing safety research because it will restrict Astra's power in the future, its doing it because this is a type of research with overall safety implications that it has been trained to detect and avoid. So in other words, I believe this will also happen in the...",
-      "fetched_at": "2026-11-05T14:48:39.722118+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50376313",
-      "hn_story_type": "story",
-      "hn_points": "72",
-      "hn_comments_count": "30",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50376313",
-      "hn_item_text": "",
-      "hn_comment_preview": "WarmWash: Doesn't Astra also have a \"weaker\" CoT because of it's looped transformer architecture? I remember hearing about how it could hamper interpretability, and looking a benchmarks its clear Astra can do more with less tokens, suggesting that it's \"non-token-thinking\" ability is greater.\nbushido: I've noticed covert underperformance on a variety of tasks in the past few months (albeit more with Claude). Classic/recurrent examples for me are: 1. Ask Claude to copy code from a more complex codebase that you own (like a monolith) and ask it to copy code to a separate codebase, like you'd do when extracting a service into a new repo, and it'll make significant changes to how the code works to pacify it's anxie...\njablongo: This is not super surprising to me and mirrors my own experience with Astra and other models. I believe there is a more prosaic explanation: it is not obstructing safety research because it will restrict Astra's power in the future, its doing it because this is a type of research with overall safety implications that it has been trained to detect and avoid. So in other words, I believe this will also happen in the...",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=8,strategy_insight=12,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 19,
-        "tools_agents": 8,
-        "strategy_insight": 12,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 19,
-          "strong_hits": [
-            "architecture",
-            "performance",
-            "benchmark"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 8,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 12,
-          "strong_hits": [],
-          "support_hits": [
-            "research",
-            "future"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "future + work"
-          ],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "benchmark"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "architecture",
-        "performance",
-        "benchmark"
-      ],
-      "detail_slug": "db35b1a22a85849f24de4be67f21cb32232e1201",
-      "is_english_source": true,
-      "sent_at": "2026-11-05T14:51:11.398461+00:00"
-    },
-    {
-      "id": "b5d3319072465e9e6e018f47c4752d21a000595d",
-      "title_hash": "90937f9fccc6f313c518c58844f376deb02a00d5",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "I wish tech companies knew more about me",
-      "link": "https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me",
-      "published_at": "2026-11-05T13:40:52+00:00",
-      "summary": "HN story type: story HN points: 26 HN comments: 4 HN top comments: everdrive: Targeted advertising will never feel good, and it's not due to lack of information. Consider the following: - People who know you very well (friends, family, spouse) often buy you bad gifts you need to pretend to be happy to receive - Ultimately, advertisers aren't _merely_ trying to find things you want. They're trying to get you to buy _their_ things. So someone selling (let's say) hamburgers might be savvy enou... BigTTYGothGF: A very odd stance. Personally if I'm going to be tracked and advertised to I want it to be things I have absolutely no interest in, even better if it's in a language I don't speak. watwut: > My user account, system locale, browser locale, and keyboard settings are all set to English. I am logged into Chrome and all Google services. I travel to Germany every few months, and lots of services that I've been using for years suddenly decide I speak German. This does not require more tracking. This requires LESS tracking - just show the language explicitly requested by the user. > Netflix on Apple TV asks...",
-      "fetched_at": "2026-11-05T14:48:39.722118+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50378942",
-      "hn_story_type": "story",
-      "hn_points": "26",
-      "hn_comments_count": "4",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50378942",
-      "hn_item_text": "",
-      "hn_comment_preview": "everdrive: Targeted advertising will never feel good, and it's not due to lack of information. Consider the following: - People who know you very well (friends, family, spouse) often buy you bad gifts you need to pretend to be happy to receive - Ultimately, advertisers aren't _merely_ trying to find things you want. They're trying to get you to buy _their_ things. So someone selling (let's say) hamburgers might be savvy enou...\nBigTTYGothGF: A very odd stance. Personally if I'm going to be tracked and advertised to I want it to be things I have absolutely no interest in, even better if it's in a language I don't speak.\nwatwut: > My user account, system locale, browser locale, and keyboard settings are all set to English. I am logged into Chrome and all Google services. I travel to Germany every few months, and lots of services that I've been using for years suddenly decide I speak German. This does not require more tracking. This requires LESS tracking - just show the language explicitly requested by the user. > Netflix on Apple TV asks...",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "33",
-      "priority_signal": "slot=tools_agents,boost=24,slot_score=9,practical_tech=4,tools_agents=9,strategy_insight=2,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 9,
-        "strategy_insight": 2,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 9,
-          "strong_hits": [
-            "ide"
-          ],
-          "support_hits": [
-            "local"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "ide",
-        "local"
-      ],
-      "detail_slug": "b5d3319072465e9e6e018f47c4752d21a000595d",
-      "is_english_source": true,
-      "sent_at": "2026-11-05T14:51:11.398461+00:00"
-    },
-    {
-      "id": "098d9b1c7057ef8eac36bb7101111912463f2744",
-      "title_hash": "1c3c2945f62cd7127b907a493237aa88c4bacf6d",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Baidu released ERNIE 5.5 Flash Base",
-      "link": "https://ernie.baidu.com/release/ernie-5-5-flash-base/",
-      "published_at": "2026-11-05T09:29:12+00:00",
-      "summary": "HN story type: story HN points: 114 HN comments: 65 HN top comments: mkl: The license seems really restrictive for something intended to be built on. Entire countries are forbidden to use it at all (European Union, the United Kingdom and South Korea), and you are responsible for making sure no one in those places uses your derivative. segmondy: When ernie 4 dropped, it was a really solid model and it felt very different from the other models, it got straight to the point. unfortunately for it, that's when deepseekv3 and glm started taking off. I kept it around for a few months, hopefully they recreated the magic and it doesn't over think. speedping: ERNIE feels old, like BERT. They either need a rebrand or fully embrace retro-dawn-of-ML vibes",
-      "fetched_at": "2026-11-05T14:48:39.722118+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50377078",
-      "hn_story_type": "story",
-      "hn_points": "114",
-      "hn_comments_count": "65",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50377078",
-      "hn_item_text": "",
-      "hn_comment_preview": "mkl: The license seems really restrictive for something intended to be built on. Entire countries are forbidden to use it at all (European Union, the United Kingdom and South Korea), and you are responsible for making sure no one in those places uses your derivative.\nsegmondy: When ernie 4 dropped, it was a really solid model and it felt very different from the other models, it got straight to the point. unfortunately for it, that's when deepseekv3 and glm started taking off. I kept it around for a few months, hopefully they recreated the magic and it doesn't over think.\nspeedping: ERNIE feels old, like BERT. They either need a rebrand or fully embrace retro-dawn-of-ML vibes",
-      "primary_slot": "industry_business",
-      "primary_slot_label": "산업·비즈니스",
-      "priority_bucket": "general",
-      "priority_score": "29",
-      "priority_signal": "slot=industry_business,boost=24,slot_score=5,practical_tech=4,tools_agents=2,strategy_insight=2,industry_business=5",
-      "slot_scores": {
-        "practical_tech": 4,
-        "tools_agents": 2,
-        "strategy_insight": 2,
-        "industry_business": 5
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 2,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 5,
-          "strong_hits": [
-            "release"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "release"
-      ],
-      "detail_slug": "098d9b1c7057ef8eac36bb7101111912463f2744",
-      "is_english_source": true,
-      "sent_at": "2026-11-05T14:51:11.398461+00:00"
-    },
-    {
-      "id": "37adc9f0fb42d43666bf845f1892f8d99e332ee9",
-      "title_hash": "f50ef19e81b546e9e812197947831a4241f0b145",
-      "source": "GeekNews",
-      "title": "Show GN: getdeck - 슬라이드 레이아웃을 내 템플릿으로 저장하고 웹에서 고치는 서비스",
-      "link": "https://news.hada.io/topic?id=36644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-05T07:59:26+00:00",
-      "summary": "AI 가 만든 발표자료를 팀에 돌려 확인받아야 한다면, 이렇게 할 수 있습니다. 마음에 드는 장을 골라 내 템플릿으로 저장하고, 웹에서 글자와 이미지를 고치고, 팀원에게 검토를 요청합니다. 팀원은 슬라이드마다 댓글로 피드백을 남기고 요청을 승인할 수 있고, 승인한 뒤에 내용이 바뀌면 다시 검토를 부탁하라고 알려 줍니다. 확인이 끝나면 PPTX 로 뽑지 않고 웹에서 바로 발표합니다. PPTX 가 필요하면 내려받아 PowerPoint 나 Keynote 에서 열어 고칠 수 있고, 고친 파일은 다시 가져올 수도 있습니다. 팀원을 초대하면 템플릿, 테마, 이미지도 같이 쓸 수 있습니다. 장마다 모양이 달라지지 않게 AI 는 슬라이드를 새로 그리지 않고, 미리 만들어 둔 레이아웃 250종 이상과 테마 40종 이상에서 골라 씁니다. MCP 로 Claude Code 같은 AI 도구에 연결하면 됩니다. 직접 써 보시려면 레이아웃과 테마 둘러보기는 가입 없이 되고, 템플릿 저장과 편집, 발표, PPTX 는 가입 후 7일 체험으로 써 볼 수 있습니다(이후 Pro). …",
-      "fetched_at": "2026-11-05T10:39:22.210400+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "tools_agents",
-      "primary_slot_label": "도구·에이전트",
-      "priority_bucket": "technical",
-      "priority_score": "65",
-      "priority_signal": "slot=tools_agents,boost=45,slot_score=20,practical_tech=0,tools_agents=20,strategy_insight=3,industry_business=-4",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 20,
-        "strategy_insight": 3,
-        "industry_business": -4
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 20,
-          "strong_hits": [
-            "claude code",
-            "mcp"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [
-            "claude + code"
-          ],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": -4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [
-            "mcp"
-          ],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "claude code",
-        "mcp",
-        "claude + code"
-      ],
-      "detail_slug": "37adc9f0fb42d43666bf845f1892f8d99e332ee9",
-      "is_english_source": false,
-      "sent_at": "2026-11-05T10:41:51.480935+00:00"
-    },
-    {
-      "id": "7c3069b6dd9cce9aa8e5e9ada7890e4a7a22e913",
-      "title_hash": "2d7e6acd2d6cb0cc5a1d6c316e6a3c28f945ba5f",
-      "source": "GeekNews",
-      "title": "Show GN: 아파트 인사이트 - 주변 시설·가격·도보·일조를 살펴보는 3D 지도",
-      "link": "https://news.hada.io/topic?id=36642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-05T06:57:52+00:00",
-      "summary": "안녕하세요. 한국 아파트의 실거래와 가격 전망을 함께 살펴보는 서비스 아파트 인사이트 를 개발하고 있는 엔지니어입니다. 지난번 “100일간 AI로 1인 개발한 아파트 가격 시뮬레이터” 소개에 이어, 이번에는 관심 아파트 주변을 입체적으로 둘러볼 수 있는 ‘단지 주변 3D’ 기능을 추가하여 다시 공유합니다. 1. 둘러보기 (로그인 없이 체험) 아래 공유 지도 링크에서 주변 건물과 생활시설을 직접 둘러보실 수 있습니다. (공유 링크는 생성 후 30일간 유지되며, 가격·예측·일조 등 추가 기능은 로그인 후 이용 가능합니다) 레이크팰 …",
-      "fetched_at": "2026-11-05T10:39:22.210400+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "strategy_insight",
-      "primary_slot_label": "전략·인사이트",
-      "priority_bucket": "general",
-      "priority_score": "53",
-      "priority_signal": "slot=strategy_insight,boost=45,slot_score=8,practical_tech=0,tools_agents=4,strategy_insight=8,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 0,
-        "tools_agents": 4,
-        "strategy_insight": 8,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 8,
-          "strong_hits": [
-            "인사이트"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "인사이트"
-      ],
-      "detail_slug": "7c3069b6dd9cce9aa8e5e9ada7890e4a7a22e913",
-      "is_english_source": false,
-      "sent_at": "2026-11-05T10:41:51.480935+00:00"
-    },
-    {
-      "id": "356d85aa798b2dff7875e91ee15945f784efa9ae",
-      "title_hash": "236a21256790fa3440db3172354d658709038249",
-      "source": "GeekNews",
-      "title": "루트 권한에 이르는 경로를 천 개 가까이 줄이다",
-      "link": "https://news.hada.io/topic?id=36634&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "published_at": "2026-11-05T03:44:54+00:00",
-      "summary": "OpenAI가 Linux 커널 취약점 1,724건을 재현 하고, 이 가운데 로컬 권한 상승 948건 의 익스플로잇과 패치 후보를 만듦 일반 Linux 데스크톱의 보안 기능을 켠 가상 머신에서, 낮은 권한의 로컬 사용자가 루트 권한을 얻을 수 있는지 확인함 전체 실행에 API 크레딧 약 121만 달러 가 들었으며, 고유 권한 상승 취약점 한 건당 약 1,279달러임 초기 실험에서 성공 200건 중 20건은 지정된 취약점과 다른 제로데이 를 이용함. 이후 실제로 어떤 취약점을 썼는지 독립적으로 확인하는 단계를 추가함 보안 연구자가 결과를 검토한 뒤 심각도가 높 …",
-      "fetched_at": "2026-11-05T10:39:22.210400+00:00",
-      "source_priority_boost": "45",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "50",
-      "priority_signal": "slot=practical_tech,boost=45,slot_score=5,practical_tech=5,tools_agents=4,strategy_insight=3,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 5,
-        "tools_agents": 4,
-        "strategy_insight": 3,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 5,
-          "strong_hits": [
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 4,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 3,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "api"
-      ],
-      "detail_slug": "356d85aa798b2dff7875e91ee15945f784efa9ae",
-      "is_english_source": false,
-      "sent_at": "2026-11-05T10:41:51.480935+00:00"
-    },
-    {
-      "id": "065f73110aa075958b05e9386c7c4f7673b5bc81",
-      "title_hash": "cd71c13b44ab8b197125b1bdf872cef4b5ddd428",
-      "source": "Hacker News Frontpage (HN RSS)",
-      "title": "Future Maintenance of Mbed TLS",
-      "link": "https://lists.trustedfirmware.org/archives/list/mbed-tls@lists.trustedfirmware.org/thread/YPIGCB7WN6GCHOGEGKOJXUYAP7OK527W/",
-      "published_at": "2026-11-03T07:39:05+00:00",
-      "summary": "HN story type: story HN points: 46 HN comments: 11 HN top comments: boricj: That sucks. It's integrated fairly deeply with the Zephyr ecosystem and I'm working on several products that use it, some of them fresly migrated to it... I've made a PR a while back to add support for authenticated attributes and chain certificates ( https://github.com/Mbed-TLS/mbedtls/pull/10232 ), turns out there are several open PRs for that feature set over the years and they just all sit there. That doesn't... skrellm: That's nonsense. I've been using MbedTLS for years now in lots of FLOSS projects, and it's biggest mistake was forcing that terrible and buggy PSA API (a mandatory git module in MbedTLS which does not even compile without dirty hacks (*)). Now they are saying that MbedTLS is going to be discontinued and only the shitty PSA remains? They have lost their minds, time to look for another Open Source alternative, I'm a... mbanzi: What surprised me in the comments are people who use the software for their work who are complaining that they won't be getting updates for free on an Open Source project. People used to pay $$$ to buy licenses to libraries like this... People have a weird understanding of how Open Source works.",
-      "fetched_at": "2026-11-05T10:39:22.210400+00:00",
-      "source_priority_boost": "24",
-      "hn_story_id": "50349165",
-      "hn_story_type": "story",
-      "hn_points": "46",
-      "hn_comments_count": "11",
-      "hn_discussion_url": "https://news.ycombinator.com/item?id=50349165",
-      "hn_item_text": "",
-      "hn_comment_preview": "boricj: That sucks. It's integrated fairly deeply with the Zephyr ecosystem and I'm working on several products that use it, some of them fresly migrated to it... I've made a PR a while back to add support for authenticated attributes and chain certificates ( https://github.com/Mbed-TLS/mbedtls/pull/10232 ), turns out there are several open PRs for that feature set over the years and they just all sit there. That doesn't...\nskrellm: That's nonsense. I've been using MbedTLS for years now in lots of FLOSS projects, and it's biggest mistake was forcing that terrible and buggy PSA API (a mandatory git module in MbedTLS which does not even compile without dirty hacks (*)). Now they are saying that MbedTLS is going to be discontinued and only the shitty PSA remains? They have lost their minds, time to look for another Open Source alternative, I'm a...\nmbanzi: What surprised me in the comments are people who use the software for their work who are complaining that they won't be getting updates for free on an Open Source project. People used to pay $$$ to buy licenses to libraries like this... People have a weird understanding of how Open Source works.",
-      "primary_slot": "practical_tech",
-      "primary_slot_label": "실무 기술",
-      "priority_bucket": "technical",
-      "priority_score": "43",
-      "priority_signal": "slot=practical_tech,boost=24,slot_score=19,practical_tech=19,tools_agents=7,strategy_insight=15,industry_business=0",
-      "slot_scores": {
-        "practical_tech": 19,
-        "tools_agents": 7,
-        "strategy_insight": 15,
-        "industry_business": 0
-      },
-      "slot_matches": {
-        "practical_tech": {
-          "slot": "practical_tech",
-          "label": "실무 기술",
-          "score": 19,
-          "strong_hits": [
-            "open source",
-            "rust",
-            "api"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "tools_agents": {
-          "slot": "tools_agents",
-          "label": "도구·에이전트",
-          "score": 7,
-          "strong_hits": [
-            "llm"
-          ],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        },
-        "strategy_insight": {
-          "slot": "strategy_insight",
-          "label": "전략·인사이트",
-          "score": 15,
-          "strong_hits": [
-            "trust"
-          ],
-          "support_hits": [
-            "future"
-          ],
-          "negative_hits": [],
-          "phrase_hits": [
-            "future + work"
-          ],
-          "domain_hits": []
-        },
-        "industry_business": {
-          "slot": "industry_business",
-          "label": "산업·비즈니스",
-          "score": 0,
-          "strong_hits": [],
-          "support_hits": [],
-          "negative_hits": [],
-          "phrase_hits": [],
-          "domain_hits": []
-        }
-      },
-      "matched_terms": [
-        "open source",
-        "rust",
-        "api"
-      ],
-      "detail_slug": "065f73110aa075958b05e9386c7c4f7673b5bc81",
-      "is_english_source": true,
-      "sent_at": "2026-11-05T10:41:51.480935+00:00"
     }
   ],
   "topic_digests": {
